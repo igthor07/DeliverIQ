@@ -64,3 +64,43 @@ The [training script](train.py) uses five shuffled folds stratified by low ratin
 The comparison includes 18 regression and 10 classification configurations, including baselines and the separate promise model. Lasso led eligible point estimates by pooled R². The model labeled `Risk interactions` led classifiers by pooled ROC-AUC. Reusing these folds for selection can make the local results optimistic.
 
 The file `submissions/submission.csv` contains 1,500 rows in the official test order with the columns `id,delivery_min,low_rating`. The validation checks require unique aligned IDs, finite nonnegative minutes and probabilities between 0 and 1.
+
+## DeliverIQ V3
+
+### Advanced Machine Learning Pipeline
+
+- Nonlinear delivery time regression
+- Distance and traffic interactions
+- Weather and vehicle interactions
+- Cross-fitted delivery time estimation
+- Regularized logistic regression
+- Repeated five-fold stratified cross-validation
+
+### Model Performance
+
+| Metric | V2 | V3 |
+|---|---:|---:|
+| R² | 0.9642 | 0.9716 |
+| RMSE | 4.5372 | 4.0422 |
+| MAE | 3.5814 | 3.2176 |
+| ROC-AUC | 0.8184 | 0.8294 |
+| Accuracy at 0.50 | 75.63% | 76.65% |
+| Local Score | 80.05 | 81.52 |
+
+Exploratory accuracy at threshold 0.46 was 76.775%.
+All results represent local validation performance.
+
+### Reproduce V3
+
+    docker compose run --rm --build train python train_v3.py --repeat
+
+### Implementation and Evidence
+
+- [V3 Training](train_v3.py)
+- [Validation Report](reports/report_v3.json)
+- [All Jupyter Notebooks](notebooks/)
+- [Model Comparison](reports/metrics.csv)
+- [Feature Importance](reports/importance.csv)
+
+The dashboard continues to use V2 models.
+V3 is a separate leaderboard experiment.
