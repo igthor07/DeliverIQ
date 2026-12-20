@@ -1,0 +1,36 @@
+{
+  "chosen": {
+    "delivery_min": "Lasso",
+    "low_rating": "Risk interactions"
+  },
+  "tuning": {
+    "delivery_min": "{'model__alpha': 0.01, 'cv': 0.9641497641296525}",
+    "low_rating": "{'model__C': 0.05, 'cv': 0.8173260384315819}",
+    "promise": "{}"
+  },
+  "threshold": 0.32,
+  "score": 80.05448091481155,
+  "regression": {
+    "R2": 0.9642415898019968,
+    "RMSE": 4.537196335534199,
+    "MAE": 3.581433704482439
+  },
+  "classification": {
+    "AUC": 0.8184240142471171,
+    "accuracy": 0.75625,
+    "precision": 0.716390423572744,
+    "recall": 0.5384083044982699,
+    "F1": 0.6147767680758593,
+    "AP": 0.7280959363854201,
+    "Brier": 0.16363496978595488
+  },
+  "coverage": 0.895,
+  "buffer": 7.0178346784920995,
+  "pinball": 1.0137074999999998,
+  "training_utc": "2026-12-20T12:11:50.988019+00:00",
+  "version": "50fe51e9afe6",
+  "fingerprint": "50fe51e9afe66a6ce40c151dc142be8408be400f6773bb38e0a7276ea24469e2",
+  "python": "3.11.18",
+  "sklearn": "1.5.2",
+  "seed": 42
+}

@@ -1,0 +1,42 @@
+name: deliveriq-v2
+x-runtime: &runtime
+  image: deliveriq-local:2
+  build: .
+  volumes:
+    - .:/work
+  environment:
+    IQ_THREADS: ${IQ_THREADS:-2}
+x-trained: &trained
+  train:
+    condition: service_completed_successfully
+services:
+  train:
+    <<: *runtime
+    command: ["python","train.py","auto"]
+  api:
+    <<: *runtime
+    command: ["python","-m","uvicorn","api:app","--host","0.0.0.0","--port","8000"]
+    depends_on: *trained
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3000}:8000"
+      - "127.0.0.1:${API_PORT:-8000}:8000"
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health',timeout=8)"]
+      interval: 10s
+      timeout: 10s
+      retries: 8
+  app:
+    <<: *runtime
+    depends_on: *trained
+    ports:
+      - "127.0.0.1:${APP_PORT:-8501}:8501"
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://localhost:8501/_stcore/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+  lab:
+    <<: *runtime
+    command: ["jupyter","lab","--ip=0.0.0.0","--port=8890","--no-browser","--allow-root","--ServerApp.root_dir=/work"]
+    ports:
+      - "127.0.0.1:${LAB_PORT:-8890}:8890"

@@ -1,0 +1,2761 @@
+task,model,fold,feature,weight,method
+delivery_min,Linear,1,distance_km,19.417789973103762,coefficient
+delivery_min,Linear,1,restaurant_prep_min,6.024344993914765,coefficient
+delivery_min,Linear,1,items,0.6329738974496627,coefficient
+delivery_min,Linear,1,order_hour,0.6099242353983796,coefficient
+delivery_min,Linear,1,rider_rating,-1.052925725005564,coefficient
+delivery_min,Linear,1,rider_experience_months,-1.3857319940556556,coefficient
+delivery_min,Linear,1,festival_day,1.4315650134469733,coefficient
+delivery_min,Linear,1,multiple_deliveries,3.6294536726495656,coefficient
+delivery_min,Linear,1,restaurant_rating,-0.12127615855166005,coefficient
+delivery_min,Linear,1,city_Delhi,-2.1812041103441633,coefficient
+delivery_min,Linear,1,city_Hyderabad,-4.627511352169069,coefficient
+delivery_min,Linear,1,city_Mumbai,-0.45386312488045527,coefficient
+delivery_min,Linear,1,city_Pune,-4.755356303100869,coefficient
+delivery_min,Linear,1,weekday_Mon,-0.06651802974575419,coefficient
+delivery_min,Linear,1,weekday_Sat,-0.31189198423045306,coefficient
+delivery_min,Linear,1,weekday_Sun,0.4764786246104972,coefficient
+delivery_min,Linear,1,weekday_Thu,-0.16196484884652687,coefficient
+delivery_min,Linear,1,weekday_Tue,0.031857160057588874,coefficient
+delivery_min,Linear,1,weekday_Wed,-0.8440886524330543,coefficient
+delivery_min,Linear,1,weather_Cloudy,0.5385165044171814,coefficient
+delivery_min,Linear,1,weather_Fog,4.64985299779239,coefficient
+delivery_min,Linear,1,weather_Rain,7.001011780031204,coefficient
+delivery_min,Linear,1,weather_Storm,13.27903485574709,coefficient
+delivery_min,Linear,1,weather_Unknown,2.8214130015682968,coefficient
+delivery_min,Linear,1,traffic_Jam,14.554291781486393,coefficient
+delivery_min,Linear,1,traffic_Low,-10.45635082329315,coefficient
+delivery_min,Linear,1,traffic_Medium,-6.155696279759816,coefficient
+delivery_min,Linear,1,vehicle_e-bike,-13.731807032961397,coefficient
+delivery_min,Linear,1,vehicle_motorbike,-17.13976513695337,coefficient
+delivery_min,Linear,1,vehicle_scooter,-15.91012965390229,coefficient
+delivery_min,Linear,2,distance_km,19.591909113732996,coefficient
+delivery_min,Linear,2,restaurant_prep_min,5.935076829713729,coefficient
+delivery_min,Linear,2,items,0.5815557894882339,coefficient
+delivery_min,Linear,2,order_hour,0.48062108558054295,coefficient
+delivery_min,Linear,2,rider_rating,-1.077610950423897,coefficient
+delivery_min,Linear,2,rider_experience_months,-1.4793766932548,coefficient
+delivery_min,Linear,2,festival_day,1.4873032411232778,coefficient
+delivery_min,Linear,2,multiple_deliveries,3.6393299342187904,coefficient
+delivery_min,Linear,2,restaurant_rating,0.01345286149652308,coefficient
+delivery_min,Linear,2,city_Delhi,-2.616029272617623,coefficient
+delivery_min,Linear,2,city_Hyderabad,-5.135130248329692,coefficient
+delivery_min,Linear,2,city_Mumbai,-0.9086548175455197,coefficient
+delivery_min,Linear,2,city_Pune,-5.45577133131776,coefficient
+delivery_min,Linear,2,weekday_Mon,-0.26921265356296037,coefficient
+delivery_min,Linear,2,weekday_Sat,-0.6321674875169772,coefficient
+delivery_min,Linear,2,weekday_Sun,0.1209844941216407,coefficient
+delivery_min,Linear,2,weekday_Thu,-0.7062265513457772,coefficient
+delivery_min,Linear,2,weekday_Tue,-0.1255713540273568,coefficient
+delivery_min,Linear,2,weekday_Wed,-0.7001392925265255,coefficient
+delivery_min,Linear,2,weather_Cloudy,0.6872845653185902,coefficient
+delivery_min,Linear,2,weather_Fog,5.179111141956438,coefficient
+delivery_min,Linear,2,weather_Rain,7.341156528619092,coefficient
+delivery_min,Linear,2,weather_Storm,12.933305618910719,coefficient
+delivery_min,Linear,2,weather_Unknown,3.1982003122792726,coefficient
+delivery_min,Linear,2,traffic_Jam,13.865573109472892,coefficient
+delivery_min,Linear,2,traffic_Low,-10.550230290025164,coefficient
+delivery_min,Linear,2,traffic_Medium,-6.3239348930839645,coefficient
+delivery_min,Linear,2,vehicle_e-bike,-14.708770233950244,coefficient
+delivery_min,Linear,2,vehicle_motorbike,-18.334955021333965,coefficient
+delivery_min,Linear,2,vehicle_scooter,-17.10306506933295,coefficient
+delivery_min,Linear,3,distance_km,19.75315484999758,coefficient
+delivery_min,Linear,3,restaurant_prep_min,5.9554593175763015,coefficient
+delivery_min,Linear,3,items,0.6161673670415712,coefficient
+delivery_min,Linear,3,order_hour,0.5078249929366293,coefficient
+delivery_min,Linear,3,rider_rating,-0.9518622902697256,coefficient
+delivery_min,Linear,3,rider_experience_months,-1.389174154873609,coefficient
+delivery_min,Linear,3,festival_day,1.480294140924399,coefficient
+delivery_min,Linear,3,multiple_deliveries,3.6382680725146166,coefficient
+delivery_min,Linear,3,restaurant_rating,-0.1298191372222362,coefficient
+delivery_min,Linear,3,city_Delhi,-2.0119602574365554,coefficient
+delivery_min,Linear,3,city_Hyderabad,-4.824287406854612,coefficient
+delivery_min,Linear,3,city_Mumbai,-0.8414204206483274,coefficient
+delivery_min,Linear,3,city_Pune,-4.82883988470052,coefficient
+delivery_min,Linear,3,weekday_Mon,0.08121215903916841,coefficient
+delivery_min,Linear,3,weekday_Sat,-0.24871294658036502,coefficient
+delivery_min,Linear,3,weekday_Sun,0.16391538078845924,coefficient
+delivery_min,Linear,3,weekday_Thu,-0.3271084439622086,coefficient
+delivery_min,Linear,3,weekday_Tue,0.038648269439899074,coefficient
+delivery_min,Linear,3,weekday_Wed,-0.890838285225968,coefficient
+delivery_min,Linear,3,weather_Cloudy,0.7377430714447755,coefficient
+delivery_min,Linear,3,weather_Fog,5.24916941406,coefficient
+delivery_min,Linear,3,weather_Rain,7.17780559796092,coefficient
+delivery_min,Linear,3,weather_Storm,13.580226011462088,coefficient
+delivery_min,Linear,3,weather_Unknown,2.6889728575497505,coefficient
+delivery_min,Linear,3,traffic_Jam,13.705009531228004,coefficient
+delivery_min,Linear,3,traffic_Low,-10.456171718575348,coefficient
+delivery_min,Linear,3,traffic_Medium,-6.13033818518753,coefficient
+delivery_min,Linear,3,vehicle_e-bike,-15.080197572224236,coefficient
+delivery_min,Linear,3,vehicle_motorbike,-18.684513635607516,coefficient
+delivery_min,Linear,3,vehicle_scooter,-17.194355587173987,coefficient
+delivery_min,Linear,4,distance_km,19.844927244231084,coefficient
+delivery_min,Linear,4,restaurant_prep_min,5.96920904660919,coefficient
+delivery_min,Linear,4,items,0.5628718101217712,coefficient
+delivery_min,Linear,4,order_hour,0.645272437047362,coefficient
+delivery_min,Linear,4,rider_rating,-0.974783316519897,coefficient
+delivery_min,Linear,4,rider_experience_months,-1.4572264215490933,coefficient
+delivery_min,Linear,4,festival_day,1.493708888013344,coefficient
+delivery_min,Linear,4,multiple_deliveries,3.739637466991064,coefficient
+delivery_min,Linear,4,restaurant_rating,-0.05871189109365721,coefficient
+delivery_min,Linear,4,city_Delhi,-2.3546518270517387,coefficient
+delivery_min,Linear,4,city_Hyderabad,-4.6717874839304185,coefficient
+delivery_min,Linear,4,city_Mumbai,-0.9253010373767976,coefficient
+delivery_min,Linear,4,city_Pune,-5.252002027627033,coefficient
+delivery_min,Linear,4,weekday_Mon,-0.07205466065118647,coefficient
+delivery_min,Linear,4,weekday_Sat,-0.23690739154274817,coefficient
+delivery_min,Linear,4,weekday_Sun,0.34207194622785925,coefficient
+delivery_min,Linear,4,weekday_Thu,-0.3933679145030432,coefficient
+delivery_min,Linear,4,weekday_Tue,0.5052522501890092,coefficient
+delivery_min,Linear,4,weekday_Wed,-0.5217691705075493,coefficient
+delivery_min,Linear,4,weather_Cloudy,0.9307941907852059,coefficient
+delivery_min,Linear,4,weather_Fog,4.604685614609142,coefficient
+delivery_min,Linear,4,weather_Rain,7.180459235995586,coefficient
+delivery_min,Linear,4,weather_Storm,12.896214547401112,coefficient
+delivery_min,Linear,4,weather_Unknown,2.7048864646392565,coefficient
+delivery_min,Linear,4,traffic_Jam,13.735060709829076,coefficient
+delivery_min,Linear,4,traffic_Low,-10.654351531102753,coefficient
+delivery_min,Linear,4,traffic_Medium,-6.363292433500667,coefficient
+delivery_min,Linear,4,vehicle_e-bike,-14.94987600844554,coefficient
+delivery_min,Linear,4,vehicle_motorbike,-18.703623290634116,coefficient
+delivery_min,Linear,4,vehicle_scooter,-17.365861772757405,coefficient
+delivery_min,Linear,5,distance_km,19.31545665997826,coefficient
+delivery_min,Linear,5,restaurant_prep_min,6.026884181757074,coefficient
+delivery_min,Linear,5,items,0.5742838065263876,coefficient
+delivery_min,Linear,5,order_hour,0.4734566042843847,coefficient
+delivery_min,Linear,5,rider_rating,-1.070559353269597,coefficient
+delivery_min,Linear,5,rider_experience_months,-1.3742172925917389,coefficient
+delivery_min,Linear,5,festival_day,1.4177233703869878,coefficient
+delivery_min,Linear,5,multiple_deliveries,3.607999250605998,coefficient
+delivery_min,Linear,5,restaurant_rating,-0.017263685946900285,coefficient
+delivery_min,Linear,5,city_Delhi,-2.0440029033168425,coefficient
+delivery_min,Linear,5,city_Hyderabad,-4.587741765539676,coefficient
+delivery_min,Linear,5,city_Mumbai,-0.4739264966581592,coefficient
+delivery_min,Linear,5,city_Pune,-4.829135873227875,coefficient
+delivery_min,Linear,5,weekday_Mon,-0.3057708718044818,coefficient
+delivery_min,Linear,5,weekday_Sat,-0.8479613285724712,coefficient
+delivery_min,Linear,5,weekday_Sun,-0.333173145631035,coefficient
+delivery_min,Linear,5,weekday_Thu,-0.8069221824325608,coefficient
+delivery_min,Linear,5,weekday_Tue,-0.13549535616992642,coefficient
+delivery_min,Linear,5,weekday_Wed,-0.8521546491327503,coefficient
+delivery_min,Linear,5,weather_Cloudy,0.8017128641418771,coefficient
+delivery_min,Linear,5,weather_Fog,4.2861473938111505,coefficient
+delivery_min,Linear,5,weather_Rain,7.387147846504508,coefficient
+delivery_min,Linear,5,weather_Storm,13.327399896725376,coefficient
+delivery_min,Linear,5,weather_Unknown,3.2282764587010764,coefficient
+delivery_min,Linear,5,traffic_Jam,13.925813106027226,coefficient
+delivery_min,Linear,5,traffic_Low,-10.559083123353908,coefficient
+delivery_min,Linear,5,traffic_Medium,-6.006761807887287,coefficient
+delivery_min,Linear,5,vehicle_e-bike,-15.137964060294872,coefficient
+delivery_min,Linear,5,vehicle_motorbike,-18.726123296160665,coefficient
+delivery_min,Linear,5,vehicle_scooter,-17.267310217367214,coefficient
+delivery_min,Ridge,1,distance_km,10.00866040000048,coefficient
+delivery_min,Ridge,1,restaurant_prep_min,6.125774937370041,coefficient
+delivery_min,Ridge,1,items,0.7677794500016218,coefficient
+delivery_min,Ridge,1,order_hour,-1.3284373112888617,coefficient
+delivery_min,Ridge,1,rider_rating,-0.9468534694625963,coefficient
+delivery_min,Ridge,1,rider_experience_months,-1.4477197891498221,coefficient
+delivery_min,Ridge,1,festival_day,1.3924468494226063,coefficient
+delivery_min,Ridge,1,multiple_deliveries,3.7230903898224716,coefficient
+delivery_min,Ridge,1,restaurant_rating,0.023037827148858984,coefficient
+delivery_min,Ridge,1,peak,1.5603028828533487,coefficient
+delivery_min,Ridge,1,bad_weather,-0.013501663604184243,coefficient
+delivery_min,Ridge,1,road_km,6.953853241656074,coefficient
+delivery_min,Ridge,1,early_months,0.022128154483679233,coefficient
+delivery_min,Ridge,1,weekend,0.03286421707825364,coefficient
+delivery_min,Ridge,1,festival_peak,-0.04447466585613583,coefficient
+delivery_min,Ridge,1,hour_sin,-0.736043094043971,coefficient
+delivery_min,Ridge,1,hour_cos,1.1128743088784874,coefficient
+delivery_min,Ridge,1,prep_per_item,0.22763688177313254,coefficient
+delivery_min,Ridge,1,km_Medium,0.17196822362685116,coefficient
+delivery_min,Ridge,1,km_High,1.309643727991878,coefficient
+delivery_min,Ridge,1,km_Jam,4.036919767680828,coefficient
+delivery_min,Ridge,1,km_bicycle,4.481231675145455,coefficient
+delivery_min,Ridge,1,km_e-bike,1.8631311970106748,coefficient
+delivery_min,Ridge,1,km_scooter,1.0467818431763087,coefficient
+delivery_min,Ridge,1,km_Cloudy,0.33877030301098443,coefficient
+delivery_min,Ridge,1,km_Fog,0.5514953835612101,coefficient
+delivery_min,Ridge,1,km_Storm,2.3915139720728673,coefficient
+delivery_min,Ridge,1,km_Rain,1.6541007168115767,coefficient
+delivery_min,Ridge,1,km_Unknown,0.3794827388385031,coefficient
+delivery_min,Ridge,1,stress_km,2.084125241421632,coefficient
+delivery_min,Ridge,1,bike_jam_km,0.6830298878246829,coefficient
+delivery_min,Ridge,1,city_Delhi,-2.39606871157561,coefficient
+delivery_min,Ridge,1,city_Hyderabad,-4.347620318836825,coefficient
+delivery_min,Ridge,1,city_Mumbai,-0.5195634404436051,coefficient
+delivery_min,Ridge,1,city_Pune,-4.4346680748545415,coefficient
+delivery_min,Ridge,1,weekday_Mon,-0.25806660922573393,coefficient
+delivery_min,Ridge,1,weekday_Sat,-0.18108648627366067,coefficient
+delivery_min,Ridge,1,weekday_Sun,0.19580194178365612,coefficient
+delivery_min,Ridge,1,weekday_Thu,-0.08189232343835118,coefficient
+delivery_min,Ridge,1,weekday_Tue,0.01585475955648073,coefficient
+delivery_min,Ridge,1,weekday_Wed,-0.21353416973013306,coefficient
+delivery_min,Ridge,1,weather_Cloudy,0.0001265646095793118,coefficient
+delivery_min,Ridge,1,weather_Fog,-0.1942539266668613,coefficient
+delivery_min,Ridge,1,weather_Rain,-0.32190565375598157,coefficient
+delivery_min,Ridge,1,weather_Storm,0.5100647344576338,coefficient
+delivery_min,Ridge,1,weather_Unknown,0.7803166381186117,coefficient
+delivery_min,Ridge,1,traffic_Jam,0.6108694035938262,coefficient
+delivery_min,Ridge,1,traffic_Low,-0.02712178565465396,coefficient
+delivery_min,Ridge,1,traffic_Medium,-0.0682592714508104,coefficient
+delivery_min,Ridge,1,vehicle_e-bike,0.004493424706479249,coefficient
+delivery_min,Ridge,1,vehicle_motorbike,0.2884601755197435,coefficient
+delivery_min,Ridge,1,vehicle_scooter,0.45150492907831036,coefficient
+delivery_min,Ridge,1,band_new,-0.40359441880463887,coefficient
+delivery_min,Ridge,1,band_regular,0.019733071448847825,coefficient
+delivery_min,Ridge,1,band_senior,0.004521563970639835,coefficient
+delivery_min,Ridge,2,distance_km,9.942215753461445,coefficient
+delivery_min,Ridge,2,restaurant_prep_min,6.078319570715446,coefficient
+delivery_min,Ridge,2,items,0.7900454809181096,coefficient
+delivery_min,Ridge,2,order_hour,-1.021811273838592,coefficient
+delivery_min,Ridge,2,rider_rating,-0.9433093172657555,coefficient
+delivery_min,Ridge,2,rider_experience_months,-1.5517381439688778,coefficient
+delivery_min,Ridge,2,festival_day,1.4421560268513258,coefficient
+delivery_min,Ridge,2,multiple_deliveries,3.7957861099927572,coefficient
+delivery_min,Ridge,2,restaurant_rating,-0.005546552480642158,coefficient
+delivery_min,Ridge,2,peak,1.4173446215459908,coefficient
+delivery_min,Ridge,2,bad_weather,0.11269876426649358,coefficient
+delivery_min,Ridge,2,road_km,6.878332824868461,coefficient
+delivery_min,Ridge,2,early_months,-0.0024042282639989455,coefficient
+delivery_min,Ridge,2,weekend,-0.024402637426297117,coefficient
+delivery_min,Ridge,2,festival_peak,-0.059430419786705276,coefficient
+delivery_min,Ridge,2,hour_sin,-0.5605911638343479,coefficient
+delivery_min,Ridge,2,hour_cos,0.9872822733550165,coefficient
+delivery_min,Ridge,2,prep_per_item,0.3146266286002249,coefficient
+delivery_min,Ridge,2,km_Medium,-0.12707014288771654,coefficient
+delivery_min,Ridge,2,km_High,1.3581689657775178,coefficient
+delivery_min,Ridge,2,km_Jam,4.087001621931581,coefficient
+delivery_min,Ridge,2,km_bicycle,5.180957815784712,coefficient
+delivery_min,Ridge,2,km_e-bike,2.0778000634746308,coefficient
+delivery_min,Ridge,2,km_scooter,1.2179683613369374,coefficient
+delivery_min,Ridge,2,km_Cloudy,0.2749408582415148,coefficient
+delivery_min,Ridge,2,km_Fog,0.40634509324971485,coefficient
+delivery_min,Ridge,2,km_Storm,2.1499430470963796,coefficient
+delivery_min,Ridge,2,km_Rain,1.556343346152358,coefficient
+delivery_min,Ridge,2,km_Unknown,0.5378646156021516,coefficient
+delivery_min,Ridge,2,stress_km,2.3741929960300894,coefficient
+delivery_min,Ridge,2,bike_jam_km,0.5504084719335987,coefficient
+delivery_min,Ridge,2,city_Delhi,-2.4535800883620413,coefficient
+delivery_min,Ridge,2,city_Hyderabad,-4.3817001041516095,coefficient
+delivery_min,Ridge,2,city_Mumbai,-0.6397905587537291,coefficient
+delivery_min,Ridge,2,city_Pune,-4.696359086341661,coefficient
+delivery_min,Ridge,2,weekday_Mon,-0.24133297322821076,coefficient
+delivery_min,Ridge,2,weekday_Sat,-0.19081179991871897,coefficient
+delivery_min,Ridge,2,weekday_Sun,0.17987380776765324,coefficient
+delivery_min,Ridge,2,weekday_Thu,-0.19198001966671926,coefficient
+delivery_min,Ridge,2,weekday_Tue,-0.014668143900421112,coefficient
+delivery_min,Ridge,2,weekday_Wed,-0.28864537724604855,coefficient
+delivery_min,Ridge,2,weather_Cloudy,0.11074624630210173,coefficient
+delivery_min,Ridge,2,weather_Fog,-0.17331451459342814,coefficient
+delivery_min,Ridge,2,weather_Rain,-0.45249633965910613,coefficient
+delivery_min,Ridge,2,weather_Storm,0.6771586852255816,coefficient
+delivery_min,Ridge,2,weather_Unknown,0.38877810550578407,coefficient
+delivery_min,Ridge,2,traffic_Jam,0.29157439664276047,coefficient
+delivery_min,Ridge,2,traffic_Low,0.09358821047167909,coefficient
+delivery_min,Ridge,2,traffic_Medium,0.4876319971317249,coefficient
+delivery_min,Ridge,2,vehicle_e-bike,-0.46953430544697167,coefficient
+delivery_min,Ridge,2,vehicle_motorbike,0.36085818950541043,coefficient
+delivery_min,Ridge,2,vehicle_scooter,0.09352978341224878,coefficient
+delivery_min,Ridge,2,band_new,-0.3248097768484402,coefficient
+delivery_min,Ridge,2,band_regular,-0.023520028362217383,coefficient
+delivery_min,Ridge,2,band_senior,0.04998530976860336,coefficient
+delivery_min,Ridge,3,distance_km,10.109802815997963,coefficient
+delivery_min,Ridge,3,restaurant_prep_min,5.980145421799978,coefficient
+delivery_min,Ridge,3,items,0.8663710970396787,coefficient
+delivery_min,Ridge,3,order_hour,-1.097805526905713,coefficient
+delivery_min,Ridge,3,rider_rating,-0.9534725735461931,coefficient
+delivery_min,Ridge,3,rider_experience_months,-1.5977315193675552,coefficient
+delivery_min,Ridge,3,festival_day,1.4074455101723085,coefficient
+delivery_min,Ridge,3,multiple_deliveries,3.761538237647998,coefficient
+delivery_min,Ridge,3,restaurant_rating,-0.02932930628447314,coefficient
+delivery_min,Ridge,3,peak,1.5762614837516578,coefficient
+delivery_min,Ridge,3,bad_weather,-0.07888272133871646,coefficient
+delivery_min,Ridge,3,road_km,6.904056734715006,coefficient
+delivery_min,Ridge,3,early_months,0.014034569045911884,coefficient
+delivery_min,Ridge,3,weekend,0.05717140250708387,coefficient
+delivery_min,Ridge,3,festival_peak,-0.13387183436635441,coefficient
+delivery_min,Ridge,3,hour_sin,-0.6153799290655025,coefficient
+delivery_min,Ridge,3,hour_cos,0.9368214148749852,coefficient
+delivery_min,Ridge,3,prep_per_item,0.3243165227388718,coefficient
+delivery_min,Ridge,3,km_Medium,-0.025427322033732894,coefficient
+delivery_min,Ridge,3,km_High,1.3666348332505824,coefficient
+delivery_min,Ridge,3,km_Jam,3.8793769212093197,coefficient
+delivery_min,Ridge,3,km_bicycle,4.972377911915594,coefficient
+delivery_min,Ridge,3,km_e-bike,1.979276787799776,coefficient
+delivery_min,Ridge,3,km_scooter,0.8686386018427138,coefficient
+delivery_min,Ridge,3,km_Cloudy,0.40725147872529466,coefficient
+delivery_min,Ridge,3,km_Fog,0.7527268957566494,coefficient
+delivery_min,Ridge,3,km_Storm,2.2984551139083353,coefficient
+delivery_min,Ridge,3,km_Rain,1.8870299403145872,coefficient
+delivery_min,Ridge,3,km_Unknown,0.5539661610204502,coefficient
+delivery_min,Ridge,3,stress_km,2.1379880820448682,coefficient
+delivery_min,Ridge,3,bike_jam_km,0.7836853064253905,coefficient
+delivery_min,Ridge,3,city_Delhi,-2.2493019931751714,coefficient
+delivery_min,Ridge,3,city_Hyderabad,-4.462910586750838,coefficient
+delivery_min,Ridge,3,city_Mumbai,-0.6059329134623752,coefficient
+delivery_min,Ridge,3,city_Pune,-4.653109566067221,coefficient
+delivery_min,Ridge,3,weekday_Mon,-0.018953593641587194,coefficient
+delivery_min,Ridge,3,weekday_Sat,-0.15508977458375212,coefficient
+delivery_min,Ridge,3,weekday_Sun,0.1809737420726169,coefficient
+delivery_min,Ridge,3,weekday_Thu,-0.02474601964879668,coefficient
+delivery_min,Ridge,3,weekday_Tue,0.19760806377350837,coefficient
+delivery_min,Ridge,3,weekday_Wed,-0.22067241962858777,coefficient
+delivery_min,Ridge,3,weather_Cloudy,-0.24854451842775574,coefficient
+delivery_min,Ridge,3,weather_Fog,-0.15152337412292352,coefficient
+delivery_min,Ridge,3,weather_Rain,-0.4728546963448949,coefficient
+delivery_min,Ridge,3,weather_Storm,0.5889961474603437,coefficient
+delivery_min,Ridge,3,weather_Unknown,0.18237408600525606,coefficient
+delivery_min,Ridge,3,traffic_Jam,0.4897532540153504,coefficient
+delivery_min,Ridge,3,traffic_Low,0.32498159451461067,coefficient
+delivery_min,Ridge,3,traffic_Medium,0.46161834983551414,coefficient
+delivery_min,Ridge,3,vehicle_e-bike,-0.22481862902988814,coefficient
+delivery_min,Ridge,3,vehicle_motorbike,0.11833200413193486,coefficient
+delivery_min,Ridge,3,vehicle_scooter,0.42264361085696067,coefficient
+delivery_min,Ridge,3,band_new,-0.2651350838898359,coefficient
+delivery_min,Ridge,3,band_regular,0.09962803855825612,coefficient
+delivery_min,Ridge,3,band_senior,0.24674831477606077,coefficient
+delivery_min,Ridge,4,distance_km,10.139135009853108,coefficient
+delivery_min,Ridge,4,restaurant_prep_min,6.016264759871694,coefficient
+delivery_min,Ridge,4,items,0.7828593868438938,coefficient
+delivery_min,Ridge,4,order_hour,-0.8857639164877958,coefficient
+delivery_min,Ridge,4,rider_rating,-0.9100038971261203,coefficient
+delivery_min,Ridge,4,rider_experience_months,-1.546908872261432,coefficient
+delivery_min,Ridge,4,festival_day,1.4622506106531499,coefficient
+delivery_min,Ridge,4,multiple_deliveries,3.775098518601957,coefficient
+delivery_min,Ridge,4,restaurant_rating,0.011183771143129682,coefficient
+delivery_min,Ridge,4,peak,1.5273605831116153,coefficient
+delivery_min,Ridge,4,bad_weather,-0.018420914707384387,coefficient
+delivery_min,Ridge,4,road_km,7.024259221754205,coefficient
+delivery_min,Ridge,4,early_months,-0.02346391595129696,coefficient
+delivery_min,Ridge,4,weekend,0.04949952607913118,coefficient
+delivery_min,Ridge,4,festival_peak,-0.07973798222875456,coefficient
+delivery_min,Ridge,4,hour_sin,-0.5867816459922638,coefficient
+delivery_min,Ridge,4,hour_cos,0.8399699731912741,coefficient
+delivery_min,Ridge,4,prep_per_item,0.30255678819598847,coefficient
+delivery_min,Ridge,4,km_Medium,-0.10056002465929988,coefficient
+delivery_min,Ridge,4,km_High,1.4544842655170158,coefficient
+delivery_min,Ridge,4,km_Jam,4.076055626302772,coefficient
+delivery_min,Ridge,4,km_bicycle,4.939189562044459,coefficient
+delivery_min,Ridge,4,km_e-bike,1.985681100365015,coefficient
+delivery_min,Ridge,4,km_scooter,1.0728415673521097,coefficient
+delivery_min,Ridge,4,km_Cloudy,0.2269383980497435,coefficient
+delivery_min,Ridge,4,km_Fog,0.6004392513491398,coefficient
+delivery_min,Ridge,4,km_Storm,2.2677715736225057,coefficient
+delivery_min,Ridge,4,km_Rain,1.7707350584888089,coefficient
+delivery_min,Ridge,4,km_Unknown,0.28928230114996983,coefficient
+delivery_min,Ridge,4,stress_km,2.256277932514888,coefficient
+delivery_min,Ridge,4,bike_jam_km,0.66163346273471,coefficient
+delivery_min,Ridge,4,city_Delhi,-2.46828982387757,coefficient
+delivery_min,Ridge,4,city_Hyderabad,-4.371312286389364,coefficient
+delivery_min,Ridge,4,city_Mumbai,-0.6682387365072557,coefficient
+delivery_min,Ridge,4,city_Pune,-4.599283459635392,coefficient
+delivery_min,Ridge,4,weekday_Mon,-0.3282382536111936,coefficient
+delivery_min,Ridge,4,weekday_Sat,-0.14234255697030065,coefficient
+delivery_min,Ridge,4,weekday_Sun,0.1646947188297468,coefficient
+delivery_min,Ridge,4,weekday_Thu,-0.15671223906151,coefficient
+delivery_min,Ridge,4,weekday_Tue,0.21519045430728212,coefficient
+delivery_min,Ridge,4,weekday_Wed,-0.16204281497861808,coefficient
+delivery_min,Ridge,4,weather_Cloudy,0.08437408204984317,coefficient
+delivery_min,Ridge,4,weather_Fog,-0.4712802647926578,coefficient
+delivery_min,Ridge,4,weather_Rain,-0.5967405674191129,coefficient
+delivery_min,Ridge,4,weather_Storm,1.059675500971916,coefficient
+delivery_min,Ridge,4,weather_Unknown,0.967146048541785,coefficient
+delivery_min,Ridge,4,traffic_Jam,0.48488777301528824,coefficient
+delivery_min,Ridge,4,traffic_Low,0.31848815846843365,coefficient
+delivery_min,Ridge,4,traffic_Medium,0.5413628236409324,coefficient
+delivery_min,Ridge,4,vehicle_e-bike,0.016979611269356314,coefficient
+delivery_min,Ridge,4,vehicle_motorbike,0.24334528523741542,coefficient
+delivery_min,Ridge,4,vehicle_scooter,0.18981933234933893,coefficient
+delivery_min,Ridge,4,band_new,-0.24896784378648462,coefficient
+delivery_min,Ridge,4,band_regular,0.18161942391323216,coefficient
+delivery_min,Ridge,4,band_senior,0.03038820563602809,coefficient
+delivery_min,Ridge,5,distance_km,9.617867426759156,coefficient
+delivery_min,Ridge,5,restaurant_prep_min,6.055410119921648,coefficient
+delivery_min,Ridge,5,items,0.8378504605908046,coefficient
+delivery_min,Ridge,5,order_hour,-0.9273969708925509,coefficient
+delivery_min,Ridge,5,rider_rating,-0.9802757036627275,coefficient
+delivery_min,Ridge,5,rider_experience_months,-1.5209416411052905,coefficient
+delivery_min,Ridge,5,festival_day,1.4429747558498525,coefficient
+delivery_min,Ridge,5,multiple_deliveries,3.7263812525009437,coefficient
+delivery_min,Ridge,5,restaurant_rating,0.05545210556925536,coefficient
+delivery_min,Ridge,5,peak,1.537255369586313,coefficient
+delivery_min,Ridge,5,bad_weather,0.14358392681464,coefficient
+delivery_min,Ridge,5,road_km,7.000894986699173,coefficient
+delivery_min,Ridge,5,early_months,-0.06246082028222286,coefficient
+delivery_min,Ridge,5,weekend,-0.03407526831426462,coefficient
+delivery_min,Ridge,5,festival_peak,-0.10546030143275865,coefficient
+delivery_min,Ridge,5,hour_sin,-0.516246795825875,coefficient
+delivery_min,Ridge,5,hour_cos,0.8307296790011821,coefficient
+delivery_min,Ridge,5,prep_per_item,0.3726212538253103,coefficient
+delivery_min,Ridge,5,km_Medium,0.26536071557443586,coefficient
+delivery_min,Ridge,5,km_High,1.6278799124845298,coefficient
+delivery_min,Ridge,5,km_Jam,3.9571097238929034,coefficient
+delivery_min,Ridge,5,km_bicycle,5.001038287998261,coefficient
+delivery_min,Ridge,5,km_e-bike,2.121447489989429,coefficient
+delivery_min,Ridge,5,km_scooter,1.3022255467590629,coefficient
+delivery_min,Ridge,5,km_Cloudy,0.23606013013912872,coefficient
+delivery_min,Ridge,5,km_Fog,0.3803473064218984,coefficient
+delivery_min,Ridge,5,km_Storm,2.218920978875066,coefficient
+delivery_min,Ridge,5,km_Rain,1.6840719366982468,coefficient
+delivery_min,Ridge,5,km_Unknown,0.5000099005874286,coefficient
+delivery_min,Ridge,5,stress_km,1.9563878092934182,coefficient
+delivery_min,Ridge,5,bike_jam_km,0.7465559435445094,coefficient
+delivery_min,Ridge,5,city_Delhi,-2.254864840864436,coefficient
+delivery_min,Ridge,5,city_Hyderabad,-4.3199189428154545,coefficient
+delivery_min,Ridge,5,city_Mumbai,-0.3708660900277739,coefficient
+delivery_min,Ridge,5,city_Pune,-4.613526907736207,coefficient
+delivery_min,Ridge,5,weekday_Mon,0.0012943553862716961,coefficient
+delivery_min,Ridge,5,weekday_Sat,-0.13427287579483524,coefficient
+delivery_min,Ridge,5,weekday_Sun,0.1188756331045888,coefficient
+delivery_min,Ridge,5,weekday_Thu,-0.1536361033737635,coefficient
+delivery_min,Ridge,5,weekday_Tue,0.05392494160308805,coefficient
+delivery_min,Ridge,5,weekday_Wed,-0.3497963036653075,coefficient
+delivery_min,Ridge,5,weather_Cloudy,0.14753493507609303,coefficient
+delivery_min,Ridge,5,weather_Fog,-0.16271397159224757,coefficient
+delivery_min,Ridge,5,weather_Rain,-0.44924413781261335,coefficient
+delivery_min,Ridge,5,weather_Storm,0.6764051279378076,coefficient
+delivery_min,Ridge,5,weather_Unknown,0.37691196129645826,coefficient
+delivery_min,Ridge,5,traffic_Jam,0.5399851678888039,coefficient
+delivery_min,Ridge,5,traffic_Low,0.6862170527936522,coefficient
+delivery_min,Ridge,5,traffic_Medium,0.4940211434041549,coefficient
+delivery_min,Ridge,5,vehicle_e-bike,-0.8796135833139904,coefficient
+delivery_min,Ridge,5,vehicle_motorbike,-0.03438107997839234,coefficient
+delivery_min,Ridge,5,vehicle_scooter,-0.34783700956114555,coefficient
+delivery_min,Ridge,5,band_new,-0.42869688918701365,coefficient
+delivery_min,Ridge,5,band_regular,0.16341239067192,coefficient
+delivery_min,Ridge,5,band_senior,0.18568356540698575,coefficient
+delivery_min,Lasso,1,distance_km,9.299646934893369,coefficient
+delivery_min,Lasso,1,restaurant_prep_min,6.171183895941774,coefficient
+delivery_min,Lasso,1,items,0.7096424874738824,coefficient
+delivery_min,Lasso,1,order_hour,-1.0388460729769742,coefficient
+delivery_min,Lasso,1,rider_rating,-0.938242048860824,coefficient
+delivery_min,Lasso,1,rider_experience_months,-1.45498426096727,coefficient
+delivery_min,Lasso,1,festival_day,1.3700001064787293,coefficient
+delivery_min,Lasso,1,multiple_deliveries,3.71914741883463,coefficient
+delivery_min,Lasso,1,restaurant_rating,0.014739291569102532,coefficient
+delivery_min,Lasso,1,peak,1.5314996648835182,coefficient
+delivery_min,Lasso,1,bad_weather,-0.0,coefficient
+delivery_min,Lasso,1,road_km,9.199536779673604,coefficient
+delivery_min,Lasso,1,early_months,0.12804894754973284,coefficient
+delivery_min,Lasso,1,weekend,0.0,coefficient
+delivery_min,Lasso,1,festival_peak,-0.016608005369869876,coefficient
+delivery_min,Lasso,1,hour_sin,-0.6015014566624208,coefficient
+delivery_min,Lasso,1,hour_cos,0.9122905305917819,coefficient
+delivery_min,Lasso,1,prep_per_item,0.15429328742593892,coefficient
+delivery_min,Lasso,1,km_Medium,-0.639760231345531,coefficient
+delivery_min,Lasso,1,km_High,0.0,coefficient
+delivery_min,Lasso,1,km_Jam,2.714023915776264,coefficient
+delivery_min,Lasso,1,km_bicycle,4.426511081379041,coefficient
+delivery_min,Lasso,1,km_e-bike,1.762139036857559,coefficient
+delivery_min,Lasso,1,km_scooter,1.0019426060885335,coefficient
+delivery_min,Lasso,1,km_Cloudy,0.3052542448889827,coefficient
+delivery_min,Lasso,1,km_Fog,0.45220130599662056,coefficient
+delivery_min,Lasso,1,km_Storm,2.4380526041210326,coefficient
+delivery_min,Lasso,1,km_Rain,1.5083907112425412,coefficient
+delivery_min,Lasso,1,km_Unknown,0.4769711628728783,coefficient
+delivery_min,Lasso,1,stress_km,2.1362961641066813,coefficient
+delivery_min,Lasso,1,bike_jam_km,0.6747032245204857,coefficient
+delivery_min,Lasso,1,city_Delhi,-2.3590985376291655,coefficient
+delivery_min,Lasso,1,city_Hyderabad,-4.354916023409054,coefficient
+delivery_min,Lasso,1,city_Mumbai,-0.4617226262804503,coefficient
+delivery_min,Lasso,1,city_Pune,-4.442204030459684,coefficient
+delivery_min,Lasso,1,weekday_Mon,-0.1333243840381084,coefficient
+delivery_min,Lasso,1,weekday_Sat,-0.0,coefficient
+delivery_min,Lasso,1,weekday_Sun,0.24935599622811178,coefficient
+delivery_min,Lasso,1,weekday_Thu,-0.0,coefficient
+delivery_min,Lasso,1,weekday_Tue,0.011265375045519747,coefficient
+delivery_min,Lasso,1,weekday_Wed,-0.07245672224980497,coefficient
+delivery_min,Lasso,1,weather_Cloudy,0.0,coefficient
+delivery_min,Lasso,1,weather_Fog,-0.0,coefficient
+delivery_min,Lasso,1,weather_Rain,-0.07641376434734365,coefficient
+delivery_min,Lasso,1,weather_Storm,0.0,coefficient
+delivery_min,Lasso,1,weather_Unknown,0.0038217182036500404,coefficient
+delivery_min,Lasso,1,traffic_Jam,0.343079192245884,coefficient
+delivery_min,Lasso,1,traffic_Low,-0.0,coefficient
+delivery_min,Lasso,1,traffic_Medium,-0.0,coefficient
+delivery_min,Lasso,1,vehicle_e-bike,-0.0,coefficient
+delivery_min,Lasso,1,vehicle_motorbike,0.0,coefficient
+delivery_min,Lasso,1,vehicle_scooter,0.2094470687832754,coefficient
+delivery_min,Lasso,1,band_new,-0.0,coefficient
+delivery_min,Lasso,1,band_regular,0.0,coefficient
+delivery_min,Lasso,1,band_senior,-0.0,coefficient
+delivery_min,Lasso,2,distance_km,9.226251157492959,coefficient
+delivery_min,Lasso,2,restaurant_prep_min,6.117150888691742,coefficient
+delivery_min,Lasso,2,items,0.7401998180213618,coefficient
+delivery_min,Lasso,2,order_hour,-0.6979969413449765,coefficient
+delivery_min,Lasso,2,rider_rating,-0.939922332445052,coefficient
+delivery_min,Lasso,2,rider_experience_months,-1.5198002078671249,coefficient
+delivery_min,Lasso,2,festival_day,1.4187084012371927,coefficient
+delivery_min,Lasso,2,multiple_deliveries,3.7866711180553727,coefficient
+delivery_min,Lasso,2,restaurant_rating,-0.0,coefficient
+delivery_min,Lasso,2,peak,1.3887667659431884,coefficient
+delivery_min,Lasso,2,bad_weather,0.001954374735508937,coefficient
+delivery_min,Lasso,2,road_km,9.102564260495548,coefficient
+delivery_min,Lasso,2,early_months,0.061463625571929616,coefficient
+delivery_min,Lasso,2,weekend,-0.0,coefficient
+delivery_min,Lasso,2,festival_peak,-0.030223042754411917,coefficient
+delivery_min,Lasso,2,hour_sin,-0.4138008820689153,coefficient
+delivery_min,Lasso,2,hour_cos,0.7547555407967399,coefficient
+delivery_min,Lasso,2,prep_per_item,0.25281204155918063,coefficient
+delivery_min,Lasso,2,km_Medium,-0.8583479690355184,coefficient
+delivery_min,Lasso,2,km_High,0.0,coefficient
+delivery_min,Lasso,2,km_Jam,2.773983059912533,coefficient
+delivery_min,Lasso,2,km_bicycle,5.132229773517883,coefficient
+delivery_min,Lasso,2,km_e-bike,1.9527083873719957,coefficient
+delivery_min,Lasso,2,km_scooter,1.1267883382020252,coefficient
+delivery_min,Lasso,2,km_Cloudy,0.2634681499860601,coefficient
+delivery_min,Lasso,2,km_Fog,0.357275013378207,coefficient
+delivery_min,Lasso,2,km_Storm,2.1916760492720595,coefficient
+delivery_min,Lasso,2,km_Rain,1.412522694779382,coefficient
+delivery_min,Lasso,2,km_Unknown,0.5714642058529196,coefficient
+delivery_min,Lasso,2,stress_km,2.4484060450737615,coefficient
+delivery_min,Lasso,2,bike_jam_km,0.5397997510616822,coefficient
+delivery_min,Lasso,2,city_Delhi,-2.437650714218619,coefficient
+delivery_min,Lasso,2,city_Hyderabad,-4.404496033472358,coefficient
+delivery_min,Lasso,2,city_Mumbai,-0.6025841186430626,coefficient
+delivery_min,Lasso,2,city_Pune,-4.721549410981765,coefficient
+delivery_min,Lasso,2,weekday_Mon,-0.06939600452007792,coefficient
+delivery_min,Lasso,2,weekday_Sat,-0.06546979153796385,coefficient
+delivery_min,Lasso,2,weekday_Sun,0.16729523506746924,coefficient
+delivery_min,Lasso,2,weekday_Thu,-0.011122836615456875,coefficient
+delivery_min,Lasso,2,weekday_Tue,0.036919172407235766,coefficient
+delivery_min,Lasso,2,weekday_Wed,-0.08976144200911472,coefficient
+delivery_min,Lasso,2,weather_Cloudy,0.05345155984353276,coefficient
+delivery_min,Lasso,2,weather_Fog,0.0,coefficient
+delivery_min,Lasso,2,weather_Rain,-0.0,coefficient
+delivery_min,Lasso,2,weather_Storm,0.39479778252544023,coefficient
+delivery_min,Lasso,2,weather_Unknown,0.0,coefficient
+delivery_min,Lasso,2,traffic_Jam,0.0,coefficient
+delivery_min,Lasso,2,traffic_Low,-0.0,coefficient
+delivery_min,Lasso,2,traffic_Medium,0.24968441825860466,coefficient
+delivery_min,Lasso,2,vehicle_e-bike,-0.3672573467878712,coefficient
+delivery_min,Lasso,2,vehicle_motorbike,0.11551569727728996,coefficient
+delivery_min,Lasso,2,vehicle_scooter,0.0,coefficient
+delivery_min,Lasso,2,band_new,-0.0,coefficient
+delivery_min,Lasso,2,band_regular,-0.0,coefficient
+delivery_min,Lasso,2,band_senior,0.0,coefficient
+delivery_min,Lasso,3,distance_km,9.499584166316989,coefficient
+delivery_min,Lasso,3,restaurant_prep_min,6.023357299929763,coefficient
+delivery_min,Lasso,3,items,0.8144054835056836,coefficient
+delivery_min,Lasso,3,order_hour,-0.7506072729318191,coefficient
+delivery_min,Lasso,3,rider_rating,-0.9479178125301416,coefficient
+delivery_min,Lasso,3,rider_experience_months,-1.5197707920241061,coefficient
+delivery_min,Lasso,3,festival_day,1.3831954623646707,coefficient
+delivery_min,Lasso,3,multiple_deliveries,3.7521076555216943,coefficient
+delivery_min,Lasso,3,restaurant_rating,-0.017573700017340974,coefficient
+delivery_min,Lasso,3,peak,1.5473244519545377,coefficient
+delivery_min,Lasso,3,bad_weather,-0.0,coefficient
+delivery_min,Lasso,3,road_km,9.023261793228707,coefficient
+delivery_min,Lasso,3,early_months,0.09571958307082276,coefficient
+delivery_min,Lasso,3,weekend,0.0007477354652149114,coefficient
+delivery_min,Lasso,3,festival_peak,-0.10522657712100521,coefficient
+delivery_min,Lasso,3,hour_sin,-0.45882303871353036,coefficient
+delivery_min,Lasso,3,hour_cos,0.6894492786911874,coefficient
+delivery_min,Lasso,3,prep_per_item,0.2546441597203131,coefficient
+delivery_min,Lasso,3,km_Medium,-0.7652721928045009,coefficient
+delivery_min,Lasso,3,km_High,0.0,coefficient
+delivery_min,Lasso,3,km_Jam,2.6374180621538867,coefficient
+delivery_min,Lasso,3,km_bicycle,4.948742787401255,coefficient
+delivery_min,Lasso,3,km_e-bike,1.8470331472391435,coefficient
+delivery_min,Lasso,3,km_scooter,0.8210772795846519,coefficient
+delivery_min,Lasso,3,km_Cloudy,0.2780884323885133,coefficient
+delivery_min,Lasso,3,km_Fog,0.6322334198545946,coefficient
+delivery_min,Lasso,3,km_Storm,2.332466039998013,coefficient
+delivery_min,Lasso,3,km_Rain,1.7214106245324503,coefficient
+delivery_min,Lasso,3,km_Unknown,0.5602090453499899,coefficient
+delivery_min,Lasso,3,stress_km,2.188374538463589,coefficient
+delivery_min,Lasso,3,bike_jam_km,0.7783263129299507,coefficient
+delivery_min,Lasso,3,city_Delhi,-2.2142106037379947,coefficient
+delivery_min,Lasso,3,city_Hyderabad,-4.487847138693999,coefficient
+delivery_min,Lasso,3,city_Mumbai,-0.5464320416142782,coefficient
+delivery_min,Lasso,3,city_Pune,-4.665179659062546,coefficient
+delivery_min,Lasso,3,weekday_Mon,-0.0,coefficient
+delivery_min,Lasso,3,weekday_Sat,-0.0,coefficient
+delivery_min,Lasso,3,weekday_Sun,0.2353950045963438,coefficient
+delivery_min,Lasso,3,weekday_Thu,-0.0,coefficient
+delivery_min,Lasso,3,weekday_Tue,0.13136897773127124,coefficient
+delivery_min,Lasso,3,weekday_Wed,-0.13054988617568158,coefficient
+delivery_min,Lasso,3,weather_Cloudy,-0.0,coefficient
+delivery_min,Lasso,3,weather_Fog,-0.0,coefficient
+delivery_min,Lasso,3,weather_Rain,-0.29957006820713233,coefficient
+delivery_min,Lasso,3,weather_Storm,0.0,coefficient
+delivery_min,Lasso,3,weather_Unknown,0.0,coefficient
+delivery_min,Lasso,3,traffic_Jam,0.0,coefficient
+delivery_min,Lasso,3,traffic_Low,0.0,coefficient
+delivery_min,Lasso,3,traffic_Medium,0.07907231455123488,coefficient
+delivery_min,Lasso,3,vehicle_e-bike,-0.0,coefficient
+delivery_min,Lasso,3,vehicle_motorbike,0.0,coefficient
+delivery_min,Lasso,3,vehicle_scooter,0.3533196484189955,coefficient
+delivery_min,Lasso,3,band_new,-0.0,coefficient
+delivery_min,Lasso,3,band_regular,-0.0,coefficient
+delivery_min,Lasso,3,band_senior,0.0,coefficient
+delivery_min,Lasso,4,distance_km,9.434966705415473,coefficient
+delivery_min,Lasso,4,restaurant_prep_min,6.058576180296923,coefficient
+delivery_min,Lasso,4,items,0.7309894523940295,coefficient
+delivery_min,Lasso,4,order_hour,-0.5461143153562932,coefficient
+delivery_min,Lasso,4,rider_rating,-0.9059415131678654,coefficient
+delivery_min,Lasso,4,rider_experience_months,-1.5603822001789869,coefficient
+delivery_min,Lasso,4,festival_day,1.4396699974602303,coefficient
+delivery_min,Lasso,4,multiple_deliveries,3.770314930210219,coefficient
+delivery_min,Lasso,4,restaurant_rating,0.00627470585603318,coefficient
+delivery_min,Lasso,4,peak,1.494688764553281,coefficient
+delivery_min,Lasso,4,bad_weather,-0.10867760625720498,coefficient
+delivery_min,Lasso,4,road_km,9.300181113653872,coefficient
+delivery_min,Lasso,4,early_months,0.052865092488269566,coefficient
+delivery_min,Lasso,4,weekend,0.03244507265902123,coefficient
+delivery_min,Lasso,4,festival_peak,-0.05089963460162156,coefficient
+delivery_min,Lasso,4,hour_sin,-0.4362377253879209,coefficient
+delivery_min,Lasso,4,hour_cos,0.6012300624196264,coefficient
+delivery_min,Lasso,4,prep_per_item,0.23561785821974815,coefficient
+delivery_min,Lasso,4,km_Medium,-0.893695641242428,coefficient
+delivery_min,Lasso,4,km_High,0.0,coefficient
+delivery_min,Lasso,4,km_Jam,2.7085243235623557,coefficient
+delivery_min,Lasso,4,km_bicycle,4.89401987942506,coefficient
+delivery_min,Lasso,4,km_e-bike,1.8939909358346068,coefficient
+delivery_min,Lasso,4,km_scooter,1.0319092793490783,coefficient
+delivery_min,Lasso,4,km_Cloudy,0.20045545684999627,coefficient
+delivery_min,Lasso,4,km_Fog,0.4825100099521195,coefficient
+delivery_min,Lasso,4,km_Storm,2.300090290643074,coefficient
+delivery_min,Lasso,4,km_Rain,1.6219398642754763,coefficient
+delivery_min,Lasso,4,km_Unknown,0.3787295807031141,coefficient
+delivery_min,Lasso,4,stress_km,2.3255979698380242,coefficient
+delivery_min,Lasso,4,bike_jam_km,0.6549948872374611,coefficient
+delivery_min,Lasso,4,city_Delhi,-2.4501198216979376,coefficient
+delivery_min,Lasso,4,city_Hyderabad,-4.3965662857960925,coefficient
+delivery_min,Lasso,4,city_Mumbai,-0.6288273089878351,coefficient
+delivery_min,Lasso,4,city_Pune,-4.624547899263131,coefficient
+delivery_min,Lasso,4,weekday_Mon,-0.1845191471444979,coefficient
+delivery_min,Lasso,4,weekday_Sat,-0.0,coefficient
+delivery_min,Lasso,4,weekday_Sun,0.21696002678656734,coefficient
+delivery_min,Lasso,4,weekday_Thu,-0.013397753772253173,coefficient
+delivery_min,Lasso,4,weekday_Tue,0.23774374634486278,coefficient
+delivery_min,Lasso,4,weekday_Wed,-0.0,coefficient
+delivery_min,Lasso,4,weather_Cloudy,0.06393285464593822,coefficient
+delivery_min,Lasso,4,weather_Fog,-0.0,coefficient
+delivery_min,Lasso,4,weather_Rain,-0.14279642807917092,coefficient
+delivery_min,Lasso,4,weather_Storm,0.8213696654444222,coefficient
+delivery_min,Lasso,4,weather_Unknown,0.2353320949458144,coefficient
+delivery_min,Lasso,4,traffic_Jam,0.0,coefficient
+delivery_min,Lasso,4,traffic_Low,0.0,coefficient
+delivery_min,Lasso,4,traffic_Medium,0.17203271898173272,coefficient
+delivery_min,Lasso,4,vehicle_e-bike,-0.0,coefficient
+delivery_min,Lasso,4,vehicle_motorbike,0.0,coefficient
+delivery_min,Lasso,4,vehicle_scooter,0.0,coefficient
+delivery_min,Lasso,4,band_new,-0.0,coefficient
+delivery_min,Lasso,4,band_regular,0.09909945164370847,coefficient
+delivery_min,Lasso,4,band_senior,-0.0,coefficient
+delivery_min,Lasso,5,distance_km,8.874879510090494,coefficient
+delivery_min,Lasso,5,restaurant_prep_min,6.094106554464397,coefficient
+delivery_min,Lasso,5,items,0.7938607927377409,coefficient
+delivery_min,Lasso,5,order_hour,-0.5877913667801709,coefficient
+delivery_min,Lasso,5,rider_rating,-0.9795342957701756,coefficient
+delivery_min,Lasso,5,rider_experience_months,-1.4949684218777461,coefficient
+delivery_min,Lasso,5,festival_day,1.4224088825623347,coefficient
+delivery_min,Lasso,5,multiple_deliveries,3.718465045669667,coefficient
+delivery_min,Lasso,5,restaurant_rating,0.045188700186199166,coefficient
+delivery_min,Lasso,5,peak,1.5116297114993547,coefficient
+delivery_min,Lasso,5,bad_weather,0.018541044111998205,coefficient
+delivery_min,Lasso,5,road_km,9.451684572523057,coefficient
+delivery_min,Lasso,5,early_months,0.08368531997485319,coefficient
+delivery_min,Lasso,5,weekend,-0.0,coefficient
+delivery_min,Lasso,5,festival_peak,-0.07467613801951278,coefficient
+delivery_min,Lasso,5,hour_sin,-0.3628982516585167,coefficient
+delivery_min,Lasso,5,hour_cos,0.5893270528252724,coefficient
+delivery_min,Lasso,5,prep_per_item,0.3156739372460248,coefficient
+delivery_min,Lasso,5,km_Medium,-0.618909747151081,coefficient
+delivery_min,Lasso,5,km_High,0.0,coefficient
+delivery_min,Lasso,5,km_Jam,2.4836101188474364,coefficient
+delivery_min,Lasso,5,km_bicycle,5.01254160736613,coefficient
+delivery_min,Lasso,5,km_e-bike,1.992557707539583,coefficient
+delivery_min,Lasso,5,km_scooter,1.1704869322170337,coefficient
+delivery_min,Lasso,5,km_Cloudy,0.22936731849638495,coefficient
+delivery_min,Lasso,5,km_Fog,0.36095770974627855,coefficient
+delivery_min,Lasso,5,km_Storm,2.29042019314185,coefficient
+delivery_min,Lasso,5,km_Rain,1.576559528775149,coefficient
+delivery_min,Lasso,5,km_Unknown,0.531590217101148,coefficient
+delivery_min,Lasso,5,stress_km,2.005270066056478,coefficient
+delivery_min,Lasso,5,bike_jam_km,0.7479236799507375,coefficient
+delivery_min,Lasso,5,city_Delhi,-2.227847497046704,coefficient
+delivery_min,Lasso,5,city_Hyderabad,-4.3370873487078345,coefficient
+delivery_min,Lasso,5,city_Mumbai,-0.31995101382817265,coefficient
+delivery_min,Lasso,5,city_Pune,-4.627656871347131,coefficient
+delivery_min,Lasso,5,weekday_Mon,0.0,coefficient
+delivery_min,Lasso,5,weekday_Sat,-0.1255078039460339,coefficient
+delivery_min,Lasso,5,weekday_Sun,0.0,coefficient
+delivery_min,Lasso,5,weekday_Thu,-0.060170547004763486,coefficient
+delivery_min,Lasso,5,weekday_Tue,0.01942295107815928,coefficient
+delivery_min,Lasso,5,weekday_Wed,-0.2450038966918386,coefficient
+delivery_min,Lasso,5,weather_Cloudy,0.07565116618738714,coefficient
+delivery_min,Lasso,5,weather_Fog,0.0,coefficient
+delivery_min,Lasso,5,weather_Rain,-0.0,coefficient
+delivery_min,Lasso,5,weather_Storm,0.3260588256898697,coefficient
+delivery_min,Lasso,5,weather_Unknown,0.0,coefficient
+delivery_min,Lasso,5,traffic_Jam,0.0,coefficient
+delivery_min,Lasso,5,traffic_Low,0.21646352145492057,coefficient
+delivery_min,Lasso,5,traffic_Medium,0.03595984285029758,coefficient
+delivery_min,Lasso,5,vehicle_e-bike,-0.42657001881860895,coefficient
+delivery_min,Lasso,5,vehicle_motorbike,0.06599799055180353,coefficient
+delivery_min,Lasso,5,vehicle_scooter,-0.0,coefficient
+delivery_min,Lasso,5,band_new,-0.0,coefficient
+delivery_min,Lasso,5,band_regular,0.0,coefficient
+delivery_min,Lasso,5,band_senior,-0.0,coefficient
+delivery_min,ElasticNet,1,distance_km,9.846177198072732,coefficient
+delivery_min,ElasticNet,1,restaurant_prep_min,6.10199602892956,coefficient
+delivery_min,ElasticNet,1,items,0.7649319314078266,coefficient
+delivery_min,ElasticNet,1,order_hour,-1.0547187364402133,coefficient
+delivery_min,ElasticNet,1,rider_rating,-0.939367889826748,coefficient
+delivery_min,ElasticNet,1,rider_experience_months,-1.4481530942249559,coefficient
+delivery_min,ElasticNet,1,festival_day,1.3734763912185355,coefficient
+delivery_min,ElasticNet,1,multiple_deliveries,3.705224130519626,coefficient
+delivery_min,ElasticNet,1,restaurant_rating,0.025163515502382598,coefficient
+delivery_min,ElasticNet,1,peak,1.5268475816533262,coefficient
+delivery_min,ElasticNet,1,bad_weather,-0.05057912979121804,coefficient
+delivery_min,ElasticNet,1,road_km,7.3199273724265925,coefficient
+delivery_min,ElasticNet,1,early_months,0.07455451011897468,coefficient
+delivery_min,ElasticNet,1,weekend,0.0,coefficient
+delivery_min,ElasticNet,1,festival_peak,-0.026702896285756204,coefficient
+delivery_min,ElasticNet,1,hour_sin,-0.614414900075819,coefficient
+delivery_min,ElasticNet,1,hour_cos,0.926128660409628,coefficient
+delivery_min,ElasticNet,1,prep_per_item,0.23291661039095957,coefficient
+delivery_min,ElasticNet,1,km_Medium,0.06161919298617063,coefficient
+delivery_min,ElasticNet,1,km_High,1.1038503371192678,coefficient
+delivery_min,ElasticNet,1,km_Jam,3.8277742984024035,coefficient
+delivery_min,ElasticNet,1,km_bicycle,4.420138661158961,coefficient
+delivery_min,ElasticNet,1,km_e-bike,1.8162419980917808,coefficient
+delivery_min,ElasticNet,1,km_scooter,1.0643206303240687,coefficient
+delivery_min,ElasticNet,1,km_Cloudy,0.34033294621996124,coefficient
+delivery_min,ElasticNet,1,km_Fog,0.5161683420865377,coefficient
+delivery_min,ElasticNet,1,km_Storm,2.4244076807340704,coefficient
+delivery_min,ElasticNet,1,km_Rain,1.6153199277824704,coefficient
+delivery_min,ElasticNet,1,km_Unknown,0.43806808508489176,coefficient
+delivery_min,ElasticNet,1,stress_km,2.1051470582599117,coefficient
+delivery_min,ElasticNet,1,bike_jam_km,0.678358563369233,coefficient
+delivery_min,ElasticNet,1,city_Delhi,-2.1284018268315807,coefficient
+delivery_min,ElasticNet,1,city_Hyderabad,-4.060018092853058,coefficient
+delivery_min,ElasticNet,1,city_Mumbai,-0.2833901165534904,coefficient
+delivery_min,ElasticNet,1,city_Pune,-4.137115620315807,coefficient
+delivery_min,ElasticNet,1,weekday_Mon,-0.18050012095540272,coefficient
+delivery_min,ElasticNet,1,weekday_Sat,-0.03670227646464106,coefficient
+delivery_min,ElasticNet,1,weekday_Sun,0.2880720294160384,coefficient
+delivery_min,ElasticNet,1,weekday_Thu,-0.0,coefficient
+delivery_min,ElasticNet,1,weekday_Tue,0.031154271674038718,coefficient
+delivery_min,ElasticNet,1,weekday_Wed,-0.12000236820994037,coefficient
+delivery_min,ElasticNet,1,weather_Cloudy,-0.0,coefficient
+delivery_min,ElasticNet,1,weather_Fog,-0.0,coefficient
+delivery_min,ElasticNet,1,weather_Rain,-0.16395053282570765,coefficient
+delivery_min,ElasticNet,1,weather_Storm,0.3417085558291958,coefficient
+delivery_min,ElasticNet,1,weather_Unknown,0.35216869691661795,coefficient
+delivery_min,ElasticNet,1,traffic_Jam,0.5258925510509125,coefficient
+delivery_min,ElasticNet,1,traffic_Low,-0.0,coefficient
+delivery_min,ElasticNet,1,traffic_Medium,-0.06305368258318068,coefficient
+delivery_min,ElasticNet,1,vehicle_e-bike,-0.11927211764771312,coefficient
+delivery_min,ElasticNet,1,vehicle_motorbike,0.01561575191458014,coefficient
+delivery_min,ElasticNet,1,vehicle_scooter,0.14915290869032466,coefficient
+delivery_min,ElasticNet,1,band_new,-0.20976944691681074,coefficient
+delivery_min,ElasticNet,1,band_regular,0.0,coefficient
+delivery_min,ElasticNet,1,band_senior,-0.003934532856603452,coefficient
+delivery_min,ElasticNet,2,distance_km,9.834520340554512,coefficient
+delivery_min,ElasticNet,2,restaurant_prep_min,6.049559306720327,coefficient
+delivery_min,ElasticNet,2,items,0.7927326244629731,coefficient
+delivery_min,ElasticNet,2,order_hour,-0.7793913723464876,coefficient
+delivery_min,ElasticNet,2,rider_rating,-0.9382494232438464,coefficient
+delivery_min,ElasticNet,2,rider_experience_months,-1.5116607944508702,coefficient
+delivery_min,ElasticNet,2,festival_day,1.4218979767826767,coefficient
+delivery_min,ElasticNet,2,multiple_deliveries,3.7745820106642447,coefficient
+delivery_min,ElasticNet,2,restaurant_rating,-0.0,coefficient
+delivery_min,ElasticNet,2,peak,1.3906880414784617,coefficient
+delivery_min,ElasticNet,2,bad_weather,0.0012258310498631218,coefficient
+delivery_min,ElasticNet,2,road_km,7.0000988913632085,coefficient
+delivery_min,ElasticNet,2,early_months,0.016478461865276014,coefficient
+delivery_min,ElasticNet,2,weekend,-0.0,coefficient
+delivery_min,ElasticNet,2,festival_peak,-0.04161528649003418,coefficient
+delivery_min,ElasticNet,2,hour_sin,-0.45476337146785206,coefficient
+delivery_min,ElasticNet,2,hour_cos,0.8174063816809486,coefficient
+delivery_min,ElasticNet,2,prep_per_item,0.3254639718426341,coefficient
+delivery_min,ElasticNet,2,km_Medium,-0.08738178663884372,coefficient
+delivery_min,ElasticNet,2,km_High,1.258312380009114,coefficient
+delivery_min,ElasticNet,2,km_Jam,4.026102892539636,coefficient
+delivery_min,ElasticNet,2,km_bicycle,5.143271560841607,coefficient
+delivery_min,ElasticNet,2,km_e-bike,2.0190878265037577,coefficient
+delivery_min,ElasticNet,2,km_scooter,1.2110919123645976,coefficient
+delivery_min,ElasticNet,2,km_Cloudy,0.3231601105556698,coefficient
+delivery_min,ElasticNet,2,km_Fog,0.4192009108070148,coefficient
+delivery_min,ElasticNet,2,km_Storm,2.2039092409870102,coefficient
+delivery_min,ElasticNet,2,km_Rain,1.5512710695438228,coefficient
+delivery_min,ElasticNet,2,km_Unknown,0.5841516927576754,coefficient
+delivery_min,ElasticNet,2,stress_km,2.379545473339186,coefficient
+delivery_min,ElasticNet,2,bike_jam_km,0.5457586844859088,coefficient
+delivery_min,ElasticNet,2,city_Delhi,-2.1774386330929505,coefficient
+delivery_min,ElasticNet,2,city_Hyderabad,-4.085143266791195,coefficient
+delivery_min,ElasticNet,2,city_Mumbai,-0.3891265752013753,coefficient
+delivery_min,ElasticNet,2,city_Pune,-4.389914160102682,coefficient
+delivery_min,ElasticNet,2,weekday_Mon,-0.15494538234836414,coefficient
+delivery_min,ElasticNet,2,weekday_Sat,-0.15843880664749638,coefficient
+delivery_min,ElasticNet,2,weekday_Sun,0.15830117670104762,coefficient
+delivery_min,ElasticNet,2,weekday_Thu,-0.1019219058958063,coefficient
+delivery_min,ElasticNet,2,weekday_Tue,0.004255907401064852,coefficient
+delivery_min,ElasticNet,2,weekday_Wed,-0.18308747258825173,coefficient
+delivery_min,ElasticNet,2,weather_Cloudy,0.0,coefficient
+delivery_min,ElasticNet,2,weather_Fog,-0.0,coefficient
+delivery_min,ElasticNet,2,weather_Rain,-0.20383125170453048,coefficient
+delivery_min,ElasticNet,2,weather_Storm,0.5581580494882082,coefficient
+delivery_min,ElasticNet,2,weather_Unknown,0.010722734750599608,coefficient
+delivery_min,ElasticNet,2,traffic_Jam,0.11724947014023719,coefficient
+delivery_min,ElasticNet,2,traffic_Low,0.0,coefficient
+delivery_min,ElasticNet,2,traffic_Medium,0.2545655587721466,coefficient
+delivery_min,ElasticNet,2,vehicle_e-bike,-0.4087434477483158,coefficient
+delivery_min,ElasticNet,2,vehicle_motorbike,0.2468956093813488,coefficient
+delivery_min,ElasticNet,2,vehicle_scooter,-0.0,coefficient
+delivery_min,ElasticNet,2,band_new,-0.16995897090703754,coefficient
+delivery_min,ElasticNet,2,band_regular,-0.0,coefficient
+delivery_min,ElasticNet,2,band_senior,0.0,coefficient
+delivery_min,ElasticNet,3,distance_km,10.03672573282981,coefficient
+delivery_min,ElasticNet,3,restaurant_prep_min,5.956443237221412,coefficient
+delivery_min,ElasticNet,3,items,0.8630325838729547,coefficient
+delivery_min,ElasticNet,3,order_hour,-0.826348622146193,coefficient
+delivery_min,ElasticNet,3,rider_rating,-0.9469319953167085,coefficient
+delivery_min,ElasticNet,3,rider_experience_months,-1.5321635062537073,coefficient
+delivery_min,ElasticNet,3,festival_day,1.3904804015427992,coefficient
+delivery_min,ElasticNet,3,multiple_deliveries,3.7442947165057525,coefficient
+delivery_min,ElasticNet,3,restaurant_rating,-0.02012548726102274,coefficient
+delivery_min,ElasticNet,3,peak,1.544968966775843,coefficient
+delivery_min,ElasticNet,3,bad_weather,-0.08988317726786638,coefficient
+delivery_min,ElasticNet,3,road_km,7.0360076193606655,coefficient
+delivery_min,ElasticNet,3,early_months,0.09009105375476095,coefficient
+delivery_min,ElasticNet,3,weekend,0.00014327220042396581,coefficient
+delivery_min,ElasticNet,3,festival_peak,-0.11708653326918886,coefficient
+delivery_min,ElasticNet,3,hour_sin,-0.49561476419125,coefficient
+delivery_min,ElasticNet,3,hour_cos,0.7504495724883603,coefficient
+delivery_min,ElasticNet,3,prep_per_item,0.32956147185918433,coefficient
+delivery_min,ElasticNet,3,km_Medium,-0.0,coefficient
+delivery_min,ElasticNet,3,km_High,1.2429222366299246,coefficient
+delivery_min,ElasticNet,3,km_Jam,3.809484624306688,coefficient
+delivery_min,ElasticNet,3,km_bicycle,4.938289649361027,coefficient
+delivery_min,ElasticNet,3,km_e-bike,1.9345994332431145,coefficient
+delivery_min,ElasticNet,3,km_scooter,0.8945119717016297,coefficient
+delivery_min,ElasticNet,3,km_Cloudy,0.37415811908517776,coefficient
+delivery_min,ElasticNet,3,km_Fog,0.717986123701329,coefficient
+delivery_min,ElasticNet,3,km_Storm,2.335948110942885,coefficient
+delivery_min,ElasticNet,3,km_Rain,1.8437926150340633,coefficient
+delivery_min,ElasticNet,3,km_Unknown,0.5752656221523065,coefficient
+delivery_min,ElasticNet,3,stress_km,2.1468520479701407,coefficient
+delivery_min,ElasticNet,3,bike_jam_km,0.7794933767162194,coefficient
+delivery_min,ElasticNet,3,city_Delhi,-1.9773283135972601,coefficient
+delivery_min,ElasticNet,3,city_Hyderabad,-4.169125419294425,coefficient
+delivery_min,ElasticNet,3,city_Mumbai,-0.35272285217609234,coefficient
+delivery_min,ElasticNet,3,city_Pune,-4.343252761233167,coefficient
+delivery_min,ElasticNet,3,weekday_Mon,-0.0,coefficient
+delivery_min,ElasticNet,3,weekday_Sat,-0.0,coefficient
+delivery_min,ElasticNet,3,weekday_Sun,0.28658212217423257,coefficient
+delivery_min,ElasticNet,3,weekday_Thu,-0.0,coefficient
+delivery_min,ElasticNet,3,weekday_Tue,0.16483053045383086,coefficient
+delivery_min,ElasticNet,3,weekday_Wed,-0.16137437990670472,coefficient
+delivery_min,ElasticNet,3,weather_Cloudy,-0.15892351854263628,coefficient
+delivery_min,ElasticNet,3,weather_Fog,-0.0,coefficient
+delivery_min,ElasticNet,3,weather_Rain,-0.33058976238765536,coefficient
+delivery_min,ElasticNet,3,weather_Storm,0.3501731137962381,coefficient
+delivery_min,ElasticNet,3,weather_Unknown,0.0,coefficient
+delivery_min,ElasticNet,3,traffic_Jam,0.27908715929907174,coefficient
+delivery_min,ElasticNet,3,traffic_Low,0.1872038177736484,coefficient
+delivery_min,ElasticNet,3,traffic_Medium,0.20745943131299854,coefficient
+delivery_min,ElasticNet,3,vehicle_e-bike,-0.209797315961586,coefficient
+delivery_min,ElasticNet,3,vehicle_motorbike,0.0,coefficient
+delivery_min,ElasticNet,3,vehicle_scooter,0.24936749637016942,coefficient
+delivery_min,ElasticNet,3,band_new,-0.03831440965798135,coefficient
+delivery_min,ElasticNet,3,band_regular,-0.0,coefficient
+delivery_min,ElasticNet,3,band_senior,0.036605637048885205,coefficient
+delivery_min,ElasticNet,4,distance_km,10.049436207013217,coefficient
+delivery_min,ElasticNet,4,restaurant_prep_min,5.9930006300207825,coefficient
+delivery_min,ElasticNet,4,items,0.7820123109657271,coefficient
+delivery_min,ElasticNet,4,order_hour,-0.6426812334860794,coefficient
+delivery_min,ElasticNet,4,rider_rating,-0.9046679313457504,coefficient
+delivery_min,ElasticNet,4,rider_experience_months,-1.5401778081097692,coefficient
+delivery_min,ElasticNet,4,festival_day,1.4422963257372714,coefficient
+delivery_min,ElasticNet,4,multiple_deliveries,3.755928403047971,coefficient
+delivery_min,ElasticNet,4,restaurant_rating,0.013247302551511108,coefficient
+delivery_min,ElasticNet,4,peak,1.4968133234742493,coefficient
+delivery_min,ElasticNet,4,bad_weather,-0.10081039832467331,coefficient
+delivery_min,ElasticNet,4,road_km,7.13525404883142,coefficient
+delivery_min,ElasticNet,4,early_months,0.022610010556136585,coefficient
+delivery_min,ElasticNet,4,weekend,0.01169344953634212,coefficient
+delivery_min,ElasticNet,4,festival_peak,-0.06171415050634485,coefficient
+delivery_min,ElasticNet,4,hour_sin,-0.48068870893546883,coefficient
+delivery_min,ElasticNet,4,hour_cos,0.6714822947494933,coefficient
+delivery_min,ElasticNet,4,prep_per_item,0.3097127874809222,coefficient
+delivery_min,ElasticNet,4,km_Medium,-0.06757316990158994,coefficient
+delivery_min,ElasticNet,4,km_High,1.3362115585087104,coefficient
+delivery_min,ElasticNet,4,km_Jam,4.013380764613269,coefficient
+delivery_min,ElasticNet,4,km_bicycle,4.889027325125428,coefficient
+delivery_min,ElasticNet,4,km_e-bike,1.9393349656888634,coefficient
+delivery_min,ElasticNet,4,km_scooter,1.0795281092601212,coefficient
+delivery_min,ElasticNet,4,km_Cloudy,0.2657559508332951,coefficient
+delivery_min,ElasticNet,4,km_Fog,0.5618458215582883,coefficient
+delivery_min,ElasticNet,4,km_Storm,2.324894882900313,coefficient
+delivery_min,ElasticNet,4,km_Rain,1.745736732490281,coefficient
+delivery_min,ElasticNet,4,km_Unknown,0.3570723465529366,coefficient
+delivery_min,ElasticNet,4,stress_km,2.276198858096955,coefficient
+delivery_min,ElasticNet,4,bike_jam_km,0.6591242722043912,coefficient
+delivery_min,ElasticNet,4,city_Delhi,-2.1920055581402607,coefficient
+delivery_min,ElasticNet,4,city_Hyderabad,-4.076974108163496,coefficient
+delivery_min,ElasticNet,4,city_Mumbai,-0.42224562006726385,coefficient
+delivery_min,ElasticNet,4,city_Pune,-4.301619087092445,coefficient
+delivery_min,ElasticNet,4,weekday_Mon,-0.26625195001622753,coefficient
+delivery_min,ElasticNet,4,weekday_Sat,-0.0,coefficient
+delivery_min,ElasticNet,4,weekday_Sun,0.26809074982121384,coefficient
+delivery_min,ElasticNet,4,weekday_Thu,-0.08864879363877182,coefficient
+delivery_min,ElasticNet,4,weekday_Tue,0.22181555436011274,coefficient
+delivery_min,ElasticNet,4,weekday_Wed,-0.07440673137571084,coefficient
+delivery_min,ElasticNet,4,weather_Cloudy,0.0,coefficient
+delivery_min,ElasticNet,4,weather_Fog,-0.15764339480476341,coefficient
+delivery_min,ElasticNet,4,weather_Rain,-0.36774114183281836,coefficient
+delivery_min,ElasticNet,4,weather_Storm,0.8447205492747988,coefficient
+delivery_min,ElasticNet,4,weather_Unknown,0.46467929645463424,coefficient
+delivery_min,ElasticNet,4,traffic_Jam,0.26876688170324314,coefficient
+delivery_min,ElasticNet,4,traffic_Low,0.17157257037713342,coefficient
+delivery_min,ElasticNet,4,traffic_Medium,0.2782058110778389,coefficient
+delivery_min,ElasticNet,4,vehicle_e-bike,-0.02697991263923378,coefficient
+delivery_min,ElasticNet,4,vehicle_motorbike,0.055414672959067324,coefficient
+delivery_min,ElasticNet,4,vehicle_scooter,0.0,coefficient
+delivery_min,ElasticNet,4,band_new,-0.06880302149418252,coefficient
+delivery_min,ElasticNet,4,band_regular,0.14206846981725396,coefficient
+delivery_min,ElasticNet,4,band_senior,-0.0,coefficient
+delivery_min,ElasticNet,5,distance_km,9.48082001553086,coefficient
+delivery_min,ElasticNet,5,restaurant_prep_min,6.02948251245509,coefficient
+delivery_min,ElasticNet,5,items,0.8395668837732975,coefficient
+delivery_min,ElasticNet,5,order_hour,-0.6789559943564644,coefficient
+delivery_min,ElasticNet,5,rider_rating,-0.976378375287751,coefficient
+delivery_min,ElasticNet,5,rider_experience_months,-1.4846106559794072,coefficient
+delivery_min,ElasticNet,5,festival_day,1.4221967328250624,coefficient
+delivery_min,ElasticNet,5,multiple_deliveries,3.707666908031214,coefficient
+delivery_min,ElasticNet,5,restaurant_rating,0.0549589469720427,coefficient
+delivery_min,ElasticNet,5,peak,1.507426792576227,coefficient
+delivery_min,ElasticNet,5,bad_weather,0.04176599028401622,coefficient
+delivery_min,ElasticNet,5,road_km,7.337133444193576,coefficient
+delivery_min,ElasticNet,5,early_months,0.04039551916868179,coefficient
+delivery_min,ElasticNet,5,weekend,-0.0,coefficient
+delivery_min,ElasticNet,5,festival_peak,-0.08331218112756557,coefficient
+delivery_min,ElasticNet,5,hour_sin,-0.410496254603577,coefficient
+delivery_min,ElasticNet,5,hour_cos,0.6604641192858007,coefficient
+delivery_min,ElasticNet,5,prep_per_item,0.3835321493579288,coefficient
+delivery_min,ElasticNet,5,km_Medium,0.16757317162402555,coefficient
+delivery_min,ElasticNet,5,km_High,1.3491018034232698,coefficient
+delivery_min,ElasticNet,5,km_Jam,3.7452496804010815,coefficient
+delivery_min,ElasticNet,5,km_bicycle,4.998591683099936,coefficient
+delivery_min,ElasticNet,5,km_e-bike,2.061469171405368,coefficient
+delivery_min,ElasticNet,5,km_scooter,1.2751128223921129,coefficient
+delivery_min,ElasticNet,5,km_Cloudy,0.27893407854814095,coefficient
+delivery_min,ElasticNet,5,km_Fog,0.37944474714293364,coefficient
+delivery_min,ElasticNet,5,km_Storm,2.2646672110104475,coefficient
+delivery_min,ElasticNet,5,km_Rain,1.6578141798174655,coefficient
+delivery_min,ElasticNet,5,km_Unknown,0.5444069293766118,coefficient
+delivery_min,ElasticNet,5,stress_km,1.9788021087655299,coefficient
+delivery_min,ElasticNet,5,bike_jam_km,0.7494750231333406,coefficient
+delivery_min,ElasticNet,5,city_Delhi,-1.9875679617496904,coefficient
+delivery_min,ElasticNet,5,city_Hyderabad,-4.031491143939839,coefficient
+delivery_min,ElasticNet,5,city_Mumbai,-0.13016838268973513,coefficient
+delivery_min,ElasticNet,5,city_Pune,-4.312674201818361,coefficient
+delivery_min,ElasticNet,5,weekday_Mon,0.0,coefficient
+delivery_min,ElasticNet,5,weekday_Sat,-0.16658062747552466,coefficient
+delivery_min,ElasticNet,5,weekday_Sun,0.03930019613574124,coefficient
+delivery_min,ElasticNet,5,weekday_Thu,-0.10476125575960864,coefficient
+delivery_min,ElasticNet,5,weekday_Tue,0.044081272713857006,coefficient
+delivery_min,ElasticNet,5,weekday_Wed,-0.28490795623870435,coefficient
+delivery_min,ElasticNet,5,weather_Cloudy,0.04349572560193931,coefficient
+delivery_min,ElasticNet,5,weather_Fog,-0.0,coefficient
+delivery_min,ElasticNet,5,weather_Rain,-0.20286771357714767,coefficient
+delivery_min,ElasticNet,5,weather_Storm,0.5475453459588453,coefficient
+delivery_min,ElasticNet,5,weather_Unknown,0.0,coefficient
+delivery_min,ElasticNet,5,traffic_Jam,0.30626404184502454,coefficient
+delivery_min,ElasticNet,5,traffic_Low,0.4780309097625354,coefficient
+delivery_min,ElasticNet,5,traffic_Medium,0.2536419094903984,coefficient
+delivery_min,ElasticNet,5,vehicle_e-bike,-0.6101673859704643,coefficient
+delivery_min,ElasticNet,5,vehicle_motorbike,0.052266410307427034,coefficient
+delivery_min,ElasticNet,5,vehicle_scooter,-0.19016092128132606,coefficient
+delivery_min,ElasticNet,5,band_new,-0.15595473686932806,coefficient
+delivery_min,ElasticNet,5,band_regular,0.015653531324246874,coefficient
+delivery_min,ElasticNet,5,band_senior,0.0,coefficient
+delivery_min,Tree,1,distance_km,0.5552670499069828,split
+delivery_min,Tree,1,restaurant_prep_min,0.07436669894711812,split
+delivery_min,Tree,1,items,0.000977266382456623,split
+delivery_min,Tree,1,order_hour,0.0007047176393145285,split
+delivery_min,Tree,1,rider_rating,0.0023094965865638473,split
+delivery_min,Tree,1,rider_experience_months,0.005325610509724038,split
+delivery_min,Tree,1,festival_day,0.0,split
+delivery_min,Tree,1,multiple_deliveries,0.016644614939872272,split
+delivery_min,Tree,1,restaurant_rating,0.0016027811687432398,split
+delivery_min,Tree,1,peak,0.0016018149252049422,split
+delivery_min,Tree,1,bad_weather,0.0,split
+delivery_min,Tree,1,road_km,0.26649268809524723,split
+delivery_min,Tree,1,early_months,0.00012961926409765554,split
+delivery_min,Tree,1,weekend,6.186041377099744e-05,split
+delivery_min,Tree,1,festival_peak,0.0,split
+delivery_min,Tree,1,hour_sin,0.0005408186044407151,split
+delivery_min,Tree,1,hour_cos,0.0005354210994901674,split
+delivery_min,Tree,1,prep_per_item,0.0018675220450006932,split
+delivery_min,Tree,1,km_Medium,0.0006754485583192324,split
+delivery_min,Tree,1,km_High,0.0006883909432630264,split
+delivery_min,Tree,1,km_Jam,0.02344278366191284,split
+delivery_min,Tree,1,km_bicycle,0.011180359951772025,split
+delivery_min,Tree,1,km_e-bike,0.00013919597324195022,split
+delivery_min,Tree,1,km_scooter,0.0011757503870161777,split
+delivery_min,Tree,1,km_Cloudy,0.00023189061390954148,split
+delivery_min,Tree,1,km_Fog,0.0,split
+delivery_min,Tree,1,km_Storm,0.0,split
+delivery_min,Tree,1,km_Rain,0.001563210307140631,split
+delivery_min,Tree,1,km_Unknown,0.0,split
+delivery_min,Tree,1,stress_km,0.027701396691330944,split
+delivery_min,Tree,1,bike_jam_km,0.0,split
+delivery_min,Tree,1,city_Bengaluru,0.0,split
+delivery_min,Tree,1,city_Delhi,0.0010569180693747033,split
+delivery_min,Tree,1,city_Hyderabad,0.0001071020492503531,split
+delivery_min,Tree,1,city_Mumbai,0.0,split
+delivery_min,Tree,1,city_Pune,0.0008812915200470534,split
+delivery_min,Tree,1,weekday_Fri,0.0,split
+delivery_min,Tree,1,weekday_Mon,0.0,split
+delivery_min,Tree,1,weekday_Sat,0.0,split
+delivery_min,Tree,1,weekday_Sun,0.0,split
+delivery_min,Tree,1,weekday_Thu,0.0,split
+delivery_min,Tree,1,weekday_Tue,0.0,split
+delivery_min,Tree,1,weekday_Wed,0.0,split
+delivery_min,Tree,1,weather_Clear,0.00014134289688186804,split
+delivery_min,Tree,1,weather_Cloudy,0.0,split
+delivery_min,Tree,1,weather_Fog,0.0,split
+delivery_min,Tree,1,weather_Rain,0.0,split
+delivery_min,Tree,1,weather_Storm,0.0,split
+delivery_min,Tree,1,weather_Unknown,0.0,split
+delivery_min,Tree,1,traffic_High,0.0,split
+delivery_min,Tree,1,traffic_Jam,0.0,split
+delivery_min,Tree,1,traffic_Low,0.0,split
+delivery_min,Tree,1,traffic_Medium,0.0,split
+delivery_min,Tree,1,vehicle_bicycle,0.0,split
+delivery_min,Tree,1,vehicle_e-bike,0.0,split
+delivery_min,Tree,1,vehicle_motorbike,0.0025869378485116824,split
+delivery_min,Tree,1,vehicle_scooter,0.0,split
+delivery_min,Tree,1,band_junior,0.0,split
+delivery_min,Tree,1,band_new,0.0,split
+delivery_min,Tree,1,band_regular,0.0,split
+delivery_min,Tree,1,band_senior,0.0,split
+delivery_min,Tree,2,distance_km,0.17542046201493924,split
+delivery_min,Tree,2,restaurant_prep_min,0.07672478242220782,split
+delivery_min,Tree,2,items,0.0,split
+delivery_min,Tree,2,order_hour,0.00020809911688152483,split
+delivery_min,Tree,2,rider_rating,0.0033755762450020477,split
+delivery_min,Tree,2,rider_experience_months,0.00461495856497591,split
+delivery_min,Tree,2,festival_day,0.0,split
+delivery_min,Tree,2,multiple_deliveries,0.014357770700609753,split
+delivery_min,Tree,2,restaurant_rating,0.0013318532314220372,split
+delivery_min,Tree,2,peak,0.0014606313995682674,split
+delivery_min,Tree,2,bad_weather,0.0,split
+delivery_min,Tree,2,road_km,0.6568948196119055,split
+delivery_min,Tree,2,early_months,0.00021453927587842766,split
+delivery_min,Tree,2,weekend,0.0,split
+delivery_min,Tree,2,festival_peak,0.0,split
+delivery_min,Tree,2,hour_sin,0.0018547672859740689,split
+delivery_min,Tree,2,hour_cos,0.0009876939386106766,split
+delivery_min,Tree,2,prep_per_item,0.00195941068327321,split
+delivery_min,Tree,2,km_Medium,0.004731470210831004,split
+delivery_min,Tree,2,km_High,0.0007371102498137986,split
+delivery_min,Tree,2,km_Jam,0.0025633548693151523,split
+delivery_min,Tree,2,km_bicycle,0.022228065776093445,split
+delivery_min,Tree,2,km_e-bike,0.0,split
+delivery_min,Tree,2,km_scooter,0.0009523145312071064,split
+delivery_min,Tree,2,km_Cloudy,0.0016692812629573452,split
+delivery_min,Tree,2,km_Fog,0.0,split
+delivery_min,Tree,2,km_Storm,0.0,split
+delivery_min,Tree,2,km_Rain,0.00021108730551167078,split
+delivery_min,Tree,2,km_Unknown,0.0,split
+delivery_min,Tree,2,stress_km,0.02317568652950392,split
+delivery_min,Tree,2,bike_jam_km,0.0,split
+delivery_min,Tree,2,city_Bengaluru,0.0,split
+delivery_min,Tree,2,city_Delhi,0.0002710601472474312,split
+delivery_min,Tree,2,city_Hyderabad,0.0,split
+delivery_min,Tree,2,city_Mumbai,4.783196159712335e-05,split
+delivery_min,Tree,2,city_Pune,0.0004887651410255149,split
+delivery_min,Tree,2,weekday_Fri,0.00016322545689908456,split
+delivery_min,Tree,2,weekday_Mon,0.0,split
+delivery_min,Tree,2,weekday_Sat,0.0,split
+delivery_min,Tree,2,weekday_Sun,0.0,split
+delivery_min,Tree,2,weekday_Thu,0.0,split
+delivery_min,Tree,2,weekday_Tue,0.0,split
+delivery_min,Tree,2,weekday_Wed,0.0001335029193171185,split
+delivery_min,Tree,2,weather_Clear,0.00039876665508941896,split
+delivery_min,Tree,2,weather_Cloudy,0.0,split
+delivery_min,Tree,2,weather_Fog,0.0,split
+delivery_min,Tree,2,weather_Rain,0.0,split
+delivery_min,Tree,2,weather_Storm,0.0,split
+delivery_min,Tree,2,weather_Unknown,0.0,split
+delivery_min,Tree,2,traffic_High,5.5876947068289553e-05,split
+delivery_min,Tree,2,traffic_Jam,0.0,split
+delivery_min,Tree,2,traffic_Low,0.0,split
+delivery_min,Tree,2,traffic_Medium,0.00010317189445241779,split
+delivery_min,Tree,2,vehicle_bicycle,0.0,split
+delivery_min,Tree,2,vehicle_e-bike,0.0,split
+delivery_min,Tree,2,vehicle_motorbike,0.002664063650821424,split
+delivery_min,Tree,2,vehicle_scooter,0.0,split
+delivery_min,Tree,2,band_junior,0.0,split
+delivery_min,Tree,2,band_new,0.0,split
+delivery_min,Tree,2,band_regular,0.0,split
+delivery_min,Tree,2,band_senior,0.0,split
+delivery_min,Tree,3,distance_km,0.5661587045416038,split
+delivery_min,Tree,3,restaurant_prep_min,0.0688836565938842,split
+delivery_min,Tree,3,items,0.00026502903797236073,split
+delivery_min,Tree,3,order_hour,0.0006787290027656756,split
+delivery_min,Tree,3,rider_rating,0.0016136590129186626,split
+delivery_min,Tree,3,rider_experience_months,0.004325797758436948,split
+delivery_min,Tree,3,festival_day,0.0,split
+delivery_min,Tree,3,multiple_deliveries,0.02190947326475369,split
+delivery_min,Tree,3,restaurant_rating,0.00048254441599665374,split
+delivery_min,Tree,3,peak,0.0018919586006007187,split
+delivery_min,Tree,3,bad_weather,0.00015893526128510718,split
+delivery_min,Tree,3,road_km,0.26092103976868125,split
+delivery_min,Tree,3,early_months,0.00016001185636109377,split
+delivery_min,Tree,3,weekend,9.846499327267099e-05,split
+delivery_min,Tree,3,festival_peak,0.0,split
+delivery_min,Tree,3,hour_sin,0.0026713058913674904,split
+delivery_min,Tree,3,hour_cos,0.0003487730058936666,split
+delivery_min,Tree,3,prep_per_item,0.00273875114705559,split
+delivery_min,Tree,3,km_Medium,0.0008205929184197279,split
+delivery_min,Tree,3,km_High,0.0,split
+delivery_min,Tree,3,km_Jam,0.016032548081512433,split
+delivery_min,Tree,3,km_bicycle,0.017642809915161484,split
+delivery_min,Tree,3,km_e-bike,0.0,split
+delivery_min,Tree,3,km_scooter,0.0,split
+delivery_min,Tree,3,km_Cloudy,0.00031187155973152217,split
+delivery_min,Tree,3,km_Fog,0.0,split
+delivery_min,Tree,3,km_Storm,0.0,split
+delivery_min,Tree,3,km_Rain,0.0006989480996113474,split
+delivery_min,Tree,3,km_Unknown,0.0,split
+delivery_min,Tree,3,stress_km,0.02306073039434783,split
+delivery_min,Tree,3,bike_jam_km,0.0,split
+delivery_min,Tree,3,city_Bengaluru,0.0029886646649217386,split
+delivery_min,Tree,3,city_Delhi,0.0,split
+delivery_min,Tree,3,city_Hyderabad,0.0,split
+delivery_min,Tree,3,city_Mumbai,0.001431878423212702,split
+delivery_min,Tree,3,city_Pune,0.0,split
+delivery_min,Tree,3,weekday_Fri,0.0,split
+delivery_min,Tree,3,weekday_Mon,0.0,split
+delivery_min,Tree,3,weekday_Sat,0.0,split
+delivery_min,Tree,3,weekday_Sun,0.0,split
+delivery_min,Tree,3,weekday_Thu,0.0,split
+delivery_min,Tree,3,weekday_Tue,0.0,split
+delivery_min,Tree,3,weekday_Wed,0.0,split
+delivery_min,Tree,3,weather_Clear,0.0002715245456761211,split
+delivery_min,Tree,3,weather_Cloudy,0.0,split
+delivery_min,Tree,3,weather_Fog,0.0,split
+delivery_min,Tree,3,weather_Rain,0.0,split
+delivery_min,Tree,3,weather_Storm,0.0,split
+delivery_min,Tree,3,weather_Unknown,0.0,split
+delivery_min,Tree,3,traffic_High,0.0,split
+delivery_min,Tree,3,traffic_Jam,0.0,split
+delivery_min,Tree,3,traffic_Low,0.0,split
+delivery_min,Tree,3,traffic_Medium,0.00010618636363627985,split
+delivery_min,Tree,3,vehicle_bicycle,0.0,split
+delivery_min,Tree,3,vehicle_e-bike,0.0,split
+delivery_min,Tree,3,vehicle_motorbike,0.0032142656737425683,split
+delivery_min,Tree,3,vehicle_scooter,0.0,split
+delivery_min,Tree,3,band_junior,0.0,split
+delivery_min,Tree,3,band_new,0.0,split
+delivery_min,Tree,3,band_regular,0.0,split
+delivery_min,Tree,3,band_senior,0.00011314520717650012,split
+delivery_min,Tree,4,distance_km,0.5596298285107136,split
+delivery_min,Tree,4,restaurant_prep_min,0.06623969584497519,split
+delivery_min,Tree,4,items,0.0,split
+delivery_min,Tree,4,order_hour,0.0,split
+delivery_min,Tree,4,rider_rating,0.0010402372788534218,split
+delivery_min,Tree,4,rider_experience_months,0.0020809140938385633,split
+delivery_min,Tree,4,festival_day,0.0005458233295639212,split
+delivery_min,Tree,4,multiple_deliveries,0.01761915035070546,split
+delivery_min,Tree,4,restaurant_rating,0.00022350276520857922,split
+delivery_min,Tree,4,peak,0.0005510495098286602,split
+delivery_min,Tree,4,bad_weather,0.002983932206340347,split
+delivery_min,Tree,4,road_km,0.3034577635255072,split
+delivery_min,Tree,4,early_months,0.0,split
+delivery_min,Tree,4,weekend,0.0,split
+delivery_min,Tree,4,festival_peak,0.0,split
+delivery_min,Tree,4,hour_sin,0.0,split
+delivery_min,Tree,4,hour_cos,0.0,split
+delivery_min,Tree,4,prep_per_item,0.0004733352784801585,split
+delivery_min,Tree,4,km_Medium,0.0,split
+delivery_min,Tree,4,km_High,0.00021006901829029464,split
+delivery_min,Tree,4,km_Jam,0.0039601812617038054,split
+delivery_min,Tree,4,km_bicycle,0.0058650331747512625,split
+delivery_min,Tree,4,km_e-bike,0.0,split
+delivery_min,Tree,4,km_scooter,0.0,split
+delivery_min,Tree,4,km_Cloudy,0.0007638040919826969,split
+delivery_min,Tree,4,km_Fog,0.0,split
+delivery_min,Tree,4,km_Storm,0.0,split
+delivery_min,Tree,4,km_Rain,0.0,split
+delivery_min,Tree,4,km_Unknown,0.0,split
+delivery_min,Tree,4,stress_km,0.02599940060007872,split
+delivery_min,Tree,4,bike_jam_km,0.0,split
+delivery_min,Tree,4,city_Bengaluru,0.0020181182140794948,split
+delivery_min,Tree,4,city_Delhi,0.0,split
+delivery_min,Tree,4,city_Hyderabad,0.0,split
+delivery_min,Tree,4,city_Mumbai,0.0,split
+delivery_min,Tree,4,city_Pune,0.0,split
+delivery_min,Tree,4,weekday_Fri,0.0,split
+delivery_min,Tree,4,weekday_Mon,0.0,split
+delivery_min,Tree,4,weekday_Sat,0.0,split
+delivery_min,Tree,4,weekday_Sun,0.0,split
+delivery_min,Tree,4,weekday_Thu,0.0,split
+delivery_min,Tree,4,weekday_Tue,0.0,split
+delivery_min,Tree,4,weekday_Wed,0.0,split
+delivery_min,Tree,4,weather_Clear,0.001922538931310371,split
+delivery_min,Tree,4,weather_Cloudy,0.0,split
+delivery_min,Tree,4,weather_Fog,0.0,split
+delivery_min,Tree,4,weather_Rain,0.0,split
+delivery_min,Tree,4,weather_Storm,0.0,split
+delivery_min,Tree,4,weather_Unknown,0.0,split
+delivery_min,Tree,4,traffic_High,0.0,split
+delivery_min,Tree,4,traffic_Jam,0.0,split
+delivery_min,Tree,4,traffic_Low,0.0,split
+delivery_min,Tree,4,traffic_Medium,7.460069430586429e-05,split
+delivery_min,Tree,4,vehicle_bicycle,0.0035864649696050197,split
+delivery_min,Tree,4,vehicle_e-bike,0.0,split
+delivery_min,Tree,4,vehicle_motorbike,0.0007545563498771804,split
+delivery_min,Tree,4,vehicle_scooter,0.0,split
+delivery_min,Tree,4,band_junior,0.0,split
+delivery_min,Tree,4,band_new,0.0,split
+delivery_min,Tree,4,band_regular,0.0,split
+delivery_min,Tree,4,band_senior,0.0,split
+delivery_min,Tree,5,distance_km,0.5472818832643223,split
+delivery_min,Tree,5,restaurant_prep_min,0.07271845309610929,split
+delivery_min,Tree,5,items,0.0007031707702730206,split
+delivery_min,Tree,5,order_hour,0.001542699867626372,split
+delivery_min,Tree,5,rider_rating,0.0037376713529625647,split
+delivery_min,Tree,5,rider_experience_months,0.0033433461775398583,split
+delivery_min,Tree,5,festival_day,0.0,split
+delivery_min,Tree,5,multiple_deliveries,0.01697245018752277,split
+delivery_min,Tree,5,restaurant_rating,0.0014821813416146649,split
+delivery_min,Tree,5,peak,0.001582715873112267,split
+delivery_min,Tree,5,bad_weather,0.00038684260728576506,split
+delivery_min,Tree,5,road_km,0.2739443266226908,split
+delivery_min,Tree,5,early_months,0.0003740655668336489,split
+delivery_min,Tree,5,weekend,0.0,split
+delivery_min,Tree,5,festival_peak,0.0,split
+delivery_min,Tree,5,hour_sin,0.0012521310343649023,split
+delivery_min,Tree,5,hour_cos,0.0009608108864166164,split
+delivery_min,Tree,5,prep_per_item,0.0,split
+delivery_min,Tree,5,km_Medium,0.00012242857529069713,split
+delivery_min,Tree,5,km_High,0.0006571522358547222,split
+delivery_min,Tree,5,km_Jam,0.020733474929158145,split
+delivery_min,Tree,5,km_bicycle,0.011969691821677161,split
+delivery_min,Tree,5,km_e-bike,0.00021793829232126744,split
+delivery_min,Tree,5,km_scooter,0.0004241193702287276,split
+delivery_min,Tree,5,km_Cloudy,0.0,split
+delivery_min,Tree,5,km_Fog,0.0,split
+delivery_min,Tree,5,km_Storm,0.0,split
+delivery_min,Tree,5,km_Rain,0.0031376774391553438,split
+delivery_min,Tree,5,km_Unknown,0.0,split
+delivery_min,Tree,5,stress_km,0.017467532866143578,split
+delivery_min,Tree,5,bike_jam_km,0.0,split
+delivery_min,Tree,5,city_Bengaluru,0.0,split
+delivery_min,Tree,5,city_Delhi,0.000153113300938997,split
+delivery_min,Tree,5,city_Hyderabad,0.0,split
+delivery_min,Tree,5,city_Mumbai,0.0,split
+delivery_min,Tree,5,city_Pune,0.0,split
+delivery_min,Tree,5,weekday_Fri,0.0,split
+delivery_min,Tree,5,weekday_Mon,0.0,split
+delivery_min,Tree,5,weekday_Sat,0.00018744870401681864,split
+delivery_min,Tree,5,weekday_Sun,0.0,split
+delivery_min,Tree,5,weekday_Thu,0.0,split
+delivery_min,Tree,5,weekday_Tue,0.0,split
+delivery_min,Tree,5,weekday_Wed,0.0,split
+delivery_min,Tree,5,weather_Clear,0.000956910659803701,split
+delivery_min,Tree,5,weather_Cloudy,0.000207646801060114,split
+delivery_min,Tree,5,weather_Fog,0.0,split
+delivery_min,Tree,5,weather_Rain,0.0,split
+delivery_min,Tree,5,weather_Storm,0.0007727300451307553,split
+delivery_min,Tree,5,weather_Unknown,0.0,split
+delivery_min,Tree,5,traffic_High,0.0,split
+delivery_min,Tree,5,traffic_Jam,0.0,split
+delivery_min,Tree,5,traffic_Low,0.0006006666351911266,split
+delivery_min,Tree,5,traffic_Medium,0.0,split
+delivery_min,Tree,5,vehicle_bicycle,0.011821919209457497,split
+delivery_min,Tree,5,vehicle_e-bike,0.0,split
+delivery_min,Tree,5,vehicle_motorbike,0.003964197261728549,split
+delivery_min,Tree,5,vehicle_scooter,6.926833314828927e-05,split
+delivery_min,Tree,5,band_junior,0.0,split
+delivery_min,Tree,5,band_new,0.0,split
+delivery_min,Tree,5,band_regular,0.0,split
+delivery_min,Tree,5,band_senior,0.00025333487101980004,split
+delivery_min,Forest,1,distance_km,0.3646286612653812,split
+delivery_min,Forest,1,restaurant_prep_min,0.06980253149448132,split
+delivery_min,Forest,1,items,0.0014609513869134473,split
+delivery_min,Forest,1,order_hour,0.001974167795517831,split
+delivery_min,Forest,1,rider_rating,0.0053483902848574984,split
+delivery_min,Forest,1,rider_experience_months,0.005582968760569937,split
+delivery_min,Forest,1,festival_day,0.0005999170649017919,split
+delivery_min,Forest,1,multiple_deliveries,0.014345863531596927,split
+delivery_min,Forest,1,restaurant_rating,0.0029668491881963523,split
+delivery_min,Forest,1,peak,0.0016431417961546406,split
+delivery_min,Forest,1,bad_weather,0.0022798744272233868,split
+delivery_min,Forest,1,road_km,0.4144415879955816,split
+delivery_min,Forest,1,early_months,0.00036780153084256496,split
+delivery_min,Forest,1,weekend,0.0004909745788549749,split
+delivery_min,Forest,1,festival_peak,8.614637870363395e-05,split
+delivery_min,Forest,1,hour_sin,0.002075333475981705,split
+delivery_min,Forest,1,hour_cos,0.0020179000161737633,split
+delivery_min,Forest,1,prep_per_item,0.005503306659282176,split
+delivery_min,Forest,1,km_Medium,0.002290674445173945,split
+delivery_min,Forest,1,km_High,0.0016133685059135183,split
+delivery_min,Forest,1,km_Jam,0.015173960182743378,split
+delivery_min,Forest,1,km_bicycle,0.017515163590404986,split
+delivery_min,Forest,1,km_e-bike,0.0007918154370552441,split
+delivery_min,Forest,1,km_scooter,0.0021841882998067997,split
+delivery_min,Forest,1,km_Cloudy,0.0007445288224684882,split
+delivery_min,Forest,1,km_Fog,0.00021594337375044242,split
+delivery_min,Forest,1,km_Storm,0.0030521161408638376,split
+delivery_min,Forest,1,km_Rain,0.0013757614895847036,split
+delivery_min,Forest,1,km_Unknown,3.011175637655044e-05,split
+delivery_min,Forest,1,stress_km,0.03884885834021139,split
+delivery_min,Forest,1,bike_jam_km,0.0002121177657473379,split
+delivery_min,Forest,1,city_Bengaluru,0.0013774031596918005,split
+delivery_min,Forest,1,city_Delhi,0.0005207331667203706,split
+delivery_min,Forest,1,city_Hyderabad,0.0005085813621618745,split
+delivery_min,Forest,1,city_Mumbai,0.00040928661441663337,split
+delivery_min,Forest,1,city_Pune,0.001047496591571826,split
+delivery_min,Forest,1,weekday_Fri,0.00018810037616923093,split
+delivery_min,Forest,1,weekday_Mon,0.00021579522423716835,split
+delivery_min,Forest,1,weekday_Sat,0.00015369313553699826,split
+delivery_min,Forest,1,weekday_Sun,0.0002449603767667819,split
+delivery_min,Forest,1,weekday_Thu,0.00045314022406613255,split
+delivery_min,Forest,1,weekday_Tue,0.00022243347462325686,split
+delivery_min,Forest,1,weekday_Wed,0.0002456662353261484,split
+delivery_min,Forest,1,weather_Clear,0.001110863642615888,split
+delivery_min,Forest,1,weather_Cloudy,0.0002114263708083925,split
+delivery_min,Forest,1,weather_Fog,3.47732430294647e-05,split
+delivery_min,Forest,1,weather_Rain,0.0001856597651382934,split
+delivery_min,Forest,1,weather_Storm,0.0013947893966320972,split
+delivery_min,Forest,1,weather_Unknown,6.973686125112178e-06,split
+delivery_min,Forest,1,traffic_High,0.00031095970978393646,split
+delivery_min,Forest,1,traffic_Jam,0.000940734521093288,split
+delivery_min,Forest,1,traffic_Low,0.0013924266287534371,split
+delivery_min,Forest,1,traffic_Medium,0.00033989443692474945,split
+delivery_min,Forest,1,vehicle_bicycle,0.005394655052529982,split
+delivery_min,Forest,1,vehicle_e-bike,0.0002062428793393368,split
+delivery_min,Forest,1,vehicle_motorbike,0.0020458008833899037,split
+delivery_min,Forest,1,vehicle_scooter,0.000251043187495555,split
+delivery_min,Forest,1,band_junior,9.123524100207614e-05,split
+delivery_min,Forest,1,band_new,4.292359287319181e-05,split
+delivery_min,Forest,1,band_regular,0.0003606221542108095,split
+delivery_min,Forest,1,band_senior,0.00042670988565093177,split
+delivery_min,Forest,1,city,0.0020719732888223596,permutation
+delivery_min,Forest,1,distance_km,1.3271682230754005,permutation
+delivery_min,Forest,1,restaurant_prep_min,0.10488977666521222,permutation
+delivery_min,Forest,1,items,-4.4591122332053125e-05,permutation
+delivery_min,Forest,1,order_hour,0.002789622892945783,permutation
+delivery_min,Forest,1,weekday,-0.0002823045527973929,permutation
+delivery_min,Forest,1,weather,0.03180103195258247,permutation
+delivery_min,Forest,1,traffic,0.22959514984255802,permutation
+delivery_min,Forest,1,rider_rating,0.0016766795778390131,permutation
+delivery_min,Forest,1,rider_experience_months,0.0027537811015867497,permutation
+delivery_min,Forest,1,vehicle,0.03887193796032351,permutation
+delivery_min,Forest,1,festival_day,0.00030127437858166556,permutation
+delivery_min,Forest,1,multiple_deliveries,0.028553722490163413,permutation
+delivery_min,Forest,1,restaurant_rating,-0.0009598550278796525,permutation
+delivery_min,Forest,2,distance_km,0.3165521040427867,split
+delivery_min,Forest,2,restaurant_prep_min,0.06754869098951446,split
+delivery_min,Forest,2,items,0.0012782303967369835,split
+delivery_min,Forest,2,order_hour,0.0019665563335253865,split
+delivery_min,Forest,2,rider_rating,0.0052766574007708485,split
+delivery_min,Forest,2,rider_experience_months,0.005845196433453914,split
+delivery_min,Forest,2,festival_day,0.00047967749297548717,split
+delivery_min,Forest,2,multiple_deliveries,0.014727551922949332,split
+delivery_min,Forest,2,restaurant_rating,0.0037757993321749636,split
+delivery_min,Forest,2,peak,0.0015276897905672985,split
+delivery_min,Forest,2,bad_weather,0.0030969246341045462,split
+delivery_min,Forest,2,road_km,0.45729477433204696,split
+delivery_min,Forest,2,early_months,0.00039712635339662385,split
+delivery_min,Forest,2,weekend,0.0004390162352710445,split
+delivery_min,Forest,2,festival_peak,6.463005840168836e-05,split
+delivery_min,Forest,2,hour_sin,0.0018803662363800747,split
+delivery_min,Forest,2,hour_cos,0.001946307340445712,split
+delivery_min,Forest,2,prep_per_item,0.005020131922538907,split
+delivery_min,Forest,2,km_Medium,0.003053385774661432,split
+delivery_min,Forest,2,km_High,0.0016414960110444935,split
+delivery_min,Forest,2,km_Jam,0.012826519114125438,split
+delivery_min,Forest,2,km_bicycle,0.024651362800612805,split
+delivery_min,Forest,2,km_e-bike,0.0008116961325929102,split
+delivery_min,Forest,2,km_scooter,0.002496048025172098,split
+delivery_min,Forest,2,km_Cloudy,0.0010976947583493388,split
+delivery_min,Forest,2,km_Fog,9.508672953404089e-05,split
+delivery_min,Forest,2,km_Storm,0.0008884571986444639,split
+delivery_min,Forest,2,km_Rain,0.0018625500674107436,split
+delivery_min,Forest,2,km_Unknown,5.747482925218142e-05,split
+delivery_min,Forest,2,stress_km,0.041535334812287085,split
+delivery_min,Forest,2,bike_jam_km,7.126390043000923e-05,split
+delivery_min,Forest,2,city_Bengaluru,0.0013045582705668972,split
+delivery_min,Forest,2,city_Delhi,0.0003818726372672898,split
+delivery_min,Forest,2,city_Hyderabad,0.0005746346997015551,split
+delivery_min,Forest,2,city_Mumbai,0.0006298791141010744,split
+delivery_min,Forest,2,city_Pune,0.0007884863757788603,split
+delivery_min,Forest,2,weekday_Fri,0.00028804802485235705,split
+delivery_min,Forest,2,weekday_Mon,0.00014973804424856928,split
+delivery_min,Forest,2,weekday_Sat,0.000185171256286533,split
+delivery_min,Forest,2,weekday_Sun,0.00012093390990672323,split
+delivery_min,Forest,2,weekday_Thu,0.00021953851175857687,split
+delivery_min,Forest,2,weekday_Tue,0.00015696378578570824,split
+delivery_min,Forest,2,weekday_Wed,0.00018369976719531452,split
+delivery_min,Forest,2,weather_Clear,0.0013295777193528242,split
+delivery_min,Forest,2,weather_Cloudy,0.0001921033430218813,split
+delivery_min,Forest,2,weather_Fog,5.18592336159274e-05,split
+delivery_min,Forest,2,weather_Rain,0.0003389970760652991,split
+delivery_min,Forest,2,weather_Storm,0.00025010972763148267,split
+delivery_min,Forest,2,weather_Unknown,2.477624155149189e-05,split
+delivery_min,Forest,2,traffic_High,0.0003282806775976229,split
+delivery_min,Forest,2,traffic_Jam,0.0006830626737946414,split
+delivery_min,Forest,2,traffic_Low,0.0012882769179778316,split
+delivery_min,Forest,2,traffic_Medium,0.00012240438227983182,split
+delivery_min,Forest,2,vehicle_bicycle,0.006987567129266686,split
+delivery_min,Forest,2,vehicle_e-bike,0.00016302972894751747,split
+delivery_min,Forest,2,vehicle_motorbike,0.0017871001324062912,split
+delivery_min,Forest,2,vehicle_scooter,0.00032030336405714345,split
+delivery_min,Forest,2,band_junior,0.00014322356794947626,split
+delivery_min,Forest,2,band_new,3.0557504209551646e-05,split
+delivery_min,Forest,2,band_regular,0.0003446700507171317,split
+delivery_min,Forest,2,band_senior,0.00042477472994962965,split
+delivery_min,Forest,2,city,0.002260002240043709,permutation
+delivery_min,Forest,2,distance_km,1.475453459990602,permutation
+delivery_min,Forest,2,restaurant_prep_min,0.11175992100255105,permutation
+delivery_min,Forest,2,items,-0.00019185087452178173,permutation
+delivery_min,Forest,2,order_hour,0.002591708749669482,permutation
+delivery_min,Forest,2,weekday,5.4076648606571354e-05,permutation
+delivery_min,Forest,2,weather,0.03723234863549633,permutation
+delivery_min,Forest,2,traffic,0.23251949071783706,permutation
+delivery_min,Forest,2,rider_rating,0.000924235229751306,permutation
+delivery_min,Forest,2,rider_experience_months,0.0038565871038330757,permutation
+delivery_min,Forest,2,vehicle,0.03520611722034835,permutation
+delivery_min,Forest,2,festival_day,0.00038195220952030873,permutation
+delivery_min,Forest,2,multiple_deliveries,0.02103781295851433,permutation
+delivery_min,Forest,2,restaurant_rating,0.0012040133116809255,permutation
+delivery_min,Forest,3,distance_km,0.4602174718716826,split
+delivery_min,Forest,3,restaurant_prep_min,0.06425095262463154,split
+delivery_min,Forest,3,items,0.0012500312794388832,split
+delivery_min,Forest,3,order_hour,0.002013343489721273,split
+delivery_min,Forest,3,rider_rating,0.005088570520412298,split
+delivery_min,Forest,3,rider_experience_months,0.006041744510263992,split
+delivery_min,Forest,3,festival_day,0.0004913480850932835,split
+delivery_min,Forest,3,multiple_deliveries,0.01626508399146631,split
+delivery_min,Forest,3,restaurant_rating,0.0033185487018273984,split
+delivery_min,Forest,3,peak,0.002071047219986482,split
+delivery_min,Forest,3,bad_weather,0.0028684645031547187,split
+delivery_min,Forest,3,road_km,0.31914309474493735,split
+delivery_min,Forest,3,early_months,0.0003537479472405643,split
+delivery_min,Forest,3,weekend,0.0004809548530698312,split
+delivery_min,Forest,3,festival_peak,0.00014861435807119472,split
+delivery_min,Forest,3,hour_sin,0.0021971516810196305,split
+delivery_min,Forest,3,hour_cos,0.001816422374013713,split
+delivery_min,Forest,3,prep_per_item,0.004880609500505383,split
+delivery_min,Forest,3,km_Medium,0.0027467638048721287,split
+delivery_min,Forest,3,km_High,0.0017290036710283178,split
+delivery_min,Forest,3,km_Jam,0.012662814977934669,split
+delivery_min,Forest,3,km_bicycle,0.019280693591938368,split
+delivery_min,Forest,3,km_e-bike,0.001028992793455082,split
+delivery_min,Forest,3,km_scooter,0.001767964506336191,split
+delivery_min,Forest,3,km_Cloudy,0.00074460231869262,split
+delivery_min,Forest,3,km_Fog,0.00020253114713486434,split
+delivery_min,Forest,3,km_Storm,0.0013709862155014505,split
+delivery_min,Forest,3,km_Rain,0.0017938859086653203,split
+delivery_min,Forest,3,km_Unknown,1.7593352389303592e-05,split
+delivery_min,Forest,3,stress_km,0.042291266261097804,split
+delivery_min,Forest,3,bike_jam_km,0.0004260618343227184,split
+delivery_min,Forest,3,city_Bengaluru,0.0012834429060702202,split
+delivery_min,Forest,3,city_Delhi,0.0005925919445736769,split
+delivery_min,Forest,3,city_Hyderabad,0.0005738581329008394,split
+delivery_min,Forest,3,city_Mumbai,0.0006387391122808368,split
+delivery_min,Forest,3,city_Pune,0.0011737833730752348,split
+delivery_min,Forest,3,weekday_Fri,0.0001977593370508313,split
+delivery_min,Forest,3,weekday_Mon,0.0001463260746122451,split
+delivery_min,Forest,3,weekday_Sat,0.00019575296617664362,split
+delivery_min,Forest,3,weekday_Sun,0.00014248401927945579,split
+delivery_min,Forest,3,weekday_Thu,0.0002807259024030878,split
+delivery_min,Forest,3,weekday_Tue,0.00026113927482655265,split
+delivery_min,Forest,3,weekday_Wed,0.00017529303229870714,split
+delivery_min,Forest,3,weather_Clear,0.0010963679209553092,split
+delivery_min,Forest,3,weather_Cloudy,0.0001491717453668571,split
+delivery_min,Forest,3,weather_Fog,4.893080286538327e-05,split
+delivery_min,Forest,3,weather_Rain,0.00030261854616801825,split
+delivery_min,Forest,3,weather_Storm,0.0004263464070639921,split
+delivery_min,Forest,3,weather_Unknown,7.143681903600039e-06,split
+delivery_min,Forest,3,traffic_High,0.0003592790618468445,split
+delivery_min,Forest,3,traffic_Jam,0.0007091359159887155,split
+delivery_min,Forest,3,traffic_Low,0.0014312571005653592,split
+delivery_min,Forest,3,traffic_Medium,0.00033786195659467273,split
+delivery_min,Forest,3,vehicle_bicycle,0.007083701051608846,split
+delivery_min,Forest,3,vehicle_e-bike,0.00018465535133834908,split
+delivery_min,Forest,3,vehicle_motorbike,0.0019690297612836227,split
+delivery_min,Forest,3,vehicle_scooter,0.00033970326751462163,split
+delivery_min,Forest,3,band_junior,0.00014909873101125277,split
+delivery_min,Forest,3,band_new,5.044415068271665e-05,split
+delivery_min,Forest,3,band_regular,0.0003719064928883087,split
+delivery_min,Forest,3,band_senior,0.00036108933890007455,split
+delivery_min,Forest,3,city,0.0013180081631657774,permutation
+delivery_min,Forest,3,distance_km,1.4071139511870827,permutation
+delivery_min,Forest,3,restaurant_prep_min,0.1252398319323366,permutation
+delivery_min,Forest,3,items,-0.0004115798382449502,permutation
+delivery_min,Forest,3,order_hour,0.002223646693537732,permutation
+delivery_min,Forest,3,weekday,-0.00011996901015568866,permutation
+delivery_min,Forest,3,weather,0.032200284022097105,permutation
+delivery_min,Forest,3,traffic,0.27267772635362886,permutation
+delivery_min,Forest,3,rider_rating,0.0017130213719024716,permutation
+delivery_min,Forest,3,rider_experience_months,0.0026615941176405533,permutation
+delivery_min,Forest,3,vehicle,0.03461554801074577,permutation
+delivery_min,Forest,3,festival_day,0.00044388971665158355,permutation
+delivery_min,Forest,3,multiple_deliveries,0.028851923699959814,permutation
+delivery_min,Forest,3,restaurant_rating,0.0003311923534386659,permutation
+delivery_min,Forest,4,distance_km,0.41347317523457555,split
+delivery_min,Forest,4,restaurant_prep_min,0.06301841659945494,split
+delivery_min,Forest,4,items,0.001547593955829648,split
+delivery_min,Forest,4,order_hour,0.0020066555752622384,split
+delivery_min,Forest,4,rider_rating,0.0049087249029040325,split
+delivery_min,Forest,4,rider_experience_months,0.005700843550420082,split
+delivery_min,Forest,4,festival_day,0.0006192864575192063,split
+delivery_min,Forest,4,multiple_deliveries,0.015699984175142505,split
+delivery_min,Forest,4,restaurant_rating,0.003190255402399812,split
+delivery_min,Forest,4,peak,0.0018203168694455889,split
+delivery_min,Forest,4,bad_weather,0.003438519157016907,split
+delivery_min,Forest,4,road_km,0.36759604074182206,split
+delivery_min,Forest,4,early_months,0.00035801876373288877,split
+delivery_min,Forest,4,weekend,0.0005136574882931889,split
+delivery_min,Forest,4,festival_peak,4.5108383026990675e-05,split
+delivery_min,Forest,4,hour_sin,0.0021980371299917282,split
+delivery_min,Forest,4,hour_cos,0.002117315665487866,split
+delivery_min,Forest,4,prep_per_item,0.004380339018874851,split
+delivery_min,Forest,4,km_Medium,0.002708600032290645,split
+delivery_min,Forest,4,km_High,0.001666876192725561,split
+delivery_min,Forest,4,km_Jam,0.01529279824922054,split
+delivery_min,Forest,4,km_bicycle,0.01885078054415384,split
+delivery_min,Forest,4,km_e-bike,0.0009575191820921881,split
+delivery_min,Forest,4,km_scooter,0.001459039272430163,split
+delivery_min,Forest,4,km_Cloudy,0.0007754871846876187,split
+delivery_min,Forest,4,km_Fog,6.947637132640209e-05,split
+delivery_min,Forest,4,km_Storm,0.002540768074351213,split
+delivery_min,Forest,4,km_Rain,0.0016400619447694076,split
+delivery_min,Forest,4,km_Unknown,5.56759383182223e-06,split
+delivery_min,Forest,4,stress_km,0.04153954282505419,split
+delivery_min,Forest,4,bike_jam_km,0.0003139301274731878,split
+delivery_min,Forest,4,city_Bengaluru,0.0013558746733886263,split
+delivery_min,Forest,4,city_Delhi,0.00034015680711015284,split
+delivery_min,Forest,4,city_Hyderabad,0.0005421330532468621,split
+delivery_min,Forest,4,city_Mumbai,0.0005277917447383914,split
+delivery_min,Forest,4,city_Pune,0.0007373069679276128,split
+delivery_min,Forest,4,weekday_Fri,0.00017223744085582854,split
+delivery_min,Forest,4,weekday_Mon,0.0002228123000972292,split
+delivery_min,Forest,4,weekday_Sat,0.00016787198818630838,split
+delivery_min,Forest,4,weekday_Sun,0.00013251662861256364,split
+delivery_min,Forest,4,weekday_Thu,0.00024481136436541983,split
+delivery_min,Forest,4,weekday_Tue,0.0003326259736439637,split
+delivery_min,Forest,4,weekday_Wed,0.00015979799588764645,split
+delivery_min,Forest,4,weather_Clear,0.001144895662571817,split
+delivery_min,Forest,4,weather_Cloudy,0.0001926914590058587,split
+delivery_min,Forest,4,weather_Fog,5.808577536929296e-05,split
+delivery_min,Forest,4,weather_Rain,0.0002954165339170755,split
+delivery_min,Forest,4,weather_Storm,0.0005003116728021217,split
+delivery_min,Forest,4,weather_Unknown,4.2533655661693046e-06,split
+delivery_min,Forest,4,traffic_High,0.00035361745684692246,split
+delivery_min,Forest,4,traffic_Jam,0.0008890482476231149,split
+delivery_min,Forest,4,traffic_Low,0.000974643449160594,split
+delivery_min,Forest,4,traffic_Medium,0.00043674488362073916,split
+delivery_min,Forest,4,vehicle_bicycle,0.006568648465972096,split
+delivery_min,Forest,4,vehicle_e-bike,0.00015041618020882055,split
+delivery_min,Forest,4,vehicle_motorbike,0.0019305297020894363,split
+delivery_min,Forest,4,vehicle_scooter,0.0002377449862044651,split
+delivery_min,Forest,4,band_junior,8.134731397100628e-05,split
+delivery_min,Forest,4,band_new,4.510937607528753e-05,split
+delivery_min,Forest,4,band_regular,0.00031321554168147283,split
+delivery_min,Forest,4,band_senior,0.00043460632364628477,split
+delivery_min,Forest,4,city,0.0014687443136601752,permutation
+delivery_min,Forest,4,distance_km,1.3992573899807745,permutation
+delivery_min,Forest,4,restaurant_prep_min,0.13118141429525132,permutation
+delivery_min,Forest,4,items,-0.0011483812876506756,permutation
+delivery_min,Forest,4,order_hour,0.0017591522364988805,permutation
+delivery_min,Forest,4,weekday,-0.00013961237089728704,permutation
+delivery_min,Forest,4,weather,0.03228588663030655,permutation
+delivery_min,Forest,4,traffic,0.2577211489489348,permutation
+delivery_min,Forest,4,rider_rating,0.0015457379056339482,permutation
+delivery_min,Forest,4,rider_experience_months,0.0027574903342372967,permutation
+delivery_min,Forest,4,vehicle,0.047628175288621066,permutation
+delivery_min,Forest,4,festival_day,0.0002785929827124149,permutation
+delivery_min,Forest,4,multiple_deliveries,0.028884787303990873,permutation
+delivery_min,Forest,4,restaurant_rating,0.0005607731221791331,permutation
+delivery_min,Forest,5,distance_km,0.34995482666412264,split
+delivery_min,Forest,5,restaurant_prep_min,0.06759193635652001,split
+delivery_min,Forest,5,items,0.001395329105983827,split
+delivery_min,Forest,5,order_hour,0.0018362219859943544,split
+delivery_min,Forest,5,rider_rating,0.0050059697474140385,split
+delivery_min,Forest,5,rider_experience_months,0.0060492524331799535,split
+delivery_min,Forest,5,festival_day,0.0005846703651048744,split
+delivery_min,Forest,5,multiple_deliveries,0.015125464641168377,split
+delivery_min,Forest,5,restaurant_rating,0.003341578614251362,split
+delivery_min,Forest,5,peak,0.001851092316744295,split
+delivery_min,Forest,5,bad_weather,0.001971335510625352,split
+delivery_min,Forest,5,road_km,0.43014873665640174,split
+delivery_min,Forest,5,early_months,0.0003055528465085997,split
+delivery_min,Forest,5,weekend,0.00046202016328571573,split
+delivery_min,Forest,5,festival_peak,0.00016291566572741161,split
+delivery_min,Forest,5,hour_sin,0.0020570788718116016,split
+delivery_min,Forest,5,hour_cos,0.0018120040626885606,split
+delivery_min,Forest,5,prep_per_item,0.0046042321807531535,split
+delivery_min,Forest,5,km_Medium,0.003134278288396819,split
+delivery_min,Forest,5,km_High,0.0015198133738654163,split
+delivery_min,Forest,5,km_Jam,0.01236294975455053,split
+delivery_min,Forest,5,km_bicycle,0.021832710403671903,split
+delivery_min,Forest,5,km_e-bike,0.0010116060111063526,split
+delivery_min,Forest,5,km_scooter,0.0022946808095979823,split
+delivery_min,Forest,5,km_Cloudy,0.0009197466459698341,split
+delivery_min,Forest,5,km_Fog,9.852343232682907e-05,split
+delivery_min,Forest,5,km_Storm,0.001381919914806429,split
+delivery_min,Forest,5,km_Rain,0.0020155431881089623,split
+delivery_min,Forest,5,km_Unknown,2.1150116060510712e-05,split
+delivery_min,Forest,5,stress_km,0.0363831972736595,split
+delivery_min,Forest,5,bike_jam_km,0.00012508107450220825,split
+delivery_min,Forest,5,city_Bengaluru,0.0013778177218921853,split
+delivery_min,Forest,5,city_Delhi,0.0005337365418356925,split
+delivery_min,Forest,5,city_Hyderabad,0.0005503181781928072,split
+delivery_min,Forest,5,city_Mumbai,0.0005866801360770948,split
+delivery_min,Forest,5,city_Pune,0.0008189717687492927,split
+delivery_min,Forest,5,weekday_Fri,0.00016021431717786768,split
+delivery_min,Forest,5,weekday_Mon,0.0001701289888817493,split
+delivery_min,Forest,5,weekday_Sat,0.0001447245840837496,split
+delivery_min,Forest,5,weekday_Sun,0.00015554474757162635,split
+delivery_min,Forest,5,weekday_Thu,0.00012493122014095573,split
+delivery_min,Forest,5,weekday_Tue,0.00021049254544373415,split
+delivery_min,Forest,5,weekday_Wed,0.00021122551748011475,split
+delivery_min,Forest,5,weather_Clear,0.0011517585196754473,split
+delivery_min,Forest,5,weather_Cloudy,0.0002583649774683968,split
+delivery_min,Forest,5,weather_Fog,5.164970323271248e-05,split
+delivery_min,Forest,5,weather_Rain,0.0002917897198522441,split
+delivery_min,Forest,5,weather_Storm,0.0007493241025698181,split
+delivery_min,Forest,5,weather_Unknown,0.0,split
+delivery_min,Forest,5,traffic_High,0.0002121945032104751,split
+delivery_min,Forest,5,traffic_Jam,0.0009299325472368074,split
+delivery_min,Forest,5,traffic_Low,0.0008453501752618859,split
+delivery_min,Forest,5,traffic_Medium,0.000371519463610841,split
+delivery_min,Forest,5,vehicle_bicycle,0.007868907218105143,split
+delivery_min,Forest,5,vehicle_e-bike,0.00019725584836247204,split
+delivery_min,Forest,5,vehicle_motorbike,0.0033212934923487303,split
+delivery_min,Forest,5,vehicle_scooter,0.0003749602183025827,split
+delivery_min,Forest,5,band_junior,9.834249021044404e-05,split
+delivery_min,Forest,5,band_new,2.8372805746008233e-05,split
+delivery_min,Forest,5,band_regular,0.00038694424196938,split
+delivery_min,Forest,5,band_senior,0.00045583523040052963,split
+delivery_min,Forest,5,city,0.0022133877061098297,permutation
+delivery_min,Forest,5,distance_km,1.4643089128260636,permutation
+delivery_min,Forest,5,restaurant_prep_min,0.11045884478904244,permutation
+delivery_min,Forest,5,items,-7.943938277847155e-05,permutation
+delivery_min,Forest,5,order_hour,0.0025543911123750616,permutation
+delivery_min,Forest,5,weekday,-0.00022717794160376226,permutation
+delivery_min,Forest,5,weather,0.0410036735718324,permutation
+delivery_min,Forest,5,traffic,0.23778200926776213,permutation
+delivery_min,Forest,5,rider_rating,0.0016167515565826591,permutation
+delivery_min,Forest,5,rider_experience_months,0.0030704741838231873,permutation
+delivery_min,Forest,5,vehicle,0.036309025990521326,permutation
+delivery_min,Forest,5,festival_day,0.00041450507192697383,permutation
+delivery_min,Forest,5,multiple_deliveries,0.02428805152781825,permutation
+delivery_min,Forest,5,restaurant_rating,0.00041383912577859966,permutation
+low_rating,Logistic,1,distance_km,0.8486098889891202,coefficient
+low_rating,Logistic,1,restaurant_prep_min,-0.0395857791941765,coefficient
+low_rating,Logistic,1,items,0.05178872034466995,coefficient
+low_rating,Logistic,1,order_hour,0.07551952481299624,coefficient
+low_rating,Logistic,1,rider_rating,-0.22705601841668197,coefficient
+low_rating,Logistic,1,rider_experience_months,-0.11488768736541173,coefficient
+low_rating,Logistic,1,festival_day,0.33429838390406147,coefficient
+low_rating,Logistic,1,multiple_deliveries,0.4599313792297448,coefficient
+low_rating,Logistic,1,restaurant_rating,-0.40839285228316374,coefficient
+low_rating,Logistic,1,city_Delhi,-0.1934242551567504,coefficient
+low_rating,Logistic,1,city_Hyderabad,-0.6614508409540469,coefficient
+low_rating,Logistic,1,city_Mumbai,-0.007925705692458283,coefficient
+low_rating,Logistic,1,city_Pune,-0.5166978286280712,coefficient
+low_rating,Logistic,1,weekday_Mon,-0.15489636826380385,coefficient
+low_rating,Logistic,1,weekday_Sat,-0.1426725529016371,coefficient
+low_rating,Logistic,1,weekday_Sun,0.07584599568006693,coefficient
+low_rating,Logistic,1,weekday_Thu,-0.1819504529996331,coefficient
+low_rating,Logistic,1,weekday_Tue,0.06149351331806462,coefficient
+low_rating,Logistic,1,weekday_Wed,-0.1807364849355089,coefficient
+low_rating,Logistic,1,weather_Cloudy,-0.0728526854918759,coefficient
+low_rating,Logistic,1,weather_Fog,0.6379974832163189,coefficient
+low_rating,Logistic,1,weather_Rain,0.6681511514323225,coefficient
+low_rating,Logistic,1,weather_Storm,1.637955361611486,coefficient
+low_rating,Logistic,1,weather_Unknown,0.3759951378898472,coefficient
+low_rating,Logistic,1,traffic_Jam,0.9021363235912292,coefficient
+low_rating,Logistic,1,traffic_Low,-1.3497128366382427,coefficient
+low_rating,Logistic,1,traffic_Medium,-0.7266449357395203,coefficient
+low_rating,Logistic,1,vehicle_e-bike,-0.9319709221748916,coefficient
+low_rating,Logistic,1,vehicle_motorbike,-1.4154126179892854,coefficient
+low_rating,Logistic,1,vehicle_scooter,-1.245426674690696,coefficient
+low_rating,Logistic,2,distance_km,0.923121623546578,coefficient
+low_rating,Logistic,2,restaurant_prep_min,-0.01672144969696353,coefficient
+low_rating,Logistic,2,items,0.008744787009614034,coefficient
+low_rating,Logistic,2,order_hour,0.08209876044698362,coefficient
+low_rating,Logistic,2,rider_rating,-0.23024942991319078,coefficient
+low_rating,Logistic,2,rider_experience_months,-0.1428653024994136,coefficient
+low_rating,Logistic,2,festival_day,0.27883311893379403,coefficient
+low_rating,Logistic,2,multiple_deliveries,0.48423211725842263,coefficient
+low_rating,Logistic,2,restaurant_rating,-0.4123521665751274,coefficient
+low_rating,Logistic,2,city_Delhi,-0.07611562827138972,coefficient
+low_rating,Logistic,2,city_Hyderabad,-0.46457873343160366,coefficient
+low_rating,Logistic,2,city_Mumbai,0.2465889723787131,coefficient
+low_rating,Logistic,2,city_Pune,-0.3122883351592718,coefficient
+low_rating,Logistic,2,weekday_Mon,-0.14715165050452045,coefficient
+low_rating,Logistic,2,weekday_Sat,-0.2569632748682882,coefficient
+low_rating,Logistic,2,weekday_Sun,-0.02725814199570461,coefficient
+low_rating,Logistic,2,weekday_Thu,-0.17035930098542798,coefficient
+low_rating,Logistic,2,weekday_Tue,0.08864564060274059,coefficient
+low_rating,Logistic,2,weekday_Wed,-0.28023137149266486,coefficient
+low_rating,Logistic,2,weather_Cloudy,-0.19967594394184038,coefficient
+low_rating,Logistic,2,weather_Fog,0.556525329123693,coefficient
+low_rating,Logistic,2,weather_Rain,0.5496839951895498,coefficient
+low_rating,Logistic,2,weather_Storm,1.6055941284624937,coefficient
+low_rating,Logistic,2,weather_Unknown,0.18370948396174908,coefficient
+low_rating,Logistic,2,traffic_Jam,0.8103954195999631,coefficient
+low_rating,Logistic,2,traffic_Low,-1.3728301706241481,coefficient
+low_rating,Logistic,2,traffic_Medium,-0.7755386623304759,coefficient
+low_rating,Logistic,2,vehicle_e-bike,-0.9777846310600772,coefficient
+low_rating,Logistic,2,vehicle_motorbike,-1.5745399539796316,coefficient
+low_rating,Logistic,2,vehicle_scooter,-1.3964792758734896,coefficient
+low_rating,Logistic,3,distance_km,0.8996292241278262,coefficient
+low_rating,Logistic,3,restaurant_prep_min,-0.062106243369772815,coefficient
+low_rating,Logistic,3,items,0.029358323983795887,coefficient
+low_rating,Logistic,3,order_hour,0.07730425800394941,coefficient
+low_rating,Logistic,3,rider_rating,-0.24195318373974162,coefficient
+low_rating,Logistic,3,rider_experience_months,-0.13086522092278574,coefficient
+low_rating,Logistic,3,festival_day,0.2766777105881838,coefficient
+low_rating,Logistic,3,multiple_deliveries,0.45120552483447574,coefficient
+low_rating,Logistic,3,restaurant_rating,-0.41205785455883037,coefficient
+low_rating,Logistic,3,city_Delhi,-0.16646886538312894,coefficient
+low_rating,Logistic,3,city_Hyderabad,-0.5628863804884522,coefficient
+low_rating,Logistic,3,city_Mumbai,0.04407528964299703,coefficient
+low_rating,Logistic,3,city_Pune,-0.4739262822471897,coefficient
+low_rating,Logistic,3,weekday_Mon,-0.07858263188421517,coefficient
+low_rating,Logistic,3,weekday_Sat,-0.10759797448997294,coefficient
+low_rating,Logistic,3,weekday_Sun,0.07809735270664434,coefficient
+low_rating,Logistic,3,weekday_Thu,-0.16570351107092424,coefficient
+low_rating,Logistic,3,weekday_Tue,0.17476911161015968,coefficient
+low_rating,Logistic,3,weekday_Wed,-0.06341718016780196,coefficient
+low_rating,Logistic,3,weather_Cloudy,-0.1943122755554144,coefficient
+low_rating,Logistic,3,weather_Fog,0.5549484754893228,coefficient
+low_rating,Logistic,3,weather_Rain,0.6408740374776372,coefficient
+low_rating,Logistic,3,weather_Storm,1.5592416083908929,coefficient
+low_rating,Logistic,3,weather_Unknown,0.30364884708033124,coefficient
+low_rating,Logistic,3,traffic_Jam,0.8760279949478033,coefficient
+low_rating,Logistic,3,traffic_Low,-1.2975314238326587,coefficient
+low_rating,Logistic,3,traffic_Medium,-0.7306327226424754,coefficient
+low_rating,Logistic,3,vehicle_e-bike,-0.8922057188095536,coefficient
+low_rating,Logistic,3,vehicle_motorbike,-1.4712469661114984,coefficient
+low_rating,Logistic,3,vehicle_scooter,-1.3114308735834261,coefficient
+low_rating,Logistic,4,distance_km,0.9019415131486523,coefficient
+low_rating,Logistic,4,restaurant_prep_min,-0.06261428476281611,coefficient
+low_rating,Logistic,4,items,0.04828130346734115,coefficient
+low_rating,Logistic,4,order_hour,0.09431971178126054,coefficient
+low_rating,Logistic,4,rider_rating,-0.19753845454488184,coefficient
+low_rating,Logistic,4,rider_experience_months,-0.1567526188781534,coefficient
+low_rating,Logistic,4,festival_day,0.3296513414372271,coefficient
+low_rating,Logistic,4,multiple_deliveries,0.47291720897274797,coefficient
+low_rating,Logistic,4,restaurant_rating,-0.41890890579205975,coefficient
+low_rating,Logistic,4,city_Delhi,-0.11425955215433245,coefficient
+low_rating,Logistic,4,city_Hyderabad,-0.6131721670829551,coefficient
+low_rating,Logistic,4,city_Mumbai,0.056432690036663076,coefficient
+low_rating,Logistic,4,city_Pune,-0.5724683534345022,coefficient
+low_rating,Logistic,4,weekday_Mon,-0.24169909139656098,coefficient
+low_rating,Logistic,4,weekday_Sat,-0.4591993719653091,coefficient
+low_rating,Logistic,4,weekday_Sun,-0.12767598882198067,coefficient
+low_rating,Logistic,4,weekday_Thu,-0.3720087397446995,coefficient
+low_rating,Logistic,4,weekday_Tue,-0.12634154514260637,coefficient
+low_rating,Logistic,4,weekday_Wed,-0.1965404838577316,coefficient
+low_rating,Logistic,4,weather_Cloudy,0.03843523063899636,coefficient
+low_rating,Logistic,4,weather_Fog,0.6659867546992042,coefficient
+low_rating,Logistic,4,weather_Rain,0.7758058114744105,coefficient
+low_rating,Logistic,4,weather_Storm,1.7463641542345436,coefficient
+low_rating,Logistic,4,weather_Unknown,0.39559785064374464,coefficient
+low_rating,Logistic,4,traffic_Jam,0.9261163298922137,coefficient
+low_rating,Logistic,4,traffic_Low,-1.3393635636509749,coefficient
+low_rating,Logistic,4,traffic_Medium,-0.6377595860899624,coefficient
+low_rating,Logistic,4,vehicle_e-bike,-0.7587150467552097,coefficient
+low_rating,Logistic,4,vehicle_motorbike,-1.346067006761499,coefficient
+low_rating,Logistic,4,vehicle_scooter,-1.1774551152948536,coefficient
+low_rating,Logistic,5,distance_km,0.8691052479218628,coefficient
+low_rating,Logistic,5,restaurant_prep_min,-0.030827748486367334,coefficient
+low_rating,Logistic,5,items,0.05277734378916144,coefficient
+low_rating,Logistic,5,order_hour,0.0680315651144455,coefficient
+low_rating,Logistic,5,rider_rating,-0.2456728981428934,coefficient
+low_rating,Logistic,5,rider_experience_months,-0.1486306417644069,coefficient
+low_rating,Logistic,5,festival_day,0.30577792039897084,coefficient
+low_rating,Logistic,5,multiple_deliveries,0.48037298520690197,coefficient
+low_rating,Logistic,5,restaurant_rating,-0.4081350641994065,coefficient
+low_rating,Logistic,5,city_Delhi,-0.20098933524411058,coefficient
+low_rating,Logistic,5,city_Hyderabad,-0.6292708228689862,coefficient
+low_rating,Logistic,5,city_Mumbai,0.006128956113261639,coefficient
+low_rating,Logistic,5,city_Pune,-0.5724630172343018,coefficient
+low_rating,Logistic,5,weekday_Mon,-0.09312973572552131,coefficient
+low_rating,Logistic,5,weekday_Sat,-0.3680852086111036,coefficient
+low_rating,Logistic,5,weekday_Sun,0.10021287091402083,coefficient
+low_rating,Logistic,5,weekday_Thu,-0.21395517291171057,coefficient
+low_rating,Logistic,5,weekday_Tue,0.008679807650307078,coefficient
+low_rating,Logistic,5,weekday_Wed,-0.24814777389855217,coefficient
+low_rating,Logistic,5,weather_Cloudy,-0.10723620677173738,coefficient
+low_rating,Logistic,5,weather_Fog,0.716374035068469,coefficient
+low_rating,Logistic,5,weather_Rain,0.6569885959573094,coefficient
+low_rating,Logistic,5,weather_Storm,1.5877429899140287,coefficient
+low_rating,Logistic,5,weather_Unknown,0.3547889092928316,coefficient
+low_rating,Logistic,5,traffic_Jam,0.8716403828098427,coefficient
+low_rating,Logistic,5,traffic_Low,-1.4187785960838184,coefficient
+low_rating,Logistic,5,traffic_Medium,-0.7187185781157283,coefficient
+low_rating,Logistic,5,vehicle_e-bike,-0.8130674401200539,coefficient
+low_rating,Logistic,5,vehicle_motorbike,-1.351313607874852,coefficient
+low_rating,Logistic,5,vehicle_scooter,-1.1682393107629068,coefficient
+low_rating,Risk interactions,1,distance_km,0.20936826927038352,coefficient
+low_rating,Risk interactions,1,restaurant_prep_min,-0.0322076410915535,coefficient
+low_rating,Risk interactions,1,items,0.05191183417860977,coefficient
+low_rating,Risk interactions,1,order_hour,-0.12917962109028314,coefficient
+low_rating,Risk interactions,1,rider_rating,-0.2094411294678447,coefficient
+low_rating,Risk interactions,1,rider_experience_months,-0.1599950252844951,coefficient
+low_rating,Risk interactions,1,festival_day,0.2886506420294224,coefficient
+low_rating,Risk interactions,1,multiple_deliveries,0.4423931717649827,coefficient
+low_rating,Risk interactions,1,restaurant_rating,-0.3897391633658427,coefficient
+low_rating,Risk interactions,1,peak,0.09418296675105053,coefficient
+low_rating,Risk interactions,1,bad_weather,0.13208241279508404,coefficient
+low_rating,Risk interactions,1,road_km,0.3977927133783104,coefficient
+low_rating,Risk interactions,1,early_months,0.06858110323833509,coefficient
+low_rating,Risk interactions,1,weekend,0.005309816185301792,coefficient
+low_rating,Risk interactions,1,festival_peak,0.02717396799405406,coefficient
+low_rating,Risk interactions,1,hour_sin,-0.06292003648025547,coefficient
+low_rating,Risk interactions,1,hour_cos,0.14991125692369497,coefficient
+low_rating,Risk interactions,1,prep_per_item,0.0038074046296300373,coefficient
+low_rating,Risk interactions,1,km_Medium,0.12819335465685888,coefficient
+low_rating,Risk interactions,1,km_High,0.17471687720786036,coefficient
+low_rating,Risk interactions,1,km_Jam,0.28568775570597976,coefficient
+low_rating,Risk interactions,1,km_bicycle,0.30305728136911303,coefficient
+low_rating,Risk interactions,1,km_e-bike,0.1623510285143518,coefficient
+low_rating,Risk interactions,1,km_scooter,0.16606269237455729,coefficient
+low_rating,Risk interactions,1,km_Cloudy,-0.10998834321822612,coefficient
+low_rating,Risk interactions,1,km_Fog,0.035480898115319084,coefficient
+low_rating,Risk interactions,1,km_Storm,0.28166410839343786,coefficient
+low_rating,Risk interactions,1,km_Rain,0.0919321054841671,coefficient
+low_rating,Risk interactions,1,km_Unknown,0.013508283307133528,coefficient
+low_rating,Risk interactions,1,stress_km,0.14215215374593757,coefficient
+low_rating,Risk interactions,1,bike_jam_km,0.05418554026461814,coefficient
+low_rating,Risk interactions,1,city_Delhi,-0.0979126726106994,coefficient
+low_rating,Risk interactions,1,city_Hyderabad,-0.46868789605046635,coefficient
+low_rating,Risk interactions,1,city_Mumbai,0.08807752693229891,coefficient
+low_rating,Risk interactions,1,city_Pune,-0.33589549040849825,coefficient
+low_rating,Risk interactions,1,weekday_Mon,-0.09493971898558798,coefficient
+low_rating,Risk interactions,1,weekday_Sat,-0.09051506359046779,coefficient
+low_rating,Risk interactions,1,weekday_Sun,0.06305405587723222,coefficient
+low_rating,Risk interactions,1,weekday_Thu,-0.10740901152208679,coefficient
+low_rating,Risk interactions,1,weekday_Tue,0.05944288550766745,coefficient
+low_rating,Risk interactions,1,weekday_Wed,-0.09633704333301646,coefficient
+low_rating,Risk interactions,1,weather_Cloudy,0.10890082325603495,coefficient
+low_rating,Risk interactions,1,weather_Fog,0.00473103442485976,coefficient
+low_rating,Risk interactions,1,weather_Rain,-0.0799133244084486,coefficient
+low_rating,Risk interactions,1,weather_Storm,0.10416119227037329,coefficient
+low_rating,Risk interactions,1,weather_Unknown,0.1285661021699905,coefficient
+low_rating,Risk interactions,1,traffic_Jam,0.2245404334884033,coefficient
+low_rating,Risk interactions,1,traffic_Low,-0.41476309588539684,coefficient
+low_rating,Risk interactions,1,traffic_Medium,-0.30764752629670133,coefficient
+low_rating,Risk interactions,1,vehicle_e-bike,-0.06662161181620524,coefficient
+low_rating,Risk interactions,1,vehicle_motorbike,-0.1816523021317905,coefficient
+low_rating,Risk interactions,1,vehicle_scooter,-0.2588428378507604,coefficient
+low_rating,Risk interactions,1,band_new,-0.03664669527480347,coefficient
+low_rating,Risk interactions,1,band_regular,0.029225885335085588,coefficient
+low_rating,Risk interactions,1,band_senior,0.017392088035027377,coefficient
+low_rating,Risk interactions,2,distance_km,0.3375474503543697,coefficient
+low_rating,Risk interactions,2,restaurant_prep_min,0.007232650976550858,coefficient
+low_rating,Risk interactions,2,items,-0.003051309783900445,coefficient
+low_rating,Risk interactions,2,order_hour,-0.17217368977647476,coefficient
+low_rating,Risk interactions,2,rider_rating,-0.2093703812936535,coefficient
+low_rating,Risk interactions,2,rider_experience_months,-0.15035326698321724,coefficient
+low_rating,Risk interactions,2,festival_day,0.2666644670968785,coefficient
+low_rating,Risk interactions,2,multiple_deliveries,0.4702557740797989,coefficient
+low_rating,Risk interactions,2,restaurant_rating,-0.4011593316052732,coefficient
+low_rating,Risk interactions,2,peak,0.09408955833774292,coefficient
+low_rating,Risk interactions,2,bad_weather,0.08756331337908735,coefficient
+low_rating,Risk interactions,2,road_km,0.4275611726786592,coefficient
+low_rating,Risk interactions,2,early_months,0.030412142048680587,coefficient
+low_rating,Risk interactions,2,weekend,-0.034335350243862306,coefficient
+low_rating,Risk interactions,2,festival_peak,-0.015538321001564409,coefficient
+low_rating,Risk interactions,2,hour_sin,-0.05751428152325878,coefficient
+low_rating,Risk interactions,2,hour_cos,0.22478457657604883,coefficient
+low_rating,Risk interactions,2,prep_per_item,-0.022576719884509246,coefficient
+low_rating,Risk interactions,2,km_Medium,0.03767983116010264,coefficient
+low_rating,Risk interactions,2,km_High,0.17523571402872812,coefficient
+low_rating,Risk interactions,2,km_Jam,0.311504697008966,coefficient
+low_rating,Risk interactions,2,km_bicycle,0.3182099756421322,coefficient
+low_rating,Risk interactions,2,km_e-bike,0.15611834401355276,coefficient
+low_rating,Risk interactions,2,km_scooter,0.060281292465329116,coefficient
+low_rating,Risk interactions,2,km_Cloudy,-0.14481578682218377,coefficient
+low_rating,Risk interactions,2,km_Fog,0.03767443540248769,coefficient
+low_rating,Risk interactions,2,km_Storm,0.3333913733525264,coefficient
+low_rating,Risk interactions,2,km_Rain,0.07209617174696852,coefficient
+low_rating,Risk interactions,2,km_Unknown,0.012911595927924928,coefficient
+low_rating,Risk interactions,2,stress_km,0.1553345168706915,coefficient
+low_rating,Risk interactions,2,bike_jam_km,0.04219276053581184,coefficient
+low_rating,Risk interactions,2,city_Delhi,-0.033158107571414484,coefficient
+low_rating,Risk interactions,2,city_Hyderabad,-0.3426198206326865,coefficient
+low_rating,Risk interactions,2,city_Mumbai,0.25538693360442893,coefficient
+low_rating,Risk interactions,2,city_Pune,-0.19870410073747702,coefficient
+low_rating,Risk interactions,2,weekday_Mon,-0.0758641792056496,coefficient
+low_rating,Risk interactions,2,weekday_Sat,-0.10441289087083112,coefficient
+low_rating,Risk interactions,2,weekday_Sun,0.0675540230237695,coefficient
+low_rating,Risk interactions,2,weekday_Thu,-0.0915915519110657,coefficient
+low_rating,Risk interactions,2,weekday_Tue,0.09888000728456199,coefficient
+low_rating,Risk interactions,2,weekday_Wed,-0.17391008584065096,coefficient
+low_rating,Risk interactions,2,weather_Cloudy,0.07096905173834754,coefficient
+low_rating,Risk interactions,2,weather_Fog,0.01216988079522606,coefficient
+low_rating,Risk interactions,2,weather_Rain,-0.06255815646501138,coefficient
+low_rating,Risk interactions,2,weather_Storm,0.06761039625256456,coefficient
+low_rating,Risk interactions,2,weather_Unknown,0.045605896573451266,coefficient
+low_rating,Risk interactions,2,traffic_Jam,0.11996370119616526,coefficient
+low_rating,Risk interactions,2,traffic_Low,-0.3979020954554384,coefficient
+low_rating,Risk interactions,2,traffic_Medium,-0.1932596132563098,coefficient
+low_rating,Risk interactions,2,vehicle_e-bike,-0.08947463333343467,coefficient
+low_rating,Risk interactions,2,vehicle_motorbike,-0.30604452686938943,coefficient
+low_rating,Risk interactions,2,vehicle_scooter,-0.22906438476610852,coefficient
+low_rating,Risk interactions,2,band_new,-0.1549302346676772,coefficient
+low_rating,Risk interactions,2,band_regular,-0.07629412122385511,coefficient
+low_rating,Risk interactions,2,band_senior,-0.09592232083563136,coefficient
+low_rating,Risk interactions,3,distance_km,0.25849715831246145,coefficient
+low_rating,Risk interactions,3,restaurant_prep_min,-0.02453922139670024,coefficient
+low_rating,Risk interactions,3,items,-0.011909004902049204,coefficient
+low_rating,Risk interactions,3,order_hour,-0.07146309330662023,coefficient
+low_rating,Risk interactions,3,rider_rating,-0.23567070718556374,coefficient
+low_rating,Risk interactions,3,rider_experience_months,-0.17112219570123716,coefficient
+low_rating,Risk interactions,3,festival_day,0.23330431895846887,coefficient
+low_rating,Risk interactions,3,multiple_deliveries,0.44434191665947886,coefficient
+low_rating,Risk interactions,3,restaurant_rating,-0.40157326686224254,coefficient
+low_rating,Risk interactions,3,peak,0.09464506127998419,coefficient
+low_rating,Risk interactions,3,bad_weather,-0.01156562322476582,coefficient
+low_rating,Risk interactions,3,road_km,0.4047060788843623,coefficient
+low_rating,Risk interactions,3,early_months,0.06145321058432094,coefficient
+low_rating,Risk interactions,3,weekend,-0.0009037611618953202,coefficient
+low_rating,Risk interactions,3,festival_peak,0.03068636845968481,coefficient
+low_rating,Risk interactions,3,hour_sin,-0.01537672219624774,coefficient
+low_rating,Risk interactions,3,hour_cos,0.12419700452873378,coefficient
+low_rating,Risk interactions,3,prep_per_item,-0.06804869853845358,coefficient
+low_rating,Risk interactions,3,km_Medium,0.09854278447046365,coefficient
+low_rating,Risk interactions,3,km_High,0.18260960732569084,coefficient
+low_rating,Risk interactions,3,km_Jam,0.278012219616822,coefficient
+low_rating,Risk interactions,3,km_bicycle,0.3366970018236977,coefficient
+low_rating,Risk interactions,3,km_e-bike,0.18850229369814758,coefficient
+low_rating,Risk interactions,3,km_scooter,0.09021126905452473,coefficient
+low_rating,Risk interactions,3,km_Cloudy,-0.13930654632869588,coefficient
+low_rating,Risk interactions,3,km_Fog,0.1491363291912348,coefficient
+low_rating,Risk interactions,3,km_Storm,0.38022226120756597,coefficient
+low_rating,Risk interactions,3,km_Rain,0.1157186298287891,coefficient
+low_rating,Risk interactions,3,km_Unknown,0.02971970641123114,coefficient
+low_rating,Risk interactions,3,stress_km,0.20819313680350626,coefficient
+low_rating,Risk interactions,3,bike_jam_km,0.06442675033638116,coefficient
+low_rating,Risk interactions,3,city_Delhi,-0.08586284929703904,coefficient
+low_rating,Risk interactions,3,city_Hyderabad,-0.3851930954454017,coefficient
+low_rating,Risk interactions,3,city_Mumbai,0.1292769606298317,coefficient
+low_rating,Risk interactions,3,city_Pune,-0.33202595371093513,coefficient
+low_rating,Risk interactions,3,weekday_Mon,-0.056953929395691896,coefficient
+low_rating,Risk interactions,3,weekday_Sat,-0.09471606652107506,coefficient
+low_rating,Risk interactions,3,weekday_Sun,0.061995529366245694,coefficient
+low_rating,Risk interactions,3,weekday_Thu,-0.11746571082207197,coefficient
+low_rating,Risk interactions,3,weekday_Tue,0.13860053267889083,coefficient
+low_rating,Risk interactions,3,weekday_Wed,-0.03171335010676006,coefficient
+low_rating,Risk interactions,3,weather_Cloudy,0.04904985618949466,coefficient
+low_rating,Risk interactions,3,weather_Fog,-0.11055159530020801,coefficient
+low_rating,Risk interactions,3,weather_Rain,0.06899675967896089,coefficient
+low_rating,Risk interactions,3,weather_Storm,0.005038166719565907,coefficient
+low_rating,Risk interactions,3,weather_Unknown,0.06089102648128195,coefficient
+low_rating,Risk interactions,3,traffic_Jam,0.22721734903564142,coefficient
+low_rating,Risk interactions,3,traffic_Low,-0.3418253734030336,coefficient
+low_rating,Risk interactions,3,traffic_Medium,-0.25453331759012454,coefficient
+low_rating,Risk interactions,3,vehicle_e-bike,-0.06745006959998581,coefficient
+low_rating,Risk interactions,3,vehicle_motorbike,-0.21877250072111468,coefficient
+low_rating,Risk interactions,3,vehicle_scooter,-0.22089814123745008,coefficient
+low_rating,Risk interactions,3,band_new,-0.05356474835778669,coefficient
+low_rating,Risk interactions,3,band_regular,-0.08436805197999549,coefficient
+low_rating,Risk interactions,3,band_senior,-0.053370363987575366,coefficient
+low_rating,Risk interactions,4,distance_km,0.2502028703751912,coefficient
+low_rating,Risk interactions,4,restaurant_prep_min,-0.021368868298811506,coefficient
+low_rating,Risk interactions,4,items,-0.001004095772416325,coefficient
+low_rating,Risk interactions,4,order_hour,-0.12281346371495232,coefficient
+low_rating,Risk interactions,4,rider_rating,-0.1855203876607416,coefficient
+low_rating,Risk interactions,4,rider_experience_months,-0.21886254818825363,coefficient
+low_rating,Risk interactions,4,festival_day,0.3031359497397328,coefficient
+low_rating,Risk interactions,4,multiple_deliveries,0.45367066895591196,coefficient
+low_rating,Risk interactions,4,restaurant_rating,-0.40157673510084846,coefficient
+low_rating,Risk interactions,4,peak,0.10580493798150485,coefficient
+low_rating,Risk interactions,4,bad_weather,0.14917383063284495,coefficient
+low_rating,Risk interactions,4,road_km,0.4199208779205938,coefficient
+low_rating,Risk interactions,4,early_months,0.05990427026282754,coefficient
+low_rating,Risk interactions,4,weekend,-0.07522071481927116,coefficient
+low_rating,Risk interactions,4,festival_peak,0.0071153849869287165,coefficient
+low_rating,Risk interactions,4,hour_sin,-0.03785220289854906,coefficient
+low_rating,Risk interactions,4,hour_cos,0.1804965114126121,coefficient
+low_rating,Risk interactions,4,prep_per_item,-0.07246414639911455,coefficient
+low_rating,Risk interactions,4,km_Medium,0.12234823256258737,coefficient
+low_rating,Risk interactions,4,km_High,0.15963793582646593,coefficient
+low_rating,Risk interactions,4,km_Jam,0.3162644546382326,coefficient
+low_rating,Risk interactions,4,km_bicycle,0.2602685227549771,coefficient
+low_rating,Risk interactions,4,km_e-bike,0.1731392506062456,coefficient
+low_rating,Risk interactions,4,km_scooter,0.11063841504040467,coefficient
+low_rating,Risk interactions,4,km_Cloudy,-0.09119531808284403,coefficient
+low_rating,Risk interactions,4,km_Fog,0.0599408195031027,coefficient
+low_rating,Risk interactions,4,km_Storm,0.30637249108321807,coefficient
+low_rating,Risk interactions,4,km_Rain,0.11969300205815228,coefficient
+low_rating,Risk interactions,4,km_Unknown,0.03318670792067654,coefficient
+low_rating,Risk interactions,4,stress_km,0.14354930477827585,coefficient
+low_rating,Risk interactions,4,bike_jam_km,0.1851011623604834,coefficient
+low_rating,Risk interactions,4,city_Delhi,-0.030804635376728996,coefficient
+low_rating,Risk interactions,4,city_Hyderabad,-0.4286734926072325,coefficient
+low_rating,Risk interactions,4,city_Mumbai,0.14236179119934841,coefficient
+low_rating,Risk interactions,4,city_Pune,-0.3871816340575639,coefficient
+low_rating,Risk interactions,4,weekday_Mon,-0.124146122181573,coefficient
+low_rating,Risk interactions,4,weekday_Sat,-0.16072749388754007,coefficient
+low_rating,Risk interactions,4,weekday_Sun,0.09979611116972152,coefficient
+low_rating,Risk interactions,4,weekday_Thu,-0.2132064404910842,coefficient
+low_rating,Risk interactions,4,weekday_Tue,-0.054068196315721205,coefficient
+low_rating,Risk interactions,4,weekday_Wed,-0.07933619906244554,coefficient
+low_rating,Risk interactions,4,weather_Cloudy,0.16371859448198717,coefficient
+low_rating,Risk interactions,4,weather_Fog,-0.040491651426892886,coefficient
+low_rating,Risk interactions,4,weather_Rain,-0.05298136814130978,coefficient
+low_rating,Risk interactions,4,weather_Storm,0.13379426507914383,coefficient
+low_rating,Risk interactions,4,weather_Unknown,0.07859145377645314,coefficient
+low_rating,Risk interactions,4,traffic_Jam,0.16585816480551413,coefficient
+low_rating,Risk interactions,4,traffic_Low,-0.3955351239709516,coefficient
+low_rating,Risk interactions,4,traffic_Medium,-0.22788932393832195,coefficient
+low_rating,Risk interactions,4,vehicle_e-bike,-0.028268979330302865,coefficient
+low_rating,Risk interactions,4,vehicle_motorbike,-0.21593982233880005,coefficient
+low_rating,Risk interactions,4,vehicle_scooter,-0.22233098940542337,coefficient
+low_rating,Risk interactions,4,band_new,-0.11990040408392615,coefficient
+low_rating,Risk interactions,4,band_regular,-0.06692695689655595,coefficient
+low_rating,Risk interactions,4,band_senior,-0.007375108837002852,coefficient
+low_rating,Risk interactions,5,distance_km,0.26002063465373,coefficient
+low_rating,Risk interactions,5,restaurant_prep_min,0.0067143319090132315,coefficient
+low_rating,Risk interactions,5,items,0.019609192175084604,coefficient
+low_rating,Risk interactions,5,order_hour,-0.09899599773082512,coefficient
+low_rating,Risk interactions,5,rider_rating,-0.2318572555709259,coefficient
+low_rating,Risk interactions,5,rider_experience_months,-0.20203594812075062,coefficient
+low_rating,Risk interactions,5,festival_day,0.26665105865241945,coefficient
+low_rating,Risk interactions,5,multiple_deliveries,0.4603939238908725,coefficient
+low_rating,Risk interactions,5,restaurant_rating,-0.39276513016446846,coefficient
+low_rating,Risk interactions,5,peak,0.086469320863523,coefficient
+low_rating,Risk interactions,5,bad_weather,0.19358151871743753,coefficient
+low_rating,Risk interactions,5,road_km,0.4316935758524836,coefficient
+low_rating,Risk interactions,5,early_months,0.06569987675851663,coefficient
+low_rating,Risk interactions,5,weekend,-0.022192528279769023,coefficient
+low_rating,Risk interactions,5,festival_peak,0.02755265466606885,coefficient
+low_rating,Risk interactions,5,hour_sin,-0.004922996905131807,coefficient
+low_rating,Risk interactions,5,hour_cos,0.16522396216500065,coefficient
+low_rating,Risk interactions,5,prep_per_item,-0.054539087343406546,coefficient
+low_rating,Risk interactions,5,km_Medium,0.1361573683973079,coefficient
+low_rating,Risk interactions,5,km_High,0.18482029323659357,coefficient
+low_rating,Risk interactions,5,km_Jam,0.29658701807586857,coefficient
+low_rating,Risk interactions,5,km_bicycle,0.2867584663044477,coefficient
+low_rating,Risk interactions,5,km_e-bike,0.19386515099074536,coefficient
+low_rating,Risk interactions,5,km_scooter,0.12061447241451896,coefficient
+low_rating,Risk interactions,5,km_Cloudy,-0.2022130879863461,coefficient
+low_rating,Risk interactions,5,km_Fog,0.004068022270067166,coefficient
+low_rating,Risk interactions,5,km_Storm,0.26200082564037674,coefficient
+low_rating,Risk interactions,5,km_Rain,0.03198101799697925,coefficient
+low_rating,Risk interactions,5,km_Unknown,0.04588286365934076,coefficient
+low_rating,Risk interactions,5,stress_km,0.10285132625665204,coefficient
+low_rating,Risk interactions,5,bike_jam_km,0.06090314231351304,coefficient
+low_rating,Risk interactions,5,city_Delhi,-0.0814522690386013,coefficient
+low_rating,Risk interactions,5,city_Hyderabad,-0.41745124303968845,coefficient
+low_rating,Risk interactions,5,city_Mumbai,0.11548305221769543,coefficient
+low_rating,Risk interactions,5,city_Pune,-0.3776712142584433,coefficient
+low_rating,Risk interactions,5,weekday_Mon,-0.032417596676517314,coefficient
+low_rating,Risk interactions,5,weekday_Sat,-0.1895828781678257,coefficient
+low_rating,Risk interactions,5,weekday_Sun,0.14958569012304962,coefficient
+low_rating,Risk interactions,5,weekday_Thu,-0.13129250000616666,coefficient
+low_rating,Risk interactions,5,weekday_Tue,0.036692833375809496,coefficient
+low_rating,Risk interactions,5,weekday_Wed,-0.15104336112053943,coefficient
+low_rating,Risk interactions,5,weather_Cloudy,0.21445124528902015,coefficient
+low_rating,Risk interactions,5,weather_Fog,0.06509858790528479,coefficient
+low_rating,Risk interactions,5,weather_Rain,-0.040404943992977775,coefficient
+low_rating,Risk interactions,5,weather_Storm,0.03288036412554915,coefficient
+low_rating,Risk interactions,5,weather_Unknown,0.025047364451812687,coefficient
+low_rating,Risk interactions,5,traffic_Jam,0.18217432724634364,coefficient
+low_rating,Risk interactions,5,traffic_Low,-0.41541493302520993,coefficient
+low_rating,Risk interactions,5,traffic_Medium,-0.273720515703955,coefficient
+low_rating,Risk interactions,5,vehicle_e-bike,-0.10638336306232835,coefficient
+low_rating,Risk interactions,5,vehicle_motorbike,-0.21298415961122052,coefficient
+low_rating,Risk interactions,5,vehicle_scooter,-0.2145322188908538,coefficient
+low_rating,Risk interactions,5,band_new,-0.09732417516780467,coefficient
+low_rating,Risk interactions,5,band_regular,-0.05053391049531827,coefficient
+low_rating,Risk interactions,5,band_senior,-0.02714788225170945,coefficient
+low_rating,Tree,1,distance_km,0.0,split
+low_rating,Tree,1,restaurant_prep_min,0.017599112217106774,split
+low_rating,Tree,1,items,0.0,split
+low_rating,Tree,1,order_hour,0.0,split
+low_rating,Tree,1,rider_rating,0.0244464023205535,split
+low_rating,Tree,1,rider_experience_months,0.016221947563505444,split
+low_rating,Tree,1,festival_day,0.03521234318755524,split
+low_rating,Tree,1,multiple_deliveries,0.10757458061392752,split
+low_rating,Tree,1,restaurant_rating,0.0472036891502444,split
+low_rating,Tree,1,peak,0.0,split
+low_rating,Tree,1,bad_weather,0.0,split
+low_rating,Tree,1,road_km,0.5975151997715284,split
+low_rating,Tree,1,early_months,0.0,split
+low_rating,Tree,1,weekend,0.0,split
+low_rating,Tree,1,festival_peak,0.0,split
+low_rating,Tree,1,hour_sin,0.0,split
+low_rating,Tree,1,hour_cos,0.0,split
+low_rating,Tree,1,prep_per_item,0.0,split
+low_rating,Tree,1,km_Medium,0.0,split
+low_rating,Tree,1,km_High,0.0,split
+low_rating,Tree,1,km_Jam,0.0,split
+low_rating,Tree,1,km_bicycle,0.020944174512965017,split
+low_rating,Tree,1,km_e-bike,0.017459820622514746,split
+low_rating,Tree,1,km_scooter,0.0,split
+low_rating,Tree,1,km_Cloudy,0.0,split
+low_rating,Tree,1,km_Fog,0.012894735289584486,split
+low_rating,Tree,1,km_Storm,0.032160790605537996,split
+low_rating,Tree,1,km_Rain,0.0,split
+low_rating,Tree,1,km_Unknown,0.0,split
+low_rating,Tree,1,stress_km,0.0707672041449767,split
+low_rating,Tree,1,bike_jam_km,0.0,split
+low_rating,Tree,1,city_Bengaluru,0.0,split
+low_rating,Tree,1,city_Delhi,0.0,split
+low_rating,Tree,1,city_Hyderabad,0.0,split
+low_rating,Tree,1,city_Mumbai,0.0,split
+low_rating,Tree,1,city_Pune,0.0,split
+low_rating,Tree,1,weekday_Fri,0.0,split
+low_rating,Tree,1,weekday_Mon,0.0,split
+low_rating,Tree,1,weekday_Sat,0.0,split
+low_rating,Tree,1,weekday_Sun,0.0,split
+low_rating,Tree,1,weekday_Thu,0.0,split
+low_rating,Tree,1,weekday_Tue,0.0,split
+low_rating,Tree,1,weekday_Wed,0.0,split
+low_rating,Tree,1,weather_Clear,0.0,split
+low_rating,Tree,1,weather_Cloudy,0.0,split
+low_rating,Tree,1,weather_Fog,0.0,split
+low_rating,Tree,1,weather_Rain,0.0,split
+low_rating,Tree,1,weather_Storm,0.0,split
+low_rating,Tree,1,weather_Unknown,0.0,split
+low_rating,Tree,1,traffic_High,0.0,split
+low_rating,Tree,1,traffic_Jam,0.0,split
+low_rating,Tree,1,traffic_Low,0.0,split
+low_rating,Tree,1,traffic_Medium,0.0,split
+low_rating,Tree,1,vehicle_bicycle,0.0,split
+low_rating,Tree,1,vehicle_e-bike,0.0,split
+low_rating,Tree,1,vehicle_motorbike,0.0,split
+low_rating,Tree,1,vehicle_scooter,0.0,split
+low_rating,Tree,1,band_junior,0.0,split
+low_rating,Tree,1,band_new,0.0,split
+low_rating,Tree,1,band_regular,0.0,split
+low_rating,Tree,1,band_senior,0.0,split
+low_rating,Tree,2,distance_km,0.013301637540515093,split
+low_rating,Tree,2,restaurant_prep_min,0.0013503928572876393,split
+low_rating,Tree,2,items,0.0,split
+low_rating,Tree,2,order_hour,0.0,split
+low_rating,Tree,2,rider_rating,0.0,split
+low_rating,Tree,2,rider_experience_months,0.009930322660867304,split
+low_rating,Tree,2,festival_day,0.017993162449068546,split
+low_rating,Tree,2,multiple_deliveries,0.10057963107310763,split
+low_rating,Tree,2,restaurant_rating,0.0668641722065444,split
+low_rating,Tree,2,peak,0.0,split
+low_rating,Tree,2,bad_weather,0.0,split
+low_rating,Tree,2,road_km,0.6057271983927716,split
+low_rating,Tree,2,early_months,0.0,split
+low_rating,Tree,2,weekend,0.0,split
+low_rating,Tree,2,festival_peak,0.0,split
+low_rating,Tree,2,hour_sin,0.010803142858301109,split
+low_rating,Tree,2,hour_cos,0.0,split
+low_rating,Tree,2,prep_per_item,0.015354076082206479,split
+low_rating,Tree,2,km_Medium,0.0,split
+low_rating,Tree,2,km_High,0.0,split
+low_rating,Tree,2,km_Jam,0.0,split
+low_rating,Tree,2,km_bicycle,0.03756674452776429,split
+low_rating,Tree,2,km_e-bike,0.009596921127937327,split
+low_rating,Tree,2,km_scooter,0.0,split
+low_rating,Tree,2,km_Cloudy,0.00747186351784854,split
+low_rating,Tree,2,km_Fog,0.0,split
+low_rating,Tree,2,km_Storm,0.022691037057152617,split
+low_rating,Tree,2,km_Rain,0.0,split
+low_rating,Tree,2,km_Unknown,0.0,split
+low_rating,Tree,2,stress_km,0.0807696976486274,split
+low_rating,Tree,2,bike_jam_km,0.0,split
+low_rating,Tree,2,city_Bengaluru,0.0,split
+low_rating,Tree,2,city_Delhi,0.0,split
+low_rating,Tree,2,city_Hyderabad,0.0,split
+low_rating,Tree,2,city_Mumbai,0.0,split
+low_rating,Tree,2,city_Pune,0.0,split
+low_rating,Tree,2,weekday_Fri,0.0,split
+low_rating,Tree,2,weekday_Mon,0.0,split
+low_rating,Tree,2,weekday_Sat,0.0,split
+low_rating,Tree,2,weekday_Sun,0.0,split
+low_rating,Tree,2,weekday_Thu,0.0,split
+low_rating,Tree,2,weekday_Tue,0.0,split
+low_rating,Tree,2,weekday_Wed,0.0,split
+low_rating,Tree,2,weather_Clear,0.0,split
+low_rating,Tree,2,weather_Cloudy,0.0,split
+low_rating,Tree,2,weather_Fog,0.0,split
+low_rating,Tree,2,weather_Rain,0.0,split
+low_rating,Tree,2,weather_Storm,0.0,split
+low_rating,Tree,2,weather_Unknown,0.0,split
+low_rating,Tree,2,traffic_High,0.0,split
+low_rating,Tree,2,traffic_Jam,0.0,split
+low_rating,Tree,2,traffic_Low,0.0,split
+low_rating,Tree,2,traffic_Medium,0.0,split
+low_rating,Tree,2,vehicle_bicycle,0.0,split
+low_rating,Tree,2,vehicle_e-bike,0.0,split
+low_rating,Tree,2,vehicle_motorbike,0.0,split
+low_rating,Tree,2,vehicle_scooter,0.0,split
+low_rating,Tree,2,band_junior,0.0,split
+low_rating,Tree,2,band_new,0.0,split
+low_rating,Tree,2,band_regular,0.0,split
+low_rating,Tree,2,band_senior,0.0,split
+low_rating,Tree,3,distance_km,0.008525771034656408,split
+low_rating,Tree,3,restaurant_prep_min,0.014616405888523542,split
+low_rating,Tree,3,items,0.007683307236102993,split
+low_rating,Tree,3,order_hour,0.0,split
+low_rating,Tree,3,rider_rating,0.03750982530186263,split
+low_rating,Tree,3,rider_experience_months,0.0,split
+low_rating,Tree,3,festival_day,0.016209549042503976,split
+low_rating,Tree,3,multiple_deliveries,0.08826469992575056,split
+low_rating,Tree,3,restaurant_rating,0.039946207998055094,split
+low_rating,Tree,3,peak,0.0,split
+low_rating,Tree,3,bad_weather,0.0,split
+low_rating,Tree,3,road_km,0.5654988511710795,split
+low_rating,Tree,3,early_months,0.0,split
+low_rating,Tree,3,weekend,0.0,split
+low_rating,Tree,3,festival_peak,0.0,split
+low_rating,Tree,3,hour_sin,0.003494060517200072,split
+low_rating,Tree,3,hour_cos,0.0,split
+low_rating,Tree,3,prep_per_item,0.016389303666129486,split
+low_rating,Tree,3,km_Medium,0.0,split
+low_rating,Tree,3,km_High,0.0,split
+low_rating,Tree,3,km_Jam,0.0,split
+low_rating,Tree,3,km_bicycle,0.038414914110455334,split
+low_rating,Tree,3,km_e-bike,0.022214499372584153,split
+low_rating,Tree,3,km_scooter,0.0,split
+low_rating,Tree,3,km_Cloudy,0.014060947847712392,split
+low_rating,Tree,3,km_Fog,0.0,split
+low_rating,Tree,3,km_Storm,0.0,split
+low_rating,Tree,3,km_Rain,0.011493248445024215,split
+low_rating,Tree,3,km_Unknown,0.0,split
+low_rating,Tree,3,stress_km,0.1156784084423595,split
+low_rating,Tree,3,bike_jam_km,0.0,split
+low_rating,Tree,3,city_Bengaluru,0.0,split
+low_rating,Tree,3,city_Delhi,0.0,split
+low_rating,Tree,3,city_Hyderabad,0.0,split
+low_rating,Tree,3,city_Mumbai,0.0,split
+low_rating,Tree,3,city_Pune,0.0,split
+low_rating,Tree,3,weekday_Fri,0.0,split
+low_rating,Tree,3,weekday_Mon,0.0,split
+low_rating,Tree,3,weekday_Sat,0.0,split
+low_rating,Tree,3,weekday_Sun,0.0,split
+low_rating,Tree,3,weekday_Thu,0.0,split
+low_rating,Tree,3,weekday_Tue,0.0,split
+low_rating,Tree,3,weekday_Wed,0.0,split
+low_rating,Tree,3,weather_Clear,0.0,split
+low_rating,Tree,3,weather_Cloudy,0.0,split
+low_rating,Tree,3,weather_Fog,0.0,split
+low_rating,Tree,3,weather_Rain,0.0,split
+low_rating,Tree,3,weather_Storm,0.0,split
+low_rating,Tree,3,weather_Unknown,0.0,split
+low_rating,Tree,3,traffic_High,0.0,split
+low_rating,Tree,3,traffic_Jam,0.0,split
+low_rating,Tree,3,traffic_Low,0.0,split
+low_rating,Tree,3,traffic_Medium,0.0,split
+low_rating,Tree,3,vehicle_bicycle,0.0,split
+low_rating,Tree,3,vehicle_e-bike,0.0,split
+low_rating,Tree,3,vehicle_motorbike,0.0,split
+low_rating,Tree,3,vehicle_scooter,0.0,split
+low_rating,Tree,3,band_junior,0.0,split
+low_rating,Tree,3,band_new,0.0,split
+low_rating,Tree,3,band_regular,0.0,split
+low_rating,Tree,3,band_senior,0.0,split
+low_rating,Tree,4,distance_km,0.0,split
+low_rating,Tree,4,restaurant_prep_min,0.0017385755826127276,split
+low_rating,Tree,4,items,0.0,split
+low_rating,Tree,4,order_hour,0.0,split
+low_rating,Tree,4,rider_rating,0.007161579693617615,split
+low_rating,Tree,4,rider_experience_months,0.0,split
+low_rating,Tree,4,festival_day,0.03521721797163945,split
+low_rating,Tree,4,multiple_deliveries,0.10350637302241027,split
+low_rating,Tree,4,restaurant_rating,0.02334169251311518,split
+low_rating,Tree,4,peak,0.0,split
+low_rating,Tree,4,bad_weather,0.0,split
+low_rating,Tree,4,road_km,0.6279943746331139,split
+low_rating,Tree,4,early_months,0.0,split
+low_rating,Tree,4,weekend,0.0,split
+low_rating,Tree,4,festival_peak,0.0,split
+low_rating,Tree,4,hour_sin,0.0,split
+low_rating,Tree,4,hour_cos,0.0,split
+low_rating,Tree,4,prep_per_item,0.0004119086764959445,split
+low_rating,Tree,4,km_Medium,0.0,split
+low_rating,Tree,4,km_High,0.0,split
+low_rating,Tree,4,km_Jam,0.0,split
+low_rating,Tree,4,km_bicycle,0.016225285535097566,split
+low_rating,Tree,4,km_e-bike,0.019381304367556754,split
+low_rating,Tree,4,km_scooter,0.008330856292229006,split
+low_rating,Tree,4,km_Cloudy,0.00035544211911193096,split
+low_rating,Tree,4,km_Fog,0.0,split
+low_rating,Tree,4,km_Storm,0.04940607125075743,split
+low_rating,Tree,4,km_Rain,0.0,split
+low_rating,Tree,4,km_Unknown,0.0,split
+low_rating,Tree,4,stress_km,0.07752212046453436,split
+low_rating,Tree,4,bike_jam_km,0.0,split
+low_rating,Tree,4,city_Bengaluru,0.0,split
+low_rating,Tree,4,city_Delhi,0.0,split
+low_rating,Tree,4,city_Hyderabad,0.009370838210995725,split
+low_rating,Tree,4,city_Mumbai,0.012589000980557243,split
+low_rating,Tree,4,city_Pune,0.0,split
+low_rating,Tree,4,weekday_Fri,0.0,split
+low_rating,Tree,4,weekday_Mon,0.0,split
+low_rating,Tree,4,weekday_Sat,0.0,split
+low_rating,Tree,4,weekday_Sun,0.0,split
+low_rating,Tree,4,weekday_Thu,0.0,split
+low_rating,Tree,4,weekday_Tue,0.0,split
+low_rating,Tree,4,weekday_Wed,0.0,split
+low_rating,Tree,4,weather_Clear,0.0,split
+low_rating,Tree,4,weather_Cloudy,0.0,split
+low_rating,Tree,4,weather_Fog,0.0,split
+low_rating,Tree,4,weather_Rain,0.0,split
+low_rating,Tree,4,weather_Storm,0.0,split
+low_rating,Tree,4,weather_Unknown,0.0,split
+low_rating,Tree,4,traffic_High,0.0,split
+low_rating,Tree,4,traffic_Jam,0.0,split
+low_rating,Tree,4,traffic_Low,0.0,split
+low_rating,Tree,4,traffic_Medium,0.0,split
+low_rating,Tree,4,vehicle_bicycle,0.0,split
+low_rating,Tree,4,vehicle_e-bike,0.0,split
+low_rating,Tree,4,vehicle_motorbike,0.0074473586861548416,split
+low_rating,Tree,4,vehicle_scooter,0.0,split
+low_rating,Tree,4,band_junior,0.0,split
+low_rating,Tree,4,band_new,0.0,split
+low_rating,Tree,4,band_regular,0.0,split
+low_rating,Tree,4,band_senior,0.0,split
+low_rating,Tree,5,distance_km,0.0,split
+low_rating,Tree,5,restaurant_prep_min,0.010866775210310268,split
+low_rating,Tree,5,items,0.0,split
+low_rating,Tree,5,order_hour,0.0,split
+low_rating,Tree,5,rider_rating,0.04342298248010159,split
+low_rating,Tree,5,rider_experience_months,0.0160524316320841,split
+low_rating,Tree,5,festival_day,0.0,split
+low_rating,Tree,5,multiple_deliveries,0.1300743290213655,split
+low_rating,Tree,5,restaurant_rating,0.0477599833253955,split
+low_rating,Tree,5,peak,0.0,split
+low_rating,Tree,5,bad_weather,0.0,split
+low_rating,Tree,5,road_km,0.5814549507845376,split
+low_rating,Tree,5,early_months,0.0,split
+low_rating,Tree,5,weekend,0.0,split
+low_rating,Tree,5,festival_peak,0.0,split
+low_rating,Tree,5,hour_sin,0.0,split
+low_rating,Tree,5,hour_cos,0.007343950580121003,split
+low_rating,Tree,5,prep_per_item,0.0,split
+low_rating,Tree,5,km_Medium,0.0,split
+low_rating,Tree,5,km_High,0.00038078790229551207,split
+low_rating,Tree,5,km_Jam,0.0,split
+low_rating,Tree,5,km_bicycle,0.02190848827448734,split
+low_rating,Tree,5,km_e-bike,0.0,split
+low_rating,Tree,5,km_scooter,0.0,split
+low_rating,Tree,5,km_Cloudy,0.0,split
+low_rating,Tree,5,km_Fog,0.0,split
+low_rating,Tree,5,km_Storm,0.022442813022291855,split
+low_rating,Tree,5,km_Rain,0.0,split
+low_rating,Tree,5,km_Unknown,0.0,split
+low_rating,Tree,5,stress_km,0.0882850182980984,split
+low_rating,Tree,5,bike_jam_km,0.0,split
+low_rating,Tree,5,city_Bengaluru,0.0,split
+low_rating,Tree,5,city_Delhi,0.00689498094513655,split
+low_rating,Tree,5,city_Hyderabad,0.010077401321379877,split
+low_rating,Tree,5,city_Mumbai,0.0,split
+low_rating,Tree,5,city_Pune,0.0,split
+low_rating,Tree,5,weekday_Fri,0.0,split
+low_rating,Tree,5,weekday_Mon,0.0,split
+low_rating,Tree,5,weekday_Sat,0.0,split
+low_rating,Tree,5,weekday_Sun,0.0,split
+low_rating,Tree,5,weekday_Thu,0.0,split
+low_rating,Tree,5,weekday_Tue,0.0,split
+low_rating,Tree,5,weekday_Wed,0.0,split
+low_rating,Tree,5,weather_Clear,0.0,split
+low_rating,Tree,5,weather_Cloudy,0.0,split
+low_rating,Tree,5,weather_Fog,0.0,split
+low_rating,Tree,5,weather_Rain,0.0,split
+low_rating,Tree,5,weather_Storm,0.0,split
+low_rating,Tree,5,weather_Unknown,0.0,split
+low_rating,Tree,5,traffic_High,0.0,split
+low_rating,Tree,5,traffic_Jam,0.0,split
+low_rating,Tree,5,traffic_Low,0.0,split
+low_rating,Tree,5,traffic_Medium,0.0,split
+low_rating,Tree,5,vehicle_bicycle,0.0,split
+low_rating,Tree,5,vehicle_e-bike,0.0,split
+low_rating,Tree,5,vehicle_motorbike,0.00779345554885232,split
+low_rating,Tree,5,vehicle_scooter,0.0,split
+low_rating,Tree,5,band_junior,0.0,split
+low_rating,Tree,5,band_new,0.0,split
+low_rating,Tree,5,band_regular,0.005241651653542569,split
+low_rating,Tree,5,band_senior,0.0,split
+low_rating,Forest,1,distance_km,0.06223993241450622,split
+low_rating,Forest,1,restaurant_prep_min,0.03725558597687019,split
+low_rating,Forest,1,items,0.013864783477861561,split
+low_rating,Forest,1,order_hour,0.021867645162194686,split
+low_rating,Forest,1,rider_rating,0.07158755962452651,split
+low_rating,Forest,1,rider_experience_months,0.04395550580377724,split
+low_rating,Forest,1,festival_day,0.01565834612355887,split
+low_rating,Forest,1,multiple_deliveries,0.04045705344164002,split
+low_rating,Forest,1,restaurant_rating,0.05945445458922578,split
+low_rating,Forest,1,peak,0.0062522831967350674,split
+low_rating,Forest,1,bad_weather,0.004342862435673008,split
+low_rating,Forest,1,road_km,0.23929035904753918,split
+low_rating,Forest,1,early_months,0.003456536020816648,split
+low_rating,Forest,1,weekend,0.00414076188417675,split
+low_rating,Forest,1,festival_peak,0.0029019034044704597,split
+low_rating,Forest,1,hour_sin,0.020237952134665664,split
+low_rating,Forest,1,hour_cos,0.021127264929387643,split
+low_rating,Forest,1,prep_per_item,0.04782843708882409,split
+low_rating,Forest,1,km_Medium,0.01655099519635483,split
+low_rating,Forest,1,km_High,0.014236260784948813,split
+low_rating,Forest,1,km_Jam,0.010142841532877861,split
+low_rating,Forest,1,km_bicycle,0.016629489534143654,split
+low_rating,Forest,1,km_e-bike,0.014445134245490335,split
+low_rating,Forest,1,km_scooter,0.018832703645482812,split
+low_rating,Forest,1,km_Cloudy,0.01519236784013207,split
+low_rating,Forest,1,km_Fog,0.006741012679583958,split
+low_rating,Forest,1,km_Storm,0.01106227960715097,split
+low_rating,Forest,1,km_Rain,0.008953862109868252,split
+low_rating,Forest,1,km_Unknown,0.0022232323935397987,split
+low_rating,Forest,1,stress_km,0.0483137098982165,split
+low_rating,Forest,1,bike_jam_km,0.0,split
+low_rating,Forest,1,city_Bengaluru,0.004920254181804577,split
+low_rating,Forest,1,city_Delhi,0.00413676851119324,split
+low_rating,Forest,1,city_Hyderabad,0.008931959944197067,split
+low_rating,Forest,1,city_Mumbai,0.0062562227063492825,split
+low_rating,Forest,1,city_Pune,0.004617120615906335,split
+low_rating,Forest,1,weekday_Fri,0.006124198190011623,split
+low_rating,Forest,1,weekday_Mon,0.0038728670214954125,split
+low_rating,Forest,1,weekday_Sat,0.002628386294808174,split
+low_rating,Forest,1,weekday_Sun,0.0038505969059695173,split
+low_rating,Forest,1,weekday_Thu,0.0036636600304103886,split
+low_rating,Forest,1,weekday_Tue,0.0033227575096320635,split
+low_rating,Forest,1,weekday_Wed,0.002403168039823283,split
+low_rating,Forest,1,weather_Clear,0.005103107630292799,split
+low_rating,Forest,1,weather_Cloudy,0.002148717881745788,split
+low_rating,Forest,1,weather_Fog,0.0011173105360998143,split
+low_rating,Forest,1,weather_Rain,0.0010592830024977395,split
+low_rating,Forest,1,weather_Storm,0.0021042583243104504,split
+low_rating,Forest,1,weather_Unknown,0.00033983427301644865,split
+low_rating,Forest,1,traffic_High,0.0014508862912968618,split
+low_rating,Forest,1,traffic_Jam,0.0010627497460126115,split
+low_rating,Forest,1,traffic_Low,0.0019418270392231646,split
+low_rating,Forest,1,traffic_Medium,0.0020086431871459017,split
+low_rating,Forest,1,vehicle_bicycle,0.0033818136187041313,split
+low_rating,Forest,1,vehicle_e-bike,0.0012135196293014707,split
+low_rating,Forest,1,vehicle_motorbike,0.009243670826753514,split
+low_rating,Forest,1,vehicle_scooter,0.002496573929655773,split
+low_rating,Forest,1,band_junior,0.002576912256546018,split
+low_rating,Forest,1,band_new,0.0008212704375570383,split
+low_rating,Forest,1,band_regular,0.006078694972473463,split
+low_rating,Forest,1,band_senior,0.0018798502415266287,split
+low_rating,Forest,1,city,0.006213927956355669,permutation
+low_rating,Forest,1,distance_km,0.15831521972205476,permutation
+low_rating,Forest,1,restaurant_prep_min,0.0013001171459719647,permutation
+low_rating,Forest,1,items,-0.0011940311982973444,permutation
+low_rating,Forest,1,order_hour,0.0029929780131229635,permutation
+low_rating,Forest,1,weekday,0.0022041048490305895,permutation
+low_rating,Forest,1,weather,0.02777194681256856,permutation
+low_rating,Forest,1,traffic,0.0713089425939593,permutation
+low_rating,Forest,1,rider_rating,0.012459455982231527,permutation
+low_rating,Forest,1,rider_experience_months,0.0016364321715792347,permutation
+low_rating,Forest,1,vehicle,0.01294699991197116,permutation
+low_rating,Forest,1,festival_day,0.005940813069788664,permutation
+low_rating,Forest,1,multiple_deliveries,0.044682498301496176,permutation
+low_rating,Forest,1,restaurant_rating,0.016565207872028604,permutation
+low_rating,Forest,2,distance_km,0.058162317195704846,split
+low_rating,Forest,2,restaurant_prep_min,0.03335847302298102,split
+low_rating,Forest,2,items,0.0152652563940156,split
+low_rating,Forest,2,order_hour,0.021737813069677328,split
+low_rating,Forest,2,rider_rating,0.06885241545099934,split
+low_rating,Forest,2,rider_experience_months,0.04392222873262758,split
+low_rating,Forest,2,festival_day,0.01014451537117858,split
+low_rating,Forest,2,multiple_deliveries,0.04210261161303671,split
+low_rating,Forest,2,restaurant_rating,0.06492365558811122,split
+low_rating,Forest,2,peak,0.004438387389118815,split
+low_rating,Forest,2,bad_weather,0.0030516309660710145,split
+low_rating,Forest,2,road_km,0.250944558787935,split
+low_rating,Forest,2,early_months,0.004465975203326274,split
+low_rating,Forest,2,weekend,0.005002286761728464,split
+low_rating,Forest,2,festival_peak,0.002543834984762716,split
+low_rating,Forest,2,hour_sin,0.022445294181846938,split
+low_rating,Forest,2,hour_cos,0.024754517931833496,split
+low_rating,Forest,2,prep_per_item,0.0435527220876702,split
+low_rating,Forest,2,km_Medium,0.01736946740968381,split
+low_rating,Forest,2,km_High,0.0154825117453435,split
+low_rating,Forest,2,km_Jam,0.010316914355908355,split
+low_rating,Forest,2,km_bicycle,0.02041398457231781,split
+low_rating,Forest,2,km_e-bike,0.012698639134508917,split
+low_rating,Forest,2,km_scooter,0.01654894769258371,split
+low_rating,Forest,2,km_Cloudy,0.014630806946029239,split
+low_rating,Forest,2,km_Fog,0.004215856431441733,split
+low_rating,Forest,2,km_Storm,0.01227337570874314,split
+low_rating,Forest,2,km_Rain,0.009311068887966505,split
+low_rating,Forest,2,km_Unknown,0.001653556863471174,split
+low_rating,Forest,2,stress_km,0.04987686894142128,split
+low_rating,Forest,2,bike_jam_km,0.0,split
+low_rating,Forest,2,city_Bengaluru,0.004648219467294168,split
+low_rating,Forest,2,city_Delhi,0.003510902408253415,split
+low_rating,Forest,2,city_Hyderabad,0.008554111406023125,split
+low_rating,Forest,2,city_Mumbai,0.007557719819567941,split
+low_rating,Forest,2,city_Pune,0.004009018058278084,split
+low_rating,Forest,2,weekday_Fri,0.00506323131180609,split
+low_rating,Forest,2,weekday_Mon,0.002585958959166039,split
+low_rating,Forest,2,weekday_Sat,0.002524850207056122,split
+low_rating,Forest,2,weekday_Sun,0.004492291436137328,split
+low_rating,Forest,2,weekday_Thu,0.004128531380960806,split
+low_rating,Forest,2,weekday_Tue,0.0035252103418448306,split
+low_rating,Forest,2,weekday_Wed,0.00233222642156368,split
+low_rating,Forest,2,weather_Clear,0.005579999948141848,split
+low_rating,Forest,2,weather_Cloudy,0.00174608536875929,split
+low_rating,Forest,2,weather_Fog,0.0006082232786776718,split
+low_rating,Forest,2,weather_Rain,0.0007285745848578601,split
+low_rating,Forest,2,weather_Storm,0.0014758471421490746,split
+low_rating,Forest,2,weather_Unknown,7.870284001714272e-05,split
+low_rating,Forest,2,traffic_High,0.001514030578519611,split
+low_rating,Forest,2,traffic_Jam,0.0012378928342047812,split
+low_rating,Forest,2,traffic_Low,0.0015611298345261585,split
+low_rating,Forest,2,traffic_Medium,0.0017235037362547457,split
+low_rating,Forest,2,vehicle_bicycle,0.004318712591274708,split
+low_rating,Forest,2,vehicle_e-bike,0.0017200444739956498,split
+low_rating,Forest,2,vehicle_motorbike,0.008811158075655155,split
+low_rating,Forest,2,vehicle_scooter,0.0020597509322407568,split
+low_rating,Forest,2,band_junior,0.0027479157606530354,split
+low_rating,Forest,2,band_new,0.00014082395912147632,split
+low_rating,Forest,2,band_regular,0.0035519756956103737,split
+low_rating,Forest,2,band_senior,0.0030028637253448048,split
+low_rating,Forest,2,city,0.003229978534524188,permutation
+low_rating,Forest,2,distance_km,0.1320273476030219,permutation
+low_rating,Forest,2,restaurant_prep_min,0.0044691526892787214,permutation
+low_rating,Forest,2,items,-0.0007471159293693427,permutation
+low_rating,Forest,2,order_hour,0.004399181106769882,permutation
+low_rating,Forest,2,weekday,0.001496489006561445,permutation
+low_rating,Forest,2,weather,0.028828291993671023,permutation
+low_rating,Forest,2,traffic,0.07959380367779663,permutation
+low_rating,Forest,2,rider_rating,0.00956353532549196,permutation
+low_rating,Forest,2,rider_experience_months,-0.0024128910226459688,permutation
+low_rating,Forest,2,vehicle,0.014326117231743596,permutation
+low_rating,Forest,2,festival_day,0.007209330146240626,permutation
+low_rating,Forest,2,multiple_deliveries,0.02295970765421392,permutation
+low_rating,Forest,2,restaurant_rating,0.015001004430781117,permutation
+low_rating,Forest,3,distance_km,0.0654334794538233,split
+low_rating,Forest,3,restaurant_prep_min,0.03799785740254511,split
+low_rating,Forest,3,items,0.01556659397114176,split
+low_rating,Forest,3,order_hour,0.020695907785047214,split
+low_rating,Forest,3,rider_rating,0.07159635874278174,split
+low_rating,Forest,3,rider_experience_months,0.0406731391695759,split
+low_rating,Forest,3,festival_day,0.0071113506102731825,split
+low_rating,Forest,3,multiple_deliveries,0.040636700548679655,split
+low_rating,Forest,3,restaurant_rating,0.060255165995382026,split
+low_rating,Forest,3,peak,0.00561977424251151,split
+low_rating,Forest,3,bad_weather,0.0051829780957453,split
+low_rating,Forest,3,road_km,0.24266793802052608,split
+low_rating,Forest,3,early_months,0.0038974421326470813,split
+low_rating,Forest,3,weekend,0.005027150391076299,split
+low_rating,Forest,3,festival_peak,0.0039612105218442715,split
+low_rating,Forest,3,hour_sin,0.020123909052577903,split
+low_rating,Forest,3,hour_cos,0.020902806208899685,split
+low_rating,Forest,3,prep_per_item,0.047840673186190105,split
+low_rating,Forest,3,km_Medium,0.016095034802183637,split
+low_rating,Forest,3,km_High,0.012696424812762699,split
+low_rating,Forest,3,km_Jam,0.009545043692242534,split
+low_rating,Forest,3,km_bicycle,0.01979054206065694,split
+low_rating,Forest,3,km_e-bike,0.017242804912304458,split
+low_rating,Forest,3,km_scooter,0.017636136770465386,split
+low_rating,Forest,3,km_Cloudy,0.01876287243217652,split
+low_rating,Forest,3,km_Fog,0.0030593783107171293,split
+low_rating,Forest,3,km_Storm,0.013245088035029775,split
+low_rating,Forest,3,km_Rain,0.009096880826014269,split
+low_rating,Forest,3,km_Unknown,0.002192974063548601,split
+low_rating,Forest,3,stress_km,0.054823240146622335,split
+low_rating,Forest,3,bike_jam_km,8.454351467872503e-05,split
+low_rating,Forest,3,city_Bengaluru,0.005140746344963587,split
+low_rating,Forest,3,city_Delhi,0.0042695493476073675,split
+low_rating,Forest,3,city_Hyderabad,0.007929307718091994,split
+low_rating,Forest,3,city_Mumbai,0.006448615888400581,split
+low_rating,Forest,3,city_Pune,0.0043369252017216794,split
+low_rating,Forest,3,weekday_Fri,0.004241157444462489,split
+low_rating,Forest,3,weekday_Mon,0.0022341822555796724,split
+low_rating,Forest,3,weekday_Sat,0.0036215953189624424,split
+low_rating,Forest,3,weekday_Sun,0.0032994456475974555,split
+low_rating,Forest,3,weekday_Thu,0.003696952477296028,split
+low_rating,Forest,3,weekday_Tue,0.003709259103573221,split
+low_rating,Forest,3,weekday_Wed,0.0026704200705921196,split
+low_rating,Forest,3,weather_Clear,0.0048355515436840244,split
+low_rating,Forest,3,weather_Cloudy,0.0019771678788207173,split
+low_rating,Forest,3,weather_Fog,0.00034340737858637276,split
+low_rating,Forest,3,weather_Rain,0.0006415691879042149,split
+low_rating,Forest,3,weather_Storm,0.0016938418415268666,split
+low_rating,Forest,3,weather_Unknown,0.0001591938075324412,split
+low_rating,Forest,3,traffic_High,0.0013227361594990643,split
+low_rating,Forest,3,traffic_Jam,0.0012239759091103731,split
+low_rating,Forest,3,traffic_Low,0.001789764538075872,split
+low_rating,Forest,3,traffic_Medium,0.0020982530166335192,split
+low_rating,Forest,3,vehicle_bicycle,0.003990120218904913,split
+low_rating,Forest,3,vehicle_e-bike,0.00162968621539814,split
+low_rating,Forest,3,vehicle_motorbike,0.007123815797511752,split
+low_rating,Forest,3,vehicle_scooter,0.0013153744327553969,split
+low_rating,Forest,3,band_junior,0.002354280288581141,split
+low_rating,Forest,3,band_new,0.0005383008495978707,split
+low_rating,Forest,3,band_regular,0.0037424951310893223,split
+low_rating,Forest,3,band_senior,0.002160909075268207,split
+low_rating,Forest,3,city,0.006180070739012722,permutation
+low_rating,Forest,3,distance_km,0.1274069660096109,permutation
+low_rating,Forest,3,restaurant_prep_min,-0.006579585903660368,permutation
+low_rating,Forest,3,items,-0.001304631441617743,permutation
+low_rating,Forest,3,order_hour,0.0028936635089168807,permutation
+low_rating,Forest,3,weekday,0.0057940984613022994,permutation
+low_rating,Forest,3,weather,0.030622724512851047,permutation
+low_rating,Forest,3,traffic,0.06531282940251038,permutation
+low_rating,Forest,3,rider_rating,0.0048776964452178495,permutation
+low_rating,Forest,3,rider_experience_months,0.002370005214011502,permutation
+low_rating,Forest,3,vehicle,0.004209580689648902,permutation
+low_rating,Forest,3,festival_day,0.007441816371995998,permutation
+low_rating,Forest,3,multiple_deliveries,0.04419721151957967,permutation
+low_rating,Forest,3,restaurant_rating,0.01587226349040823,permutation
+low_rating,Forest,4,distance_km,0.057413121369131966,split
+low_rating,Forest,4,restaurant_prep_min,0.03660997981359166,split
+low_rating,Forest,4,items,0.013481100664279905,split
+low_rating,Forest,4,order_hour,0.02108171838807416,split
+low_rating,Forest,4,rider_rating,0.06555794243485566,split
+low_rating,Forest,4,rider_experience_months,0.04500505296340543,split
+low_rating,Forest,4,festival_day,0.014067163316676684,split
+low_rating,Forest,4,multiple_deliveries,0.04321460229995883,split
+low_rating,Forest,4,restaurant_rating,0.05810302792177534,split
+low_rating,Forest,4,peak,0.006110509632622283,split
+low_rating,Forest,4,bad_weather,0.004182282477856331,split
+low_rating,Forest,4,road_km,0.24885773966331248,split
+low_rating,Forest,4,early_months,0.0043693165716726795,split
+low_rating,Forest,4,weekend,0.004618538125552077,split
+low_rating,Forest,4,festival_peak,0.003291027584206547,split
+low_rating,Forest,4,hour_sin,0.019674739560212307,split
+low_rating,Forest,4,hour_cos,0.01932860358376745,split
+low_rating,Forest,4,prep_per_item,0.047342975037836695,split
+low_rating,Forest,4,km_Medium,0.017574741329811544,split
+low_rating,Forest,4,km_High,0.014618399848735442,split
+low_rating,Forest,4,km_Jam,0.01068659315276149,split
+low_rating,Forest,4,km_bicycle,0.01094493257608507,split
+low_rating,Forest,4,km_e-bike,0.013240964971705765,split
+low_rating,Forest,4,km_scooter,0.017183466188093483,split
+low_rating,Forest,4,km_Cloudy,0.016542915456507865,split
+low_rating,Forest,4,km_Fog,0.004159464648540214,split
+low_rating,Forest,4,km_Storm,0.014584954413280055,split
+low_rating,Forest,4,km_Rain,0.007863089102235668,split
+low_rating,Forest,4,km_Unknown,0.0010222284990544835,split
+low_rating,Forest,4,stress_km,0.05989902850652266,split
+low_rating,Forest,4,bike_jam_km,0.0,split
+low_rating,Forest,4,city_Bengaluru,0.0049759055621872135,split
+low_rating,Forest,4,city_Delhi,0.004202529855937384,split
+low_rating,Forest,4,city_Hyderabad,0.008806245020406073,split
+low_rating,Forest,4,city_Mumbai,0.009648213074635084,split
+low_rating,Forest,4,city_Pune,0.004752506207996789,split
+low_rating,Forest,4,weekday_Fri,0.006804349587710443,split
+low_rating,Forest,4,weekday_Mon,0.002709953365289488,split
+low_rating,Forest,4,weekday_Sat,0.004155775875415731,split
+low_rating,Forest,4,weekday_Sun,0.004620195764593502,split
+low_rating,Forest,4,weekday_Thu,0.0034481081587501984,split
+low_rating,Forest,4,weekday_Tue,0.0027809727597097934,split
+low_rating,Forest,4,weekday_Wed,0.002524669667150548,split
+low_rating,Forest,4,weather_Clear,0.005124519837230468,split
+low_rating,Forest,4,weather_Cloudy,0.001926111696403289,split
+low_rating,Forest,4,weather_Fog,0.00046710357400995173,split
+low_rating,Forest,4,weather_Rain,0.0008288010811323285,split
+low_rating,Forest,4,weather_Storm,0.0017494683028709743,split
+low_rating,Forest,4,weather_Unknown,0.00031002849304282283,split
+low_rating,Forest,4,traffic_High,0.0009274595213786015,split
+low_rating,Forest,4,traffic_Jam,0.001400942005403813,split
+low_rating,Forest,4,traffic_Low,0.0014180817989444202,split
+low_rating,Forest,4,traffic_Medium,0.0015869952793117813,split
+low_rating,Forest,4,vehicle_bicycle,0.002939427600816456,split
+low_rating,Forest,4,vehicle_e-bike,0.0013936104168038935,split
+low_rating,Forest,4,vehicle_motorbike,0.0081830794547672,split
+low_rating,Forest,4,vehicle_scooter,0.0023415922091883684,split
+low_rating,Forest,4,band_junior,0.0024169579564011453,split
+low_rating,Forest,4,band_new,0.000179384440102189,split
+low_rating,Forest,4,band_regular,0.004009764743229114,split
+low_rating,Forest,4,band_senior,0.002737026587058789,split
+low_rating,Forest,4,city,0.0016725465367452008,permutation
+low_rating,Forest,4,distance_km,0.14608937853948997,permutation
+low_rating,Forest,4,restaurant_prep_min,7.900017380039574e-05,permutation
+low_rating,Forest,4,items,0.0016951180149739804,permutation
+low_rating,Forest,4,order_hour,-0.0009457449377816562,permutation
+low_rating,Forest,4,weekday,-0.001252717041691757,permutation
+low_rating,Forest,4,weather,0.019097727729286713,permutation
+low_rating,Forest,4,traffic,0.06252525184126834,permutation
+low_rating,Forest,4,rider_rating,0.007394416267715827,permutation
+low_rating,Forest,4,rider_experience_months,-0.0024264339095831553,permutation
+low_rating,Forest,4,vehicle,0.01741615260125003,permutation
+low_rating,Forest,4,festival_day,0.002796606152533595,permutation
+low_rating,Forest,4,multiple_deliveries,0.03537853497563407,permutation
+low_rating,Forest,4,restaurant_rating,0.015707491699338938,permutation
+low_rating,Forest,5,distance_km,0.05939463036303288,split
+low_rating,Forest,5,restaurant_prep_min,0.03795299815600842,split
+low_rating,Forest,5,items,0.015543295457863269,split
+low_rating,Forest,5,order_hour,0.02049261837864964,split
+low_rating,Forest,5,rider_rating,0.07127271551464794,split
+low_rating,Forest,5,rider_experience_months,0.0454222593310205,split
+low_rating,Forest,5,festival_day,0.008902581938833271,split
+low_rating,Forest,5,multiple_deliveries,0.04353892705905807,split
+low_rating,Forest,5,restaurant_rating,0.0613890364704829,split
+low_rating,Forest,5,peak,0.0068611468833530325,split
+low_rating,Forest,5,bad_weather,0.0032944966278674087,split
+low_rating,Forest,5,road_km,0.24694088925498528,split
+low_rating,Forest,5,early_months,0.005089307335226107,split
+low_rating,Forest,5,weekend,0.004497028203753831,split
+low_rating,Forest,5,festival_peak,0.004631902787784764,split
+low_rating,Forest,5,hour_sin,0.0212544311170226,split
+low_rating,Forest,5,hour_cos,0.020464406533586943,split
+low_rating,Forest,5,prep_per_item,0.04412205460512532,split
+low_rating,Forest,5,km_Medium,0.01762938983613118,split
+low_rating,Forest,5,km_High,0.016066460765593288,split
+low_rating,Forest,5,km_Jam,0.007688863726969484,split
+low_rating,Forest,5,km_bicycle,0.016769129785249904,split
+low_rating,Forest,5,km_e-bike,0.01326954748895144,split
+low_rating,Forest,5,km_scooter,0.018025226686665285,split
+low_rating,Forest,5,km_Cloudy,0.0201910610884023,split
+low_rating,Forest,5,km_Fog,0.00489155094286624,split
+low_rating,Forest,5,km_Storm,0.010423204398924711,split
+low_rating,Forest,5,km_Rain,0.008631807507458147,split
+low_rating,Forest,5,km_Unknown,0.0006843674312944125,split
+low_rating,Forest,5,stress_km,0.0465553032204544,split
+low_rating,Forest,5,bike_jam_km,0.0,split
+low_rating,Forest,5,city_Bengaluru,0.0057458671423066075,split
+low_rating,Forest,5,city_Delhi,0.005725933953358705,split
+low_rating,Forest,5,city_Hyderabad,0.0073803595291264314,split
+low_rating,Forest,5,city_Mumbai,0.007062434129132036,split
+low_rating,Forest,5,city_Pune,0.004087329198106452,split
+low_rating,Forest,5,weekday_Fri,0.005305818281774861,split
+low_rating,Forest,5,weekday_Mon,0.003018772855533945,split
+low_rating,Forest,5,weekday_Sat,0.002944686774093685,split
+low_rating,Forest,5,weekday_Sun,0.005072754187685971,split
+low_rating,Forest,5,weekday_Thu,0.0023851661639350337,split
+low_rating,Forest,5,weekday_Tue,0.003850169764663416,split
+low_rating,Forest,5,weekday_Wed,0.0021944922909532517,split
+low_rating,Forest,5,weather_Clear,0.005522058415824521,split
+low_rating,Forest,5,weather_Cloudy,0.002061940891954254,split
+low_rating,Forest,5,weather_Fog,0.00048228904531836836,split
+low_rating,Forest,5,weather_Rain,0.0010550960975309368,split
+low_rating,Forest,5,weather_Storm,0.0013988141120521635,split
+low_rating,Forest,5,weather_Unknown,7.913481472878727e-05,split
+low_rating,Forest,5,traffic_High,0.0019188322002753212,split
+low_rating,Forest,5,traffic_Jam,0.0006688413329158123,split
+low_rating,Forest,5,traffic_Low,0.0023612816042571905,split
+low_rating,Forest,5,traffic_Medium,0.001672148535021438,split
+low_rating,Forest,5,vehicle_bicycle,0.0028756726639833793,split
+low_rating,Forest,5,vehicle_e-bike,0.0017723057758970374,split
+low_rating,Forest,5,vehicle_motorbike,0.009532876464631437,split
+low_rating,Forest,5,vehicle_scooter,0.0023605153706457264,split
+low_rating,Forest,5,band_junior,0.002299967156950984,split
+low_rating,Forest,5,band_new,0.000430122365829571,split
+low_rating,Forest,5,band_regular,0.0045219021823537505,split
+low_rating,Forest,5,band_senior,0.002321777801895853,split
+low_rating,Forest,5,city,0.0005101154079682294,permutation
+low_rating,Forest,5,distance_km,0.14576660640081976,permutation
+low_rating,Forest,5,restaurant_prep_min,-0.0021273618230531013,permutation
+low_rating,Forest,5,items,-0.0009434877899588597,permutation
+low_rating,Forest,5,order_hour,0.005245611540345307,permutation
+low_rating,Forest,5,weekday,0.0016680322410994968,permutation
+low_rating,Forest,5,weather,0.03289115807483348,permutation
+low_rating,Forest,5,traffic,0.0794267747389044,permutation
+low_rating,Forest,5,rider_rating,0.009224963152061819,permutation
+low_rating,Forest,5,rider_experience_months,0.0016590036498080514,permutation
+low_rating,Forest,5,vehicle,0.014499917614104482,permutation
+low_rating,Forest,5,festival_day,0.006505100025505713,permutation
+low_rating,Forest,5,multiple_deliveries,0.029584436514331736,permutation
+low_rating,Forest,5,restaurant_rating,0.014168116884142804,permutation

@@ -1,0 +1,16 @@
+data/raw/*.csv
+models/
+*.zip
+.env
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+submissions/*.csv
+reports/errors.csv
+reports/oof.csv
+reference/results/
+frontend/node_modules/
+frontend/dist/
+reports/all_predictions.csv
+
+DeliverIQ_V2/

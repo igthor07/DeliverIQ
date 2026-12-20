@@ -1,0 +1,23 @@
+.block-container{padding-top:2rem;padding-bottom:3rem;max-width:1540px}
+header[data-testid=stHeader]{background:transparent;height:1.8rem}
+[data-testid=stSidebar]{border-right:1px solid #7c98a229}
+[data-testid=stSidebar] [data-testid=stSidebarUserContent]{padding-top:2rem}
+[data-testid=stMetricValue],.readout{font-variant-numeric:tabular-nums;letter-spacing:-1px;font-weight:620}
+[data-testid=stMetricValue]{font-size:clamp(1.15rem,2vw,2rem)}
+[data-testid=stMetric]{border-top:1px solid #778b953b;padding-top:.6rem}
+h1,h2,h3,.wordmark{letter-spacing:-.035em}
+.wordmark{font-size:1.5rem;font-weight:750;display:flex;gap:7px;align-items:center}
+.wordmark span{color:#ff8449}
+.kicker{font-size:.7rem;font-weight:670;letter-spacing:.17em;color:#66cbbd;text-transform:uppercase}
+.ribbon{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:1rem;border-bottom:1px solid #80959c42;margin-bottom:1rem;padding-bottom:.65rem}
+.ribbon b{font-size:clamp(22px,2vw,31px);letter-spacing:-.04em}
+.journey{background:#101e27;color:#eef7fc;border-radius:14px;padding:18px 22px;margin:10px 0 16px;overflow:hidden}
+.journey svg{width:100%;display:block}
+.readout{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:clamp(1.4rem,2.6vw,2.7rem)}
+.readout small{font-size:.9rem;letter-spacing:0;font-weight:400;color:#bfd0d7}
+.road{stroke-dasharray:5 15;animation:travel 2.7s linear infinite}
+@keyframes travel{to{stroke-dashoffset:-80}}
+[data-testid=stBaseButton-secondary],button{transition:background-color .2s,transform .18s}
+button:hover{transform:translateY(-1px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:700px){.block-container{padding:2.8rem .95rem}.journey{padding:12px}}

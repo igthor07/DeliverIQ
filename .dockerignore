@@ -1,0 +1,14 @@
+data/
+.git/
+.env
+models/
+reports/
+submissions/
+*.zip
+**/__pycache__/
+frontend/node_modules/
+frontend/dist/
+**/.ipynb_checkpoints/
+**/.pytest_cache/
+
+DeliverIQ_V2/
